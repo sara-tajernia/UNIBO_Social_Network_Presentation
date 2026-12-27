@@ -1,0 +1,145 @@
+kind,season,variant,statistic,value
+scene,1,newman,strength_rho,0.9425433948033777
+scene,1,newman,modularity,0.6106282899976861
+scene,1,seconds,strength_rho,0.9800193200167906
+scene,1,seconds,modularity,0.5014610737574823
+interaction,1,unweighted,modularity,0.45432331014163857
+interaction,1,weighted distance,betweenness_rho,0.7692851201081269
+interaction,1,weighted distance,top_betweenness,Eddard Stark
+interaction,1,ties >= 2,nodes_left,126
+interaction,1,ties >= 2,top10_betweenness_shared,10
+interaction,1,ties >= 2,top_betweenness,Eddard Stark
+interaction,1,ties >= 2,modularity,0.5291387608582035
+scene,1,unweighted,modularity,0.4468503621205666
+scene,1,weighted distance,betweenness_rho,0.7159258909054672
+scene,1,weighted distance,top_betweenness,Eddard Stark
+scene,1,ties >= 2,nodes_left,81
+scene,1,ties >= 2,top10_betweenness_shared,6
+scene,1,ties >= 2,top_betweenness,Tyrion Lannister
+scene,1,ties >= 2,modularity,0.5741342690983595
+scene,2,newman,strength_rho,0.9613094279146791
+scene,2,newman,modularity,0.7450597384232177
+scene,2,seconds,strength_rho,0.9115740415655906
+scene,2,seconds,modularity,0.7538966006445748
+interaction,2,unweighted,modularity,0.5692983793120967
+interaction,2,weighted distance,betweenness_rho,0.7544579812315586
+interaction,2,weighted distance,top_betweenness,Tyrion Lannister
+interaction,2,ties >= 2,nodes_left,129
+interaction,2,ties >= 2,top10_betweenness_shared,10
+interaction,2,ties >= 2,top_betweenness,Arya Stark
+interaction,2,ties >= 2,modularity,0.6966547031743349
+scene,2,unweighted,modularity,0.7012765209193046
+scene,2,weighted distance,betweenness_rho,0.7966579783249393
+scene,2,weighted distance,top_betweenness,Robb Stark
+scene,2,ties >= 2,nodes_left,98
+scene,2,ties >= 2,top10_betweenness_shared,7
+scene,2,ties >= 2,top_betweenness,Robb Stark
+scene,2,ties >= 2,modularity,0.7258514610004156
+scene,3,newman,strength_rho,0.9211520510258209
+scene,3,newman,modularity,0.844569899867381
+scene,3,seconds,strength_rho,0.951780715875816
+scene,3,seconds,modularity,0.8214651185389561
+interaction,3,unweighted,modularity,0.6258857709750567
+interaction,3,weighted distance,betweenness_rho,0.7901192415173399
+interaction,3,weighted distance,top_betweenness,Robb Stark
+interaction,3,ties >= 2,nodes_left,124
+interaction,3,ties >= 2,top10_betweenness_shared,10
+interaction,3,ties >= 2,top_betweenness,Robb Stark
+interaction,3,ties >= 2,modularity,0.7571451881523839
+scene,3,unweighted,modularity,0.7893611244636721
+scene,3,weighted distance,betweenness_rho,0.8220185172323521
+scene,3,weighted distance,top_betweenness,Jaime Lannister
+scene,3,ties >= 2,nodes_left,93
+scene,3,ties >= 2,top10_betweenness_shared,7
+scene,3,ties >= 2,top_betweenness,Roose Bolton
+scene,3,ties >= 2,modularity,0.8386403252004799
+scene,4,newman,strength_rho,0.9436358600322076
+scene,4,newman,modularity,0.6824645342262803
+scene,4,seconds,strength_rho,0.9301418492108741
+scene,4,seconds,modularity,0.5560694333208839
+interaction,4,unweighted,modularity,0.6069086895832443
+interaction,4,weighted distance,betweenness_rho,0.7681979124765621
+interaction,4,weighted distance,top_betweenness,Tyrion Lannister
+interaction,4,ties >= 2,nodes_left,172
+interaction,4,ties >= 2,top10_betweenness_shared,10
+interaction,4,ties >= 2,top_betweenness,Joffrey Baratheon
+interaction,4,ties >= 2,modularity,0.6750062474499268
+scene,4,unweighted,modularity,0.6228694058641976
+scene,4,weighted distance,betweenness_rho,0.8109437001003766
+scene,4,weighted distance,top_betweenness,Jon Snow
+scene,4,ties >= 2,nodes_left,109
+scene,4,ties >= 2,top10_betweenness_shared,5
+scene,4,ties >= 2,top_betweenness,Jon Snow
+scene,4,ties >= 2,modularity,0.5680717126053523
+scene,5,newman,strength_rho,0.8897471944518813
+scene,5,newman,modularity,0.7714340325227558
+scene,5,seconds,strength_rho,0.9333412938502448
+scene,5,seconds,modularity,0.7425562666757797
+interaction,5,unweighted,modularity,0.6701165697377818
+interaction,5,weighted distance,betweenness_rho,0.74054537619307
+interaction,5,weighted distance,top_betweenness,Cersei Lannister
+interaction,5,ties >= 2,nodes_left,119
+interaction,5,ties >= 2,top10_betweenness_shared,10
+interaction,5,ties >= 2,top_betweenness,Stannis Baratheon
+interaction,5,ties >= 2,modularity,0.7498302762565809
+scene,5,unweighted,modularity,0.7787754257026034
+scene,5,weighted distance,betweenness_rho,0.7802670837016283
+scene,5,weighted distance,top_betweenness,Cersei Lannister
+scene,5,ties >= 2,nodes_left,121
+scene,5,ties >= 2,top10_betweenness_shared,5
+scene,5,ties >= 2,top_betweenness,Cersei Lannister
+scene,5,ties >= 2,modularity,0.7379361463973344
+scene,6,newman,strength_rho,0.8570215969883511
+scene,6,newman,modularity,0.7783024477360979
+scene,6,seconds,strength_rho,0.884862565802569
+scene,6,seconds,modularity,0.7733477939520641
+interaction,6,unweighted,modularity,0.6548050607999836
+interaction,6,weighted distance,betweenness_rho,0.6749965634905615
+interaction,6,weighted distance,top_betweenness,Sansa Stark
+interaction,6,ties >= 2,nodes_left,142
+interaction,6,ties >= 2,top10_betweenness_shared,10
+interaction,6,ties >= 2,top_betweenness,Sansa Stark
+interaction,6,ties >= 2,modularity,0.7242995620424915
+scene,6,unweighted,modularity,0.7939656571119524
+scene,6,weighted distance,betweenness_rho,0.7544503349699477
+scene,6,weighted distance,top_betweenness,Jaime Lannister
+scene,6,ties >= 2,nodes_left,146
+scene,6,ties >= 2,top10_betweenness_shared,6
+scene,6,ties >= 2,top_betweenness,Jaime Lannister
+scene,6,ties >= 2,modularity,0.7756483921516087
+scene,7,newman,strength_rho,0.9386091742848666
+scene,7,newman,modularity,0.4524801184178932
+scene,7,seconds,strength_rho,0.9722046775958383
+scene,7,seconds,modularity,0.2795407457419441
+interaction,7,unweighted,modularity,0.32092739655009894
+interaction,7,weighted distance,betweenness_rho,0.8068020523125875
+interaction,7,weighted distance,top_betweenness,Jon Snow
+interaction,7,ties >= 2,nodes_left,81
+interaction,7,ties >= 2,top10_betweenness_shared,10
+interaction,7,ties >= 2,top_betweenness,Jon Snow
+interaction,7,ties >= 2,modularity,0.44984245513321375
+scene,7,unweighted,modularity,0.34607458873162955
+scene,7,weighted distance,betweenness_rho,0.8234920074309251
+scene,7,weighted distance,top_betweenness,Jon Snow
+scene,7,ties >= 2,nodes_left,57
+scene,7,ties >= 2,top10_betweenness_shared,7
+scene,7,ties >= 2,top_betweenness,Jorah Mormont
+scene,7,ties >= 2,modularity,0.3040145498828699
+scene,8,newman,strength_rho,0.9065770319222063
+scene,8,newman,modularity,0.2622995540800534
+scene,8,seconds,strength_rho,0.9390855086956906
+scene,8,seconds,modularity,0.1445458331262734
+interaction,8,unweighted,modularity,0.2088182492993993
+interaction,8,weighted distance,betweenness_rho,0.8453456900728437
+interaction,8,weighted distance,top_betweenness,Jon Snow
+interaction,8,ties >= 2,nodes_left,74
+interaction,8,ties >= 2,top10_betweenness_shared,10
+interaction,8,ties >= 2,top_betweenness,Daenerys Targaryen
+interaction,8,ties >= 2,modularity,0.20912430787466996
+scene,8,unweighted,modularity,0.19064388519484893
+scene,8,weighted distance,betweenness_rho,0.8345440789935041
+scene,8,weighted distance,top_betweenness,Tyrion Lannister
+scene,8,ties >= 2,nodes_left,54
+scene,8,ties >= 2,top10_betweenness_shared,6
+scene,8,ties >= 2,top_betweenness,Bronn
+scene,8,ties >= 2,modularity,0.15685686672885155
