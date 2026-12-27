@@ -1,0 +1,2713 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-26">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="2" title="distance" type="double" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="gender" type="string" />
+      <attribute id="1" title="camp" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Arya Stark" label="Arya Stark">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Jaqen H'ghar" label="Jaqen H'ghar">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Jorah Mormont" label="Jorah Mormont">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Targaryen" />
+        </attvalues>
+      </node>
+      <node id="Tyrion Lannister" label="Tyrion Lannister">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Bronn" label="Bronn">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Jaime Lannister" label="Jaime Lannister">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Lord Varys" label="Lord Varys">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Daenerys Targaryen" label="Daenerys Targaryen">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Targaryen" />
+        </attvalues>
+      </node>
+      <node id="Cersei Lannister" label="Cersei Lannister">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="High Sparrow" label="High Sparrow">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Brienne of Tarth" label="Brienne of Tarth">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Podrick Payne" label="Podrick Payne">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Jon Snow" label="Jon Snow">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Stannis Baratheon" label="Stannis Baratheon">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Baratheon" />
+        </attvalues>
+      </node>
+      <node id="Petyr Baelish" label="Petyr Baelish">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Arryn" />
+        </attvalues>
+      </node>
+      <node id="Sansa Stark" label="Sansa Stark">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Samwell Tarly" label="Samwell Tarly">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Gilly" label="Gilly">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Wildlings" />
+        </attvalues>
+      </node>
+      <node id="Daario Naharis" label="Daario Naharis">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Targaryen" />
+        </attvalues>
+      </node>
+      <node id="Margaery Tyrell" label="Margaery Tyrell">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Tyrell" />
+        </attvalues>
+      </node>
+      <node id="Tommen Baratheon" label="Tommen Baratheon">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Theon Greyjoy" label="Theon Greyjoy">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Greyjoy" />
+        </attvalues>
+      </node>
+      <node id="Hizdahr zo Loraq" label="Hizdahr zo Loraq">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Davos Seaworth" label="Davos Seaworth">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Baratheon" />
+        </attvalues>
+      </node>
+      <node id="Tormund Giantsbane" label="Tormund Giantsbane">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Wildlings" />
+        </attvalues>
+      </node>
+      <node id="Myrcella Baratheon" label="Myrcella Baratheon">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Myranda" label="Myranda">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Bolton" />
+        </attvalues>
+      </node>
+      <node id="Ramsay Snow" label="Ramsay Snow">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Bolton" />
+        </attvalues>
+      </node>
+      <node id="Melisandre" label="Melisandre">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Baratheon" />
+        </attvalues>
+      </node>
+      <node id="Roose Bolton" label="Roose Bolton">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Bolton" />
+        </attvalues>
+      </node>
+      <node id="The Waif" label="The Waif">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Shireen Baratheon" label="Shireen Baratheon">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Baratheon" />
+        </attvalues>
+      </node>
+      <node id="Qyburn" label="Qyburn">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Olly" label="Olly">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Barristan Selmy" label="Barristan Selmy">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Targaryen" />
+        </attvalues>
+      </node>
+      <node id="Tyene Sand" label="Tyene Sand">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Doran Martell" label="Doran Martell">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Ellaria Sand" label="Ellaria Sand">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Mance Rayder" label="Mance Rayder">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Wildlings" />
+        </attvalues>
+      </node>
+      <node id="Alliser Thorne" label="Alliser Thorne">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Olenna Tyrell" label="Olenna Tyrell">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Tyrell" />
+        </attvalues>
+      </node>
+      <node id="Loras Tyrell" label="Loras Tyrell">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Tyrell" />
+        </attvalues>
+      </node>
+      <node id="Grey Worm" label="Grey Worm">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Targaryen" />
+        </attvalues>
+      </node>
+      <node id="Missandei" label="Missandei">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Targaryen" />
+        </attvalues>
+      </node>
+      <node id="Mace Tyrell" label="Mace Tyrell">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Tyrell" />
+        </attvalues>
+      </node>
+      <node id="Mossador" label="Mossador">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Targaryen" />
+        </attvalues>
+      </node>
+      <node id="Karsi" label="Karsi">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Wildlings" />
+        </attvalues>
+      </node>
+      <node id="Areo Hotah" label="Areo Hotah">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Trystane Martell" label="Trystane Martell">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Kevan Lannister" label="Kevan Lannister">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Maggy" label="Maggy">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Janos Slynt" label="Janos Slynt">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Selyse Baratheon" label="Selyse Baratheon">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Baratheon" />
+        </attvalues>
+      </node>
+      <node id="Tycho Nestoris" label="Tycho Nestoris">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Lancel Lannister" label="Lancel Lannister">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Grand Maester Pycelle" label="Grand Maester Pycelle">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Maester Aemon" label="Maester Aemon">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Strumpet" label="Strumpet">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Malko" label="Malko">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Meryn Trant" label="Meryn Trant">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Loboda" label="Loboda">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Wildlings" />
+        </attvalues>
+      </node>
+      <node id="Olyvar" label="Olyvar">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Tyrell" />
+        </attvalues>
+      </node>
+      <node id="Lollys Stokeworth" label="Lollys Stokeworth">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Septa Unella" label="Septa Unella">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Nymeria Sand" label="Nymeria Sand">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Thin Man" label="Thin Man">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="High Septon" label="High Septon">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Dornish Rider" label="Dornish Rider">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Melara Hetherspoon" label="Melara Hetherspoon">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Tywin Lannister" label="Tywin Lannister">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Eddison Tollett" label="Eddison Tollett">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Rattleshirt" label="Rattleshirt">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Wildlings" />
+        </attvalues>
+      </node>
+      <node id="Brand" label="Brand">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Derryk" label="Derryk">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Obara Sand" label="Obara Sand">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Royce" label="Royce">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Walda Bolton" label="Walda Bolton">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Bolton" />
+        </attvalues>
+      </node>
+      <node id="Renly Baratheon" label="Renly Baratheon">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Baratheon" />
+        </attvalues>
+      </node>
+      <node id="Baby Sam" label="Baby Sam">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Wildlings" />
+        </attvalues>
+      </node>
+      <node id="Catelyn Stark" label="Catelyn Stark">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Owner" label="Owner">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Oberyn Martell" label="Oberyn Martell">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Martell" />
+        </attvalues>
+      </node>
+      <node id="Madame" label="Madame">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Bran Stark" label="Bran Stark">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Rickon Stark" label="Rickon Stark">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Robert Baratheon" label="Robert Baratheon">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Baratheon" />
+        </attvalues>
+      </node>
+      <node id="Eddard Stark" label="Eddard Stark">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="The Night King" label="The Night King">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Dead" />
+        </attvalues>
+      </node>
+      <node id="Robin Arryn" label="Robin Arryn">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Arryn" />
+        </attvalues>
+      </node>
+      <node id="Quick" label="Quick">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Strong Sam Stone" label="Strong Sam Stone">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Yohn Royce" label="Yohn Royce">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Arryn" />
+        </attvalues>
+      </node>
+      <node id="Aegon" label="Aegon">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Aerys Targaryen" label="Aerys Targaryen">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Rhaegar Targaryen" label="Rhaegar Targaryen">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Joffrey Baratheon" label="Joffrey Baratheon">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Jeor Mormont" label="Jeor Mormont">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Othell Yarwyck" label="Othell Yarwyck">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Robb Stark" label="Robb Stark">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Lyanna Stark" label="Lyanna Stark">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Lysa Arryn" label="Lysa Arryn">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Arryn" />
+        </attvalues>
+      </node>
+      <node id="Lord Weebly" label="Lord Weebly">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Shae" label="Shae">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Rhaenyra" label="Rhaenyra">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Denys Mallister" label="Denys Mallister">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Gregor Clegane" label="Gregor Clegane">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Lannister" />
+        </attvalues>
+      </node>
+      <node id="Walder Frey" label="Walder Frey">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Frey" />
+        </attvalues>
+      </node>
+      <node id="Brian" label="Brian">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Selwyn" label="Selwyn">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Falyse" label="Falyse">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Cley Cerwyn" label="Cley Cerwyn">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Pypar" label="Pypar">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Grenn" label="Grenn">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Night's Watch" />
+        </attvalues>
+      </node>
+      <node id="Tanda" label="Tanda">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Lyanna Mormont" label="Lyanna Mormont">
+        <attvalues>
+          <attvalue for="0" value="female" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Maester Wolkan" label="Maester Wolkan">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Stark" />
+        </attvalues>
+      </node>
+      <node id="Magnar" label="Magnar">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+      <node id="Randyll Tarly" label="Randyll Tarly">
+        <attvalues>
+          <attvalue for="0" value="male" />
+          <attvalue for="1" value="Tyrell" />
+        </attvalues>
+      </node>
+      <node id="Steffon" label="Steffon">
+        <attvalues>
+          <attvalue for="0" value="unknown" />
+          <attvalue for="1" value="other" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Arya Stark" target="Jaqen H'ghar" id="0" weight="148.0">
+        <attvalues>
+          <attvalue for="2" value="0.006756756756756757" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="The Waif" id="1" weight="48.0">
+        <attvalues>
+          <attvalue for="2" value="0.020833333333333332" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Meryn Trant" id="2" weight="16.0">
+        <attvalues>
+          <attvalue for="2" value="0.0625" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Thin Man" id="3" weight="13.0">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Mace Tyrell" id="4" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Eddard Stark" id="5" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Tycho Nestoris" id="6" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Madame" id="7" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Gregor Clegane" id="8" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Sansa Stark" id="9" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Arya Stark" target="Walder Frey" id="10" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jaqen H'ghar" target="The Waif" id="11" weight="32.0">
+        <attvalues>
+          <attvalue for="2" value="0.03125" />
+        </attvalues>
+      </edge>
+      <edge source="Jaqen H'ghar" target="Thin Man" id="12" weight="11.0">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Jaqen H'ghar" target="Mace Tyrell" id="13" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jaqen H'ghar" target="Meryn Trant" id="14" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jaqen H'ghar" target="Tycho Nestoris" id="15" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Tyrion Lannister" id="16" weight="141.0">
+        <attvalues>
+          <attvalue for="2" value="0.0070921985815602835" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Daenerys Targaryen" id="17" weight="40.0">
+        <attvalues>
+          <attvalue for="2" value="0.025" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Daario Naharis" id="18" weight="17.0">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Malko" id="19" weight="12.0">
+        <attvalues>
+          <attvalue for="2" value="0.08333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Missandei" id="20" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Grey Worm" id="21" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Lord Varys" id="22" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Hizdahr zo Loraq" id="23" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Owner" id="24" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Cersei Lannister" id="25" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jorah Mormont" target="Mossador" id="26" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Lord Varys" id="27" weight="110.0">
+        <attvalues>
+          <attvalue for="2" value="0.00909090909090909" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Daenerys Targaryen" id="28" weight="98.0">
+        <attvalues>
+          <attvalue for="2" value="0.01020408163265306" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Daario Naharis" id="29" weight="27.0">
+        <attvalues>
+          <attvalue for="2" value="0.037037037037037035" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Strumpet" id="30" weight="17.0">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Malko" id="31" weight="17.0">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Missandei" id="32" weight="16.0">
+        <attvalues>
+          <attvalue for="2" value="0.0625" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Hizdahr zo Loraq" id="33" weight="13.0">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Tywin Lannister" id="34" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Owner" id="35" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Cersei Lannister" id="36" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Grey Worm" id="37" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Jaime Lannister" id="38" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Podrick Payne" id="39" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Shae" id="40" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Joffrey Baratheon" id="41" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Mossador" id="42" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Quick" id="43" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tyrion Lannister" target="Strong Sam Stone" id="44" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Jaime Lannister" id="45" weight="121.0">
+        <attvalues>
+          <attvalue for="2" value="0.008264462809917356" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Tyene Sand" id="46" weight="34.0">
+        <attvalues>
+          <attvalue for="2" value="0.029411764705882353" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Areo Hotah" id="47" weight="19.0">
+        <attvalues>
+          <attvalue for="2" value="0.05263157894736842" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Lollys Stokeworth" id="48" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Dornish Rider" id="49" weight="12.0">
+        <attvalues>
+          <attvalue for="2" value="0.08333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Myrcella Baratheon" id="50" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Obara Sand" id="51" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Doran Martell" id="52" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Trystane Martell" id="53" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Nymeria Sand" id="54" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Cersei Lannister" id="55" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Bronn" target="Falyse" id="56" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Myrcella Baratheon" id="57" weight="58.0">
+        <attvalues>
+          <attvalue for="2" value="0.017241379310344827" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Cersei Lannister" id="58" weight="40.0">
+        <attvalues>
+          <attvalue for="2" value="0.025" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Doran Martell" id="59" weight="24.0">
+        <attvalues>
+          <attvalue for="2" value="0.041666666666666664" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Ellaria Sand" id="60" weight="19.0">
+        <attvalues>
+          <attvalue for="2" value="0.05263157894736842" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Areo Hotah" id="61" weight="18.0">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Trystane Martell" id="62" weight="16.0">
+        <attvalues>
+          <attvalue for="2" value="0.0625" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Tywin Lannister" id="63" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Dornish Rider" id="64" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Tyene Sand" id="65" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Lollys Stokeworth" id="66" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Obara Sand" id="67" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Lord Varys" id="68" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Petyr Baelish" id="69" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Nymeria Sand" id="70" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jaime Lannister" target="Tommen Baratheon" id="71" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Lord Varys" target="Daenerys Targaryen" id="72" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Lord Varys" target="Cersei Lannister" id="73" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Lord Varys" target="Grand Maester Pycelle" id="74" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Lord Varys" target="Robert Baratheon" id="75" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Daario Naharis" id="76" weight="81.0">
+        <attvalues>
+          <attvalue for="2" value="0.012345679012345678" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Hizdahr zo Loraq" id="77" weight="69.0">
+        <attvalues>
+          <attvalue for="2" value="0.014492753623188406" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Barristan Selmy" id="78" weight="38.0">
+        <attvalues>
+          <attvalue for="2" value="0.02631578947368421" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Mossador" id="79" weight="28.0">
+        <attvalues>
+          <attvalue for="2" value="0.03571428571428571" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Missandei" id="80" weight="22.0">
+        <attvalues>
+          <attvalue for="2" value="0.045454545454545456" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Grey Worm" id="81" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Owner" id="82" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Aerys Targaryen" id="83" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Quick" id="84" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Robert Baratheon" id="85" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Daenerys Targaryen" target="Strong Sam Stone" id="86" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="High Sparrow" id="87" weight="96.0">
+        <attvalues>
+          <attvalue for="2" value="0.010416666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Tommen Baratheon" id="88" weight="62.0">
+        <attvalues>
+          <attvalue for="2" value="0.016129032258064516" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Petyr Baelish" id="89" weight="50.0">
+        <attvalues>
+          <attvalue for="2" value="0.02" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Margaery Tyrell" id="90" weight="46.0">
+        <attvalues>
+          <attvalue for="2" value="0.021739130434782608" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Qyburn" id="91" weight="41.0">
+        <attvalues>
+          <attvalue for="2" value="0.024390243902439025" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Mace Tyrell" id="92" weight="28.0">
+        <attvalues>
+          <attvalue for="2" value="0.03571428571428571" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Olenna Tyrell" id="93" weight="26.0">
+        <attvalues>
+          <attvalue for="2" value="0.038461538461538464" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Kevan Lannister" id="94" weight="21.0">
+        <attvalues>
+          <attvalue for="2" value="0.047619047619047616" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Maggy" id="95" weight="20.0">
+        <attvalues>
+          <attvalue for="2" value="0.05" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Lancel Lannister" id="96" weight="18.0">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Grand Maester Pycelle" id="97" weight="18.0">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Loras Tyrell" id="98" weight="15.0">
+        <attvalues>
+          <attvalue for="2" value="0.06666666666666667" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Septa Unella" id="99" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="High Septon" id="100" weight="13.0">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Meryn Trant" id="101" weight="13.0">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Melara Hetherspoon" id="102" weight="12.0">
+        <attvalues>
+          <attvalue for="2" value="0.08333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Tywin Lannister" id="103" weight="12.0">
+        <attvalues>
+          <attvalue for="2" value="0.08333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Myrcella Baratheon" id="104" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Robert Baratheon" id="105" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Olyvar" id="106" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Roose Bolton" id="107" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Joffrey Baratheon" id="108" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Oberyn Martell" id="109" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Sansa Stark" id="110" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Cersei Lannister" target="Ellaria Sand" id="111" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Olenna Tyrell" id="112" weight="30.0">
+        <attvalues>
+          <attvalue for="2" value="0.03333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Loras Tyrell" id="113" weight="21.0">
+        <attvalues>
+          <attvalue for="2" value="0.047619047619047616" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Margaery Tyrell" id="114" weight="17.0">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Olyvar" id="115" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Tommen Baratheon" id="116" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="High Septon" id="117" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Renly Baratheon" id="118" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Robert Baratheon" id="119" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Meryn Trant" id="120" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="High Sparrow" target="Septa Unella" id="121" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Podrick Payne" id="122" weight="90.0">
+        <attvalues>
+          <attvalue for="2" value="0.011111111111111112" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Petyr Baelish" id="123" weight="27.0">
+        <attvalues>
+          <attvalue for="2" value="0.037037037037037035" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Sansa Stark" id="124" weight="15.0">
+        <attvalues>
+          <attvalue for="2" value="0.06666666666666667" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Stannis Baratheon" id="125" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Renly Baratheon" id="126" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Catelyn Stark" id="127" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Robert Baratheon" id="128" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Brienne of Tarth" target="Selwyn" id="129" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Podrick Payne" target="Sansa Stark" id="130" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Podrick Payne" target="Stannis Baratheon" id="131" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Podrick Payne" target="Petyr Baelish" id="132" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Podrick Payne" target="Renly Baratheon" id="133" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Stannis Baratheon" id="134" weight="90.0">
+        <attvalues>
+          <attvalue for="2" value="0.011111111111111112" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Samwell Tarly" id="135" weight="85.0">
+        <attvalues>
+          <attvalue for="2" value="0.011764705882352941" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Tormund Giantsbane" id="136" weight="63.0">
+        <attvalues>
+          <attvalue for="2" value="0.015873015873015872" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Olly" id="137" weight="41.0">
+        <attvalues>
+          <attvalue for="2" value="0.024390243902439025" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Melisandre" id="138" weight="39.0">
+        <attvalues>
+          <attvalue for="2" value="0.02564102564102564" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Davos Seaworth" id="139" weight="35.0">
+        <attvalues>
+          <attvalue for="2" value="0.02857142857142857" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Mance Rayder" id="140" weight="33.0">
+        <attvalues>
+          <attvalue for="2" value="0.030303030303030304" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Alliser Thorne" id="141" weight="32.0">
+        <attvalues>
+          <attvalue for="2" value="0.03125" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Karsi" id="142" weight="28.0">
+        <attvalues>
+          <attvalue for="2" value="0.03571428571428571" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Janos Slynt" id="143" weight="20.0">
+        <attvalues>
+          <attvalue for="2" value="0.05" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Maester Aemon" id="144" weight="18.0">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Loboda" id="145" weight="16.0">
+        <attvalues>
+          <attvalue for="2" value="0.0625" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Eddison Tollett" id="146" weight="12.0">
+        <attvalues>
+          <attvalue for="2" value="0.08333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Gilly" id="147" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Selyse Baratheon" id="148" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Rattleshirt" id="149" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="The Night King" id="150" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Jeor Mormont" id="151" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Othell Yarwyck" id="152" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Robb Stark" id="153" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Brian" id="154" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Baby Sam" id="155" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Lord Weebly" id="156" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Roose Bolton" id="157" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Jon Snow" target="Shireen Baratheon" id="158" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Davos Seaworth" id="159" weight="68.0">
+        <attvalues>
+          <attvalue for="2" value="0.014705882352941176" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Melisandre" id="160" weight="52.0">
+        <attvalues>
+          <attvalue for="2" value="0.019230769230769232" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Shireen Baratheon" id="161" weight="47.0">
+        <attvalues>
+          <attvalue for="2" value="0.02127659574468085" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Samwell Tarly" id="162" weight="24.0">
+        <attvalues>
+          <attvalue for="2" value="0.041666666666666664" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Selyse Baratheon" id="163" weight="18.0">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Mance Rayder" id="164" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Olly" id="165" weight="10.0">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Ramsay Snow" id="166" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Alliser Thorne" id="167" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Petyr Baelish" id="168" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Eddard Stark" id="169" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Eddison Tollett" id="170" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Gilly" id="171" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Robert Baratheon" id="172" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Roose Bolton" id="173" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Janos Slynt" id="174" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Sansa Stark" id="175" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Tormund Giantsbane" id="176" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Baby Sam" id="177" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Lyanna Mormont" id="178" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Stannis Baratheon" target="Steffon" id="179" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Sansa Stark" id="180" weight="89.0">
+        <attvalues>
+          <attvalue for="2" value="0.011235955056179775" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Roose Bolton" id="181" weight="22.0">
+        <attvalues>
+          <attvalue for="2" value="0.045454545454545456" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Olenna Tyrell" id="182" weight="16.0">
+        <attvalues>
+          <attvalue for="2" value="0.0625" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Lancel Lannister" id="183" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Ramsay Snow" id="184" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Royce" id="185" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Catelyn Stark" id="186" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Robin Arryn" id="187" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Theon Greyjoy" id="188" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Lyanna Stark" id="189" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Lysa Arryn" id="190" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Eddard Stark" id="191" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Yohn Royce" id="192" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Loras Tyrell" id="193" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Myranda" id="194" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Olyvar" id="195" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Renly Baratheon" id="196" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Robb Stark" id="197" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Tommen Baratheon" id="198" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Petyr Baelish" target="Walda Bolton" id="199" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Theon Greyjoy" id="200" weight="77.0">
+        <attvalues>
+          <attvalue for="2" value="0.012987012987012988" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Myranda" id="201" weight="58.0">
+        <attvalues>
+          <attvalue for="2" value="0.017241379310344827" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Ramsay Snow" id="202" weight="51.0">
+        <attvalues>
+          <attvalue for="2" value="0.0196078431372549" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Roose Bolton" id="203" weight="16.0">
+        <attvalues>
+          <attvalue for="2" value="0.0625" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Walda Bolton" id="204" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Catelyn Stark" id="205" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Yohn Royce" id="206" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Bran Stark" id="207" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Lyanna Stark" id="208" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Eddard Stark" id="209" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Rickon Stark" id="210" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Royce" id="211" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Joffrey Baratheon" id="212" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Robb Stark" id="213" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Sansa Stark" target="Robin Arryn" id="214" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Gilly" id="215" weight="83.0">
+        <attvalues>
+          <attvalue for="2" value="0.012048192771084338" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Olly" id="216" weight="30.0">
+        <attvalues>
+          <attvalue for="2" value="0.03333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Maester Aemon" id="217" weight="17.0">
+        <attvalues>
+          <attvalue for="2" value="0.058823529411764705" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Alliser Thorne" id="218" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Janos Slynt" id="219" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Derryk" id="220" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Brand" id="221" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Eddison Tollett" id="222" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Baby Sam" id="223" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Melisandre" id="224" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Selyse Baratheon" id="225" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Shireen Baratheon" id="226" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Lord Weebly" id="227" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Davos Seaworth" id="228" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Jeor Mormont" id="229" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Magnar" id="230" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Mance Rayder" id="231" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Samwell Tarly" target="Randyll Tarly" id="232" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Shireen Baratheon" id="233" weight="18.0">
+        <attvalues>
+          <attvalue for="2" value="0.05555555555555555" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Baby Sam" id="234" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Olly" id="235" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Selyse Baratheon" id="236" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Derryk" id="237" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Maester Aemon" id="238" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Janos Slynt" id="239" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Eddison Tollett" id="240" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Gilly" target="Melisandre" id="241" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Daario Naharis" target="Hizdahr zo Loraq" id="242" weight="24.0">
+        <attvalues>
+          <attvalue for="2" value="0.041666666666666664" />
+        </attvalues>
+      </edge>
+      <edge source="Daario Naharis" target="Grey Worm" id="243" weight="20.0">
+        <attvalues>
+          <attvalue for="2" value="0.05" />
+        </attvalues>
+      </edge>
+      <edge source="Daario Naharis" target="Missandei" id="244" weight="16.0">
+        <attvalues>
+          <attvalue for="2" value="0.0625" />
+        </attvalues>
+      </edge>
+      <edge source="Daario Naharis" target="Barristan Selmy" id="245" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Daario Naharis" target="Mossador" id="246" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Daario Naharis" target="Quick" id="247" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Daario Naharis" target="Strong Sam Stone" id="248" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Margaery Tyrell" target="Tommen Baratheon" id="249" weight="79.0">
+        <attvalues>
+          <attvalue for="2" value="0.012658227848101266" />
+        </attvalues>
+      </edge>
+      <edge source="Margaery Tyrell" target="Loras Tyrell" id="250" weight="30.0">
+        <attvalues>
+          <attvalue for="2" value="0.03333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Margaery Tyrell" target="Olenna Tyrell" id="251" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Margaery Tyrell" target="Olyvar" id="252" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Margaery Tyrell" target="Joffrey Baratheon" id="253" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Margaery Tyrell" target="Robert Baratheon" id="254" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tommen Baratheon" target="Loras Tyrell" id="255" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Tommen Baratheon" target="Kevan Lannister" id="256" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Tommen Baratheon" target="Doran Martell" id="257" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tommen Baratheon" target="Joffrey Baratheon" id="258" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tommen Baratheon" target="Mace Tyrell" id="259" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tommen Baratheon" target="Olyvar" id="260" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tommen Baratheon" target="Tywin Lannister" id="261" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Ramsay Snow" id="262" weight="58.0">
+        <attvalues>
+          <attvalue for="2" value="0.017241379310344827" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Myranda" id="263" weight="13.0">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Roose Bolton" id="264" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Bran Stark" id="265" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Rickon Stark" id="266" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Walda Bolton" id="267" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Eddard Stark" id="268" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Theon Greyjoy" target="Robb Stark" id="269" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Hizdahr zo Loraq" target="Missandei" id="270" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Hizdahr zo Loraq" target="Mossador" id="271" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Hizdahr zo Loraq" target="Barristan Selmy" id="272" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Hizdahr zo Loraq" target="Owner" id="273" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Hizdahr zo Loraq" target="Quick" id="274" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Hizdahr zo Loraq" target="Strong Sam Stone" id="275" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Davos Seaworth" target="Shireen Baratheon" id="276" weight="35.0">
+        <attvalues>
+          <attvalue for="2" value="0.02857142857142857" />
+        </attvalues>
+      </edge>
+      <edge source="Davos Seaworth" target="Melisandre" id="277" weight="13.0">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="Davos Seaworth" target="Olly" id="278" weight="10.0">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="Davos Seaworth" target="Selyse Baratheon" id="279" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Davos Seaworth" target="Alliser Thorne" id="280" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Davos Seaworth" target="Eddison Tollett" id="281" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tormund Giantsbane" target="Karsi" id="282" weight="19.0">
+        <attvalues>
+          <attvalue for="2" value="0.05263157894736842" />
+        </attvalues>
+      </edge>
+      <edge source="Tormund Giantsbane" target="Rattleshirt" id="283" weight="12.0">
+        <attvalues>
+          <attvalue for="2" value="0.08333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tormund Giantsbane" target="Mance Rayder" id="284" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Tormund Giantsbane" target="Alliser Thorne" id="285" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Tormund Giantsbane" target="Loboda" id="286" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Tormund Giantsbane" target="Eddison Tollett" id="287" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Myrcella Baratheon" target="Trystane Martell" id="288" weight="24.0">
+        <attvalues>
+          <attvalue for="2" value="0.041666666666666664" />
+        </attvalues>
+      </edge>
+      <edge source="Myrcella Baratheon" target="Areo Hotah" id="289" weight="15.0">
+        <attvalues>
+          <attvalue for="2" value="0.06666666666666667" />
+        </attvalues>
+      </edge>
+      <edge source="Myrcella Baratheon" target="Ellaria Sand" id="290" weight="10.0">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="Myrcella Baratheon" target="Doran Martell" id="291" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Myrcella Baratheon" target="Obara Sand" id="292" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Myranda" target="Ramsay Snow" id="293" weight="28.0">
+        <attvalues>
+          <attvalue for="2" value="0.03571428571428571" />
+        </attvalues>
+      </edge>
+      <edge source="Myranda" target="Walda Bolton" id="294" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Myranda" target="Roose Bolton" id="295" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Ramsay Snow" target="Roose Bolton" id="296" weight="51.0">
+        <attvalues>
+          <attvalue for="2" value="0.0196078431372549" />
+        </attvalues>
+      </edge>
+      <edge source="Ramsay Snow" target="Walda Bolton" id="297" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Ramsay Snow" target="Cley Cerwyn" id="298" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Melisandre" target="Selyse Baratheon" id="299" weight="13.0">
+        <attvalues>
+          <attvalue for="2" value="0.07692307692307693" />
+        </attvalues>
+      </edge>
+      <edge source="Melisandre" target="Shireen Baratheon" id="300" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Melisandre" target="Mance Rayder" id="301" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Melisandre" target="Baby Sam" id="302" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Melisandre" target="Olly" id="303" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Roose Bolton" target="Walda Bolton" id="304" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Roose Bolton" target="Tywin Lannister" id="305" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Roose Bolton" target="Maester Wolkan" id="306" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="The Waif" target="Thin Man" id="307" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Shireen Baratheon" target="Selyse Baratheon" id="308" weight="20.0">
+        <attvalues>
+          <attvalue for="2" value="0.05" />
+        </attvalues>
+      </edge>
+      <edge source="Qyburn" target="Grand Maester Pycelle" id="309" weight="10.0">
+        <attvalues>
+          <attvalue for="2" value="0.1" />
+        </attvalues>
+      </edge>
+      <edge source="Qyburn" target="Mace Tyrell" id="310" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Qyburn" target="High Septon" id="311" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Qyburn" target="Meryn Trant" id="312" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Qyburn" target="Kevan Lannister" id="313" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Olly" target="Alliser Thorne" id="314" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Olly" target="Eddison Tollett" id="315" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Olly" target="Janos Slynt" id="316" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Olly" target="Baby Sam" id="317" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Barristan Selmy" target="Mossador" id="318" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Barristan Selmy" target="Grey Worm" id="319" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Barristan Selmy" target="Rhaegar Targaryen" id="320" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Barristan Selmy" target="Aerys Targaryen" id="321" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tyene Sand" target="Nymeria Sand" id="322" weight="14.0">
+        <attvalues>
+          <attvalue for="2" value="0.07142857142857142" />
+        </attvalues>
+      </edge>
+      <edge source="Tyene Sand" target="Ellaria Sand" id="323" weight="11.0">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Tyene Sand" target="Obara Sand" id="324" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Tyene Sand" target="Areo Hotah" id="325" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Tyene Sand" target="Doran Martell" id="326" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Doran Martell" target="Ellaria Sand" id="327" weight="33.0">
+        <attvalues>
+          <attvalue for="2" value="0.030303030303030304" />
+        </attvalues>
+      </edge>
+      <edge source="Doran Martell" target="Areo Hotah" id="328" weight="27.0">
+        <attvalues>
+          <attvalue for="2" value="0.037037037037037035" />
+        </attvalues>
+      </edge>
+      <edge source="Doran Martell" target="Trystane Martell" id="329" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Doran Martell" target="Oberyn Martell" id="330" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Doran Martell" target="Obara Sand" id="331" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Ellaria Sand" target="Areo Hotah" id="332" weight="15.0">
+        <attvalues>
+          <attvalue for="2" value="0.06666666666666667" />
+        </attvalues>
+      </edge>
+      <edge source="Ellaria Sand" target="Obara Sand" id="333" weight="11.0">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Ellaria Sand" target="Oberyn Martell" id="334" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Ellaria Sand" target="Nymeria Sand" id="335" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Ellaria Sand" target="Trystane Martell" id="336" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Mance Rayder" target="Alliser Thorne" id="337" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Alliser Thorne" target="Janos Slynt" id="338" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Alliser Thorne" target="Eddison Tollett" id="339" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Alliser Thorne" target="Maester Aemon" id="340" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Alliser Thorne" target="Denys Mallister" id="341" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Olenna Tyrell" target="Loras Tyrell" id="342" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Olenna Tyrell" target="Olyvar" id="343" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Loras Tyrell" target="Olyvar" id="344" weight="15.0">
+        <attvalues>
+          <attvalue for="2" value="0.06666666666666667" />
+        </attvalues>
+      </edge>
+      <edge source="Loras Tyrell" target="Lancel Lannister" id="345" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Loras Tyrell" target="Tywin Lannister" id="346" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Grey Worm" target="Missandei" id="347" weight="29.0">
+        <attvalues>
+          <attvalue for="2" value="0.034482758620689655" />
+        </attvalues>
+      </edge>
+      <edge source="Grey Worm" target="Mossador" id="348" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Mace Tyrell" target="Tycho Nestoris" id="349" weight="19.0">
+        <attvalues>
+          <attvalue for="2" value="0.05263157894736842" />
+        </attvalues>
+      </edge>
+      <edge source="Mace Tyrell" target="Meryn Trant" id="350" weight="9.0">
+        <attvalues>
+          <attvalue for="2" value="0.1111111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="Mace Tyrell" target="Grand Maester Pycelle" id="351" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Mace Tyrell" target="High Septon" id="352" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Mace Tyrell" target="Thin Man" id="353" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Karsi" target="Loboda" id="354" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Karsi" target="The Night King" id="355" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Areo Hotah" target="Trystane Martell" id="356" weight="8.0">
+        <attvalues>
+          <attvalue for="2" value="0.125" />
+        </attvalues>
+      </edge>
+      <edge source="Areo Hotah" target="Obara Sand" id="357" weight="7.0">
+        <attvalues>
+          <attvalue for="2" value="0.14285714285714285" />
+        </attvalues>
+      </edge>
+      <edge source="Areo Hotah" target="Nymeria Sand" id="358" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Kevan Lannister" target="Lancel Lannister" id="359" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Kevan Lannister" target="Grand Maester Pycelle" id="360" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Kevan Lannister" target="Tywin Lannister" id="361" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Maggy" target="Melara Hetherspoon" id="362" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Maggy" target="Robert Baratheon" id="363" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Janos Slynt" target="Eddison Tollett" id="364" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tycho Nestoris" target="Meryn Trant" id="365" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tycho Nestoris" target="Thin Man" id="366" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Lancel Lannister" target="High Septon" id="367" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Lancel Lannister" target="Olyvar" id="368" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Lancel Lannister" target="Grand Maester Pycelle" id="369" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Grand Maester Pycelle" target="High Septon" id="370" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Maester Aemon" target="Aegon" id="371" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Meryn Trant" target="Madame" id="372" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Meryn Trant" target="Gregor Clegane" id="373" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Meryn Trant" target="Thin Man" id="374" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Olyvar" target="High Septon" id="375" weight="11.0">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Lollys Stokeworth" target="Tanda" id="376" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Nymeria Sand" target="Obara Sand" id="377" weight="6.0">
+        <attvalues>
+          <attvalue for="2" value="0.16666666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="Tywin Lannister" target="Shae" id="378" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Tywin Lannister" target="Joffrey Baratheon" id="379" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Tywin Lannister" target="Robert Baratheon" id="380" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Eddison Tollett" target="Baby Sam" id="381" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Eddison Tollett" target="Pypar" id="382" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Brand" target="Derryk" id="383" weight="11.0">
+        <attvalues>
+          <attvalue for="2" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="Obara Sand" target="Oberyn Martell" id="384" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Royce" target="Robin Arryn" id="385" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Renly Baratheon" target="Joffrey Baratheon" id="386" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Catelyn Stark" target="Eddard Stark" id="387" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Catelyn Stark" target="Robb Stark" id="388" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Bran Stark" target="Rickon Stark" id="389" weight="5.0">
+        <attvalues>
+          <attvalue for="2" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="Robert Baratheon" target="Eddard Stark" id="390" weight="3.0">
+        <attvalues>
+          <attvalue for="2" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="Robert Baratheon" target="Joffrey Baratheon" id="391" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Robert Baratheon" target="Rhaegar Targaryen" id="392" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Quick" target="Strong Sam Stone" id="393" weight="4.0">
+        <attvalues>
+          <attvalue for="2" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="Aegon" target="Rhaenyra" id="394" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="Pypar" target="Grenn" id="395" weight="2.0">
+        <attvalues>
+          <attvalue for="2" value="0.5" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

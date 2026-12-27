@@ -1,0 +1,4109 @@
+season,source,target,weight
+1,Eddard Stark,Robert Baratheon,192
+1,Daenerys Targaryen,Jorah Mormont,154
+1,Jon Snow,Samwell Tarly,121
+1,Eddard Stark,Petyr Baelish,107
+1,Eddard Stark,Lord Varys,96
+1,Daenerys Targaryen,Khal Drogo,91
+1,Arya Stark,Eddard Stark,90
+1,Catelyn Stark,Robb Stark,90
+1,Bronn,Tyrion Lannister,86
+1,Cersei Lannister,Eddard Stark,86
+1,Cersei Lannister,Robert Baratheon,80
+1,Lord Varys,Petyr Baelish,73
+1,Shae,Tyrion Lannister,73
+1,Catelyn Stark,Eddard Stark,69
+1,Joffrey Baratheon,Sansa Stark,69
+1,Eddard Stark,Grand Maester Pycelle,68
+1,Daenerys Targaryen,Viserys Targaryen,66
+1,Sansa Stark,Septa Mordane,64
+1,Tyrion Lannister,Tywin Lannister,61
+1,Jeor Mormont,Jon Snow,60
+1,Robb Stark,Theon Greyjoy,60
+1,Cersei Lannister,Joffrey Baratheon,54
+1,Arya Stark,Sansa Stark,53
+1,Bran Stark,Maester Luwin,53
+1,Eddard Stark,Jaime Lannister,53
+1,Eddard Stark,Sansa Stark,49
+1,Bran Stark,Robb Stark,48
+1,Loras Tyrell,Renly Baratheon,47
+1,Cersei Lannister,Jaime Lannister,46
+1,Daenerys Targaryen,Mirri Maz Duur,45
+1,Jon Snow,Tyrion Lannister,45
+1,Arya Stark,Syrio Forel,44
+1,Eddard Stark,Jory Cassel,44
+1,Jorah Mormont,Viserys Targaryen,43
+1,Jon Snow,Pypar,42
+1,Catelyn Stark,Tyrion Lannister,41
+1,Ros,Theon Greyjoy,40
+1,Eddard Stark,Joffrey Baratheon,39
+1,Cersei Lannister,Sansa Stark,36
+1,Grenn,Pypar,36
+1,Catelyn Stark,Walder Frey,34
+1,Daenerys Targaryen,Doreah,34
+1,Jaime Lannister,Tyrion Lannister,34
+1,Jaime Lannister,Tywin Lannister,34
+1,Benjen Stark,Jon Snow,33
+1,Daenerys Targaryen,Irri,32
+1,Greatjon Umber,Robb Stark,31
+1,Mord,Tyrion Lannister,31
+1,Catelyn Stark,Lysa Arryn,30
+1,Doreah,Viserys Targaryen,30
+1,Jorah Mormont,Rakharo,30
+1,Lysa Arryn,Robin Arryn,30
+1,Lysa Arryn,Tyrion Lannister,30
+1,Eddard Stark,Renly Baratheon,30
+1,Pypar,Samwell Tarly,30
+1,Renly Baratheon,Robert Baratheon,30
+1,Bran Stark,Eddard Stark,29
+1,Bran Stark,Osha,29
+1,Eddard Stark,Jon Snow,29
+1,Bran Stark,Catelyn Stark,28
+1,Catelyn Stark,Jaime Lannister,28
+1,Catelyn Stark,Rodrik Cassel,28
+1,Daenerys Targaryen,Qotho,28
+1,Joffrey Baratheon,Robert Baratheon,28
+1,Jon Snow,Maester Aemon,28
+1,Khal Drogo,Viserys Targaryen,27
+1,Jaime Lannister,Jory Cassel,27
+1,Bran Stark,Theon Greyjoy,26
+1,Catelyn Stark,Petyr Baelish,26
+1,Catelyn Stark,Maester Luwin,26
+1,Barristan Selmy,Eddard Stark,25
+1,Illyrio Mopatis,Viserys Targaryen,25
+1,Jon Snow,Robb Stark,25
+1,Osha,Theon Greyjoy,25
+1,Arya Stark,Joffrey Baratheon,24
+1,Grenn,Jon Snow,24
+1,Eddard Stark,Robb Stark,23
+1,Barristan Selmy,Robert Baratheon,22
+1,Catelyn Stark,Cersei Lannister,22
+1,Petyr Baelish,Sansa Stark,22
+1,Shagga,Tyrion Lannister,22
+1,Tyrion Lannister,Yoren,22
+1,Alliser Thorne,Jon Snow,20
+1,Arya Stark,Jon Snow,20
+1,Jorah Mormont,Khal Drogo,20
+1,Jaime Lannister,Robert Baratheon,20
+1,Bran Stark,Jon Snow,19
+1,Daenerys Targaryen,Wine Merchant,19
+1,Sandor Clegane,Sansa Stark,19
+1,Grand Maester Pycelle,Petyr Baelish,19
+1,Petyr Baelish,Ros,19
+1,Theon Greyjoy,Tyrion Lannister,19
+1,Alliser Thorne,Samwell Tarly,18
+1,Arya Stark,Yoren,18
+1,Cersei Lannister,Tyrion Lannister,18
+1,Benjen Stark,Tyrion Lannister,17
+1,Daenerys Targaryen,Rakharo,17
+1,Jeor Mormont,Samwell Tarly,17
+1,Petyr Baelish,Renly Baratheon,17
+1,Maester Luwin,Robb Stark,17
+1,Robert Baratheon,Sansa Stark,17
+1,Ros,Tyrion Lannister,17
+1,Catelyn Stark,Theon Greyjoy,16
+1,Grenn,Samwell Tarly,16
+1,Joffrey Baratheon,Sandor Clegane,16
+1,Robb Stark,Tyrion Lannister,16
+1,Bran Stark,Tyrion Lannister,15
+1,Catelyn Stark,Robert Baratheon,15
+1,Jeor Mormont,Tyrion Lannister,15
+1,Joffrey Baratheon,Tyrion Lannister,15
+1,Joffrey Baratheon,Lord Varys,15
+1,Lancel Lannister,Robert Baratheon,15
+1,Mirri Maz Duur,Qotho,15
+1,Eddard Stark,Yoren,15
+1,Grand Maester Pycelle,Lord Varys,15
+1,Benjen Stark,Eddard Stark,14
+1,Bran Stark,Rickon Stark,14
+1,Catelyn Stark,Jon Snow,14
+1,Catelyn Stark,Sansa Stark,14
+1,Joffrey Baratheon,Marillion,14
+1,Kevan Lannister,Tyrion Lannister,14
+1,Petyr Baelish,Robert Baratheon,14
+1,Barristan Selmy,Cersei Lannister,13
+1,Catelyn Stark,Vardis Egen,13
+1,Cersei Lannister,Lord Varys,13
+1,Daenerys Targaryen,Rhaego,13
+1,Eddard Stark,Janos Slynt,13
+1,Grand Maester Pycelle,Joffrey Baratheon,13
+1,Maester Luwin,Theon Greyjoy,13
+1,Eddard Stark,Theon Greyjoy,13
+1,Grand Maester Pycelle,Sansa Stark,13
+1,Eddard Stark,Gendry,12
+1,Hot Pie,Lommy Greenhands,12
+1,Joffrey Baratheon,Petyr Baelish,12
+1,Joffrey Baratheon,Meryn Trant,12
+1,Joffrey Baratheon,Robb Stark,12
+1,Eddard Stark,Jon Arryn,12
+1,Kevan Lannister,Tywin Lannister,12
+1,Maester Luwin,Osha,12
+1,Arya Stark,Septa Mordane,11
+1,Bran Stark,Hodor,11
+1,Bronn,Shae,11
+1,Catelyn Stark,Greatjon Umber,11
+1,Catelyn Stark,Lord Varys,11
+1,Greatjon Umber,Theon Greyjoy,11
+1,Irri,Rakharo,11
+1,Meryn Trant,Syrio Forel,11
+1,Eddard Stark,Tyrion Lannister,11
+1,Eddard Stark,Tywin Lannister,11
+1,Grand Maester Pycelle,Robert Baratheon,11
+1,Renly Baratheon,Stannis Baratheon,11
+1,Robb Stark,Rodrik Cassel,11
+1,Lord Varys,Robert Baratheon,11
+1,Alliser Thorne,Pypar,10
+1,Arya Stark,Robert Baratheon,10
+1,Catelyn Stark,Robin Arryn,10
+1,Daenerys Targaryen,Illyrio Mopatis,10
+1,Khal Drogo,Mago,10
+1,Eddard Stark,Sandor Clegane,10
+1,Sandor Clegane,Tyrion Lannister,10
+1,Jaime Lannister,Jon Snow,10
+1,Jaime Lannister,Robb Stark,10
+1,Jeor Mormont,Pypar,10
+1,Joffrey Baratheon,Mycah,10
+1,Jorah Mormont,Wine Merchant,10
+1,Meryn Trant,Sansa Stark,10
+1,Eddard Stark,Rodrik Cassel,10
+1,Eddard Stark,Stannis Baratheon,10
+1,Eddard Stark,Tobho Mott,10
+1,Pypar,Rast,10
+1,Alliser Thorne,Jeor Mormont,9
+1,Arya Stark,Cersei Lannister,9
+1,Bran Stark,Jaime Lannister,9
+1,Bran Stark,Old Nan,9
+1,Cersei Lannister,Grand Maester Pycelle,9
+1,Khal Drogo,Mirri Maz Duur,9
+1,Illyrio Mopatis,Lord Varys,9
+1,Irri,Jorah Mormont,9
+1,Jeor Mormont,Maester Aemon,9
+1,Eddard Stark,Mhaegen,9
+1,Eddard Stark,Septa Mordane,9
+1,Grand Maester Pycelle,Ros,9
+1,Lord Varys,Renly Baratheon,9
+1,Robb Stark,Sansa Stark,9
+1,Robin Arryn,Tyrion Lannister,9
+1,Rodrik Cassel,Tyrion Lannister,9
+1,Tyrion Lannister,Vardis Egen,9
+1,Aerys Targaryen,Eddard Stark,8
+1,Baelor,Eddard Stark,8
+1,Cersei Lannister,Petyr Baelish,8
+1,Cersei Lannister,Robb Stark,8
+1,Daenerys Targaryen,Mago,8
+1,Dareon,Pypar,8
+1,Meryn Trant,Sandor Clegane,8
+1,Jorah Mormont,Mirri Maz Duur,8
+1,Osha,Robb Stark,8
+1,Grand Maester Pycelle,Renly Baratheon,8
+1,Robert Baratheon,Tywin Lannister,8
+1,Rodrik Cassel,Theon Greyjoy,8
+1,Lord Varys,Sansa Stark,8
+1,Aerys Targaryen,Robert Baratheon,7
+1,Alliser Thorne,Grenn,7
+1,Arya Stark,Catelyn Stark,7
+1,Arya Stark,Gendry,7
+1,Arya Stark,Sandor Clegane,7
+1,Arya Stark,Jory Cassel,7
+1,Arya Stark,Stable Boy,7
+1,Arya Stark,Lord Varys,7
+1,Bran Stark,Robert Baratheon,7
+1,Bronn,Catelyn Stark,7
+1,Greatjon Umber,Rodrik Cassel,7
+1,Hugh of the Vale,Jory Cassel,7
+1,Jon Snow,Rast,7
+1,Jon Snow,Theon Greyjoy,7
+1,Jon Arryn,Robert Baratheon,7
+1,Jory Cassel,Petyr Baelish,7
+1,Lysa Arryn,Vardis Egen,7
+1,Maester Aemon,Tyrion Lannister,7
+1,Maester Luwin,Tyrion Lannister,7
+1,Robert Baratheon,Tyrion Lannister,7
+1,Robert Baratheon,Viserys Targaryen,7
+1,Arya Stark,Robb Stark,6
+1,Barristan Selmy,Lord Varys,6
+1,Bronn,Rodrik Cassel,6
+1,Illyrio Mopatis,Khal Drogo,6
+1,Khal Drogo,Qotho,6
+1,Khal Drogo,Rhaego,6
+1,Grenn,Rast,6
+1,Grenn,Tyrion Lannister,6
+1,Robert Baratheon,Sandor Clegane,6
+1,Eddard Stark,Hugh of the Vale,6
+1,Jaime Lannister,Joffrey Baratheon,6
+1,Jeor Mormont,Othell Yarwyck,6
+1,Jeor Mormont,Othor,6
+1,Gregor Clegane,Petyr Baelish,6
+1,Petyr Baelish,Tyrion Lannister,6
+1,Maester Aemon,Pypar,6
+1,Maester Aemon,Samwell Tarly,6
+1,Eddard Stark,Syrio Forel,6
+1,Eddard Stark,Tomard,6
+1,Othell Yarwyck,Samwell Tarly,6
+1,Pypar,Tyrion Lannister,6
+1,Rast,Samwell Tarly,6
+1,Shagga,Tywin Lannister,6
+1,Arya Stark,Baelor,5
+1,Arya Stark,Bran Stark,5
+1,Arya Stark,Hot Pie,5
+1,Arya Stark,Petyr Baelish,5
+1,Arya Stark,Meryn Trant,5
+1,Arya Stark,Mycah,5
+1,Barristan Selmy,Joffrey Baratheon,5
+1,Benjen Stark,Robb Stark,5
+1,Benjen Stark,Yoren,5
+1,Bran Stark,Rodrik Cassel,5
+1,Bronn,Lysa Arryn,5
+1,Bronn,Shagga,5
+1,Bronn,Tywin Lannister,5
+1,Catelyn Stark,Mord,5
+1,Daenerys Targaryen,Robert Baratheon,5
+1,Doreah,Irri,5
+1,Khal Drogo,Rakharo,5
+1,Gared,Royce,5
+1,Gendry,Tobho Mott,5
+1,Petyr Baelish,Sandor Clegane,5
+1,Gregor Clegane,Sandor Clegane,5
+1,Jaime Lannister,Kevan Lannister,5
+1,Jaime Lannister,Petyr Baelish,5
+1,Janos Slynt,Lord Varys,5
+1,Joffrey Baratheon,Septa Mordane,5
+1,Jon Snow,Othell Yarwyck,5
+1,Jon Snow,Othor,5
+1,Jon Arryn,Petyr Baelish,5
+1,Jon Arryn,Lysa Arryn,5
+1,Jonos Bracken,Robb Stark,5
+1,Jorah Mormont,Qotho,5
+1,Lysa Arryn,Mord,5
+1,Eddard Stark,Maester Luwin,5
+1,Marillion,Rodrik Cassel,5
+1,Marillion,Tyrion Lannister,5
+1,Masha,Tyrion Lannister,5
+1,Eddard Stark,Gregor Clegane,5
+1,Renly Baratheon,Sansa Stark,5
+1,Robb Stark,Robert Baratheon,5
+1,Robb Stark,Tywin Lannister,5
+1,Robb Stark,Walder Frey,5
+1,Robert Baratheon,Stannis Baratheon,5
+1,Aerys Targaryen,Rickard Stark,4
+1,Alliser Thorne,Rast,4
+1,Arya Stark,Ilyn Payne,4
+1,Baelor,Yoren,4
+1,Barristan Selmy,Jaime Lannister,4
+1,Barristan Selmy,Petyr Baelish,4
+1,Barristan Selmy,Grand Maester Pycelle,4
+1,Bran Stark,Cersei Lannister,4
+1,Bronn,Vardis Egen,4
+1,Catelyn Stark,Jon Arryn,4
+1,Catelyn Stark,Marillion,4
+1,Catelyn Stark,Tywin Lannister,4
+1,Cersei Lannister,Sandor Clegane,4
+1,Daenerys Targaryen,Lord Varys,4
+1,Dareon,Jon Snow,4
+1,Dareon,Samwell Tarly,4
+1,Gared,Will,4
+1,Grenn,Jeor Mormont,4
+1,Loras Tyrell,Sandor Clegane,4
+1,Hugh of the Vale,Petyr Baelish,4
+1,Ilyn Payne,Joffrey Baratheon,4
+1,Eddard Stark,Ilyn Payne,4
+1,Ilyn Payne,Sansa Stark,4
+1,Ilyn Payne,Yoren,4
+1,Jaime Lannister,Ros,4
+1,Jaime Lannister,Theon Greyjoy,4
+1,Jory Cassel,Robert Baratheon,4
+1,Eddard Stark,Lancel Lannister,4
+1,Petyr Baelish,Septa Mordane,4
+1,Petyr Baelish,Tywin Lannister,4
+1,Gregor Clegane,Loras Tyrell,4
+1,Eddard Stark,Loras Tyrell,4
+1,Loras Tyrell,Sansa Stark,4
+1,Eddard Stark,Lyanna Stark,4
+1,Mirri Maz Duur,Rakharo,4
+1,Gregor Clegane,Robert Baratheon,4
+1,Gregor Clegane,Sansa Stark,4
+1,Mycah,Sansa Stark,4
+1,Eddard Stark,Rickard Stark,4
+1,Old Nan,Robb Stark,4
+1,Royce,Will,4
+1,Ryger Rivers,Walder Frey,4
+1,Sansa Stark,Yoren,4
+1,Shae,Tywin Lannister,4
+1,Stevron Frey,Walder Frey,4
+1,Waymar Royce,Will,4
+1,Addam Marbrand,Kevan Lannister,3
+1,Addam Marbrand,Leo Lefford,3
+1,Aerys Targaryen,Jaime Lannister,3
+1,Aerys Targaryen,Rhaegar Targaryen,3
+1,Alliser Thorne,Othell Yarwyck,3
+1,Arya Stark,Jaime Lannister,3
+1,Arya Stark,Grand Maester Pycelle,3
+1,Catelyn Stark,Catspaw Assassin,3
+1,Baelor,Ilyn Payne,3
+1,Balon Greyjoy,Theon Greyjoy,3
+1,Barristan Selmy,Lancel Lannister,3
+1,Barristan Selmy,Renly Baratheon,3
+1,Beric Dondarrion,Eddard Stark,3
+1,Bran Stark,Will,3
+1,Brandon,Eddard Stark,3
+1,Bronn,Mord,3
+1,Bronn,Robin Arryn,3
+1,Catelyn Stark,Hoster Tully,3
+1,Catelyn Stark,Joffrey Baratheon,3
+1,Catelyn Stark,Masha,3
+1,Catelyn Stark,Yoren,3
+1,Cersei Lannister,Ilyn Payne,3
+1,Cersei Lannister,Jon Snow,3
+1,Cersei Lannister,Jon Arryn,3
+1,Cersei Lannister,Lancel Lannister,3
+1,Cersei Lannister,Renly Baratheon,3
+1,Cersei Lannister,Tywin Lannister,3
+1,Cohollo,Khal Drogo,3
+1,Daenerys Targaryen,Eddard Stark,3
+1,Doreah,Khal Drogo,3
+1,Doreah,Wine Merchant,3
+1,Gendry,Hot Pie,3
+1,Greatjon Umber,Jaime Lannister,3
+1,Greatjon Umber,Tywin Lannister,3
+1,Hodor,Robb Stark,3
+1,Hodor,Theon Greyjoy,3
+1,Hodor,Tyrion Lannister,3
+1,Hoster Tully,Walder Frey,3
+1,Ilyn Payne,Sandor Clegane,3
+1,Irri,Jhiqui,3
+1,Irri,Viserys Targaryen,3
+1,Janos Slynt,Renly Baratheon,3
+1,Eddard Stark,Jeor Mormont,3
+1,Jeor Mormont,Robert Baratheon,3
+1,Joffrey Baratheon,Renly Baratheon,3
+1,Joffrey Baratheon,Tywin Lannister,3
+1,Joffrey Baratheon,Yoren,3
+1,Jon Snow,Robert Baratheon,3
+1,Jon Snow,Will,3
+1,Grand Maester Pycelle,Jon Arryn,3
+1,Jon Arryn,Robin Arryn,3
+1,Jorah Mormont,Rhaego,3
+1,Petyr Baelish,Stannis Baratheon,3
+1,Loras Tyrell,Robert Baratheon,3
+1,Lyanna Stark,Robert Baratheon,3
+1,Eddard Stark,Meryn Trant,3
+1,Mord,Robin Arryn,3
+1,Mord,Vardis Egen,3
+1,Eddard Stark,Mycah,3
+1,Myrcella Baratheon,Tyrion Lannister,3
+1,Eddard Stark,Pypar,3
+1,Eddard Stark,Will,3
+1,Osha,Rickon Stark,3
+1,Qotho,Rakharo,3
+1,Rakharo,Viserys Targaryen,3
+1,Rakharo,Wine Merchant,3
+1,Rast,Tyrion Lannister,3
+1,Renly Baratheon,Robb Stark,3
+1,Rickon Stark,Robb Stark,3
+1,Robin Arryn,Vardis Egen,3
+1,Theon Greyjoy,Walder Frey,3
+1,Lord Varys,Yoren,3
+1,Addam Marbrand,Tywin Lannister,2
+1,Aegon,Aerys Targaryen,2
+1,Aegon,Maester Aemon,2
+1,Aerys Targaryen,Barristan Selmy,2
+1,Aerys Targaryen,Catelyn Stark,2
+1,Aerys Targaryen,Jorah Mormont,2
+1,Aerys Targaryen,Maester Aemon,2
+1,Aerys Targaryen,Renly Baratheon,2
+1,Aerys Targaryen,Sansa Stark,2
+1,Aerys Targaryen,Septa Mordane,2
+1,Alliser Thorne,Maester Aemon,2
+1,Arya Stark,Illyrio Mopatis,2
+1,Arya Stark,Lommy Greenhands,2
+1,Arya Stark,Tyrion Lannister,2
+1,Bran Stark,Catspaw Assassin,2
+1,Catspaw Assassin,Robb Stark,2
+1,Baelor,Cersei Lannister,2
+1,Baelor,Sandor Clegane,2
+1,Baelor,Joffrey Baratheon,2
+1,Baelor,Grand Maester Pycelle,2
+1,Baelor,Sansa Stark,2
+1,Balon Greyjoy,Tyrion Lannister,2
+1,Benjen Stark,Catelyn Stark,2
+1,Benjen Stark,Cersei Lannister,2
+1,Benjen Stark,Jeor Mormont,2
+1,Benjen Stark,Robert Baratheon,2
+1,Beric Dondarrion,Robert Baratheon,2
+1,Borcas,Dareon,2
+1,Borcas,Pypar,2
+1,Bowen Marsh,Dareon,2
+1,Bowen Marsh,Pypar,2
+1,Bran Stark,Brandon,2
+1,Bran Stark,Sandor Clegane,2
+1,Brandon,Catelyn Stark,2
+1,Brandon,Jon Snow,2
+1,Brandon,Rickard Stark,2
+1,Bronn,Kevan Lannister,2
+1,Bronn,Marillion,2
+1,Catelyn Stark,Daenerys Targaryen,2
+1,Catelyn Stark,Sandor Clegane,2
+1,Catelyn Stark,Stevron Frey,2
+1,Cersei Lannister,Jeor Mormont,2
+1,Cersei Lannister,Lyanna Stark,2
+1,Cersei Lannister,Meryn Trant,2
+1,Cersei Lannister,Ros,2
+1,Cersei Lannister,Stannis Baratheon,2
+1,Cersei Lannister,Yoren,2
+1,Daenerys Targaryen,Jhiqui,2
+1,Daenerys Targaryen,Sansa Stark,2
+1,Dareon,Grenn,2
+1,Dareon,Jeor Mormont,2
+1,Dareon,Luke,2
+1,Dareon,Maester Aemon,2
+1,Dareon,Rast,2
+1,Doreah,Irogenia,2
+1,Doreah,Jhiqui,2
+1,Doreah,Jorah Mormont,2
+1,Irri,Khal Drogo,2
+1,Khal Drogo,Robert Baratheon,2
+1,Galbart,Greatjon Umber,2
+1,Galbart,Jonos Bracken,2
+1,Galbart,Robb Stark,2
+1,Gendry,Lord Varys,2
+1,Gendry,Yoren,2
+1,Eddard Stark,Greatjon Umber,2
+1,Greatjon Umber,Renly Baratheon,2
+1,Greatjon Umber,Rickard Karstark,2
+1,Greatjon Umber,Stannis Baratheon,2
+1,Greatjon Umber,Walder Frey,2
+1,Eddard Stark,High Septon,2
+1,Hodor,Osha,2
+1,Jaime Lannister,Sandor Clegane,2
+1,Robb Stark,Sandor Clegane,2
+1,Sandor Clegane,Yoren,2
+1,Hugh of the Vale,Jon Arryn,2
+1,Gregor Clegane,Hugh of the Vale,2
+1,Hugh of the Vale,Sansa Stark,2
+1,Illyrio Mopatis,Jorah Mormont,2
+1,Ilyn Payne,Meryn Trant,2
+1,Ilyn Payne,Lord Varys,2
+1,Jaime Lannister,Jon Arryn,2
+1,Jaime Lannister,Rickard Stark,2
+1,Jaime Lannister,Sansa Stark,2
+1,Jaime Lannister,Tysha,2
+1,Janos Slynt,Petyr Baelish,2
+1,Grand Maester Pycelle,Janos Slynt,2
+1,Jaremy Rykker,Jeor Mormont,2
+1,Jaremy Rykker,Othell Yarwyck,2
+1,Jaremy Rykker,Pypar,2
+1,Jeor Mormont,Joffrey Baratheon,2
+1,Joanna,Tyrion Lannister,2
+1,Joffrey Baratheon,Jon Snow,2
+1,Joffrey Baratheon,Tommen Baratheon,2
+1,Joffrey Baratheon,Will,2
+1,Jon Snow,Rodrik Cassel,2
+1,Jon Snow,Ros,2
+1,Jon Arryn,Lord Varys,2
+1,Jorah Mormont,Little Bird #7,2
+1,Eddard Stark,Jorah Mormont,2
+1,Jorah Mormont,Lord Varys,2
+1,Jory Cassel,Mhaegen,2
+1,Jory Cassel,Theon Greyjoy,2
+1,Joyeuse Erenford,Walder Frey,2
+1,Kevan Lannister,Leo Lefford,2
+1,Kevan Lannister,Shagga,2
+1,Lancel Lannister,Renly Baratheon,2
+1,Leo Lefford,Tyrion Lannister,2
+1,Loras Tyrell,Petyr Baelish,2
+1,Mhaegen,Petyr Baelish,2
+1,Petyr Baelish,Yoren,2
+1,Loras Tyrell,Mace Tyrell,2
+1,Luke,Pypar,2
+1,Maester Luwin,Robert Baratheon,2
+1,Maester Luwin,Rodrik Cassel,2
+1,Maester Luwin,Sansa Stark,2
+1,Marillion,Meryn Trant,2
+1,Marillion,Yoren,2
+1,Melessa Tarly,Samwell Tarly,2
+1,Mord,Rodrik Cassel,2
+1,Eddard Stark,Roose Bolton,2
+1,Eddard Stark,Ros,2
+1,Eddard Stark,Steffon,2
+1,Eddard Stark,Varly,2
+1,Old Nan,Theon Greyjoy,2
+1,Othell Yarwyck,Pypar,2
+1,Othor,Pypar,2
+1,Othor,Samwell Tarly,2
+1,Grand Maester Pycelle,Tywin Lannister,2
+1,Grand Maester Pycelle,Yoren,2
+1,Randyll Tarly,Samwell Tarly,2
+1,Renly Baratheon,Tomard,2
+1,Rhaegar Targaryen,Robert Baratheon,2
+1,Rhaego,Viserys Targaryen,2
+1,Rickard Karstark,Robb Stark,2
+1,Rickard Karstark,Theon Greyjoy,2
+1,Robb Stark,Stannis Baratheon,2
+1,Lord Varys,Robb Stark,2
+1,Robert Baratheon,Ros,2
+1,Robert Baratheon,Tommen Baratheon,2
+1,Rodrik Cassel,Tywin Lannister,2
+1,Sansa Stark,Stannis Baratheon,2
+1,Stannis Baratheon,Tomard,2
+1,Theon Greyjoy,Will,2
+1,Tyrion Lannister,Tysha,2
+1,Lord Varys,Tyrion Lannister,2
+2,Cersei Lannister,Tyrion Lannister,177
+2,Daenerys Targaryen,Jorah Mormont,119
+2,Arya Stark,Jaqen H'ghar,113
+2,Davos Seaworth,Stannis Baratheon,111
+2,Jon Snow,Ygritte,110
+2,Robb Stark,Talisa Maegyr,108
+2,Arya Stark,Tywin Lannister,103
+2,Lord Varys,Tyrion Lannister,103
+2,Shae,Tyrion Lannister,95
+2,Bronn,Tyrion Lannister,87
+2,Theon Greyjoy,Yara Greyjoy,87
+2,Catelyn Stark,Robb Stark,82
+2,Daenerys Targaryen,Xaro Xhoan Daxos,80
+2,Joffrey Baratheon,Tyrion Lannister,79
+2,Arya Stark,Gendry,78
+2,Cersei Lannister,Sansa Stark,73
+2,Jon Snow,Qhorin Halfhand,71
+2,Sansa Stark,Shae,60
+2,Balon Greyjoy,Theon Greyjoy,59
+2,Daenerys Targaryen,Spice King,58
+2,Davos Seaworth,Matthos Seaworth,57
+2,Melisandre,Stannis Baratheon,57
+2,Bran Stark,Osha,56
+2,Joffrey Baratheon,Sansa Stark,56
+2,Brienne of Tarth,Catelyn Stark,54
+2,Cersei Lannister,Joffrey Baratheon,50
+2,Brienne of Tarth,Jaime Lannister,49
+2,Grand Maester Pycelle,Tyrion Lannister,49
+2,Dagmer Cleftjaw,Theon Greyjoy,48
+2,Joffrey Baratheon,Sandor Clegane,48
+2,Maester Luwin,Theon Greyjoy,48
+2,Bran Stark,Theon Greyjoy,47
+2,Alton Lannister,Jaime Lannister,46
+2,Arya Stark,Hot Pie,43
+2,Davos Seaworth,Melisandre,40
+2,Sandor Clegane,Sansa Stark,40
+2,Renly Baratheon,Stannis Baratheon,40
+2,Janos Slynt,Tyrion Lannister,39
+2,Jon Snow,Samwell Tarly,39
+2,Loras Tyrell,Tyrion Lannister,38
+2,Jeor Mormont,Jon Snow,37
+2,Lancel Lannister,Tyrion Lannister,37
+2,Podrick Payne,Tyrion Lannister,37
+2,Osha,Theon Greyjoy,36
+2,Margaery Tyrell,Renly Baratheon,35
+2,Eddison Tollett,Samwell Tarly,34
+2,Grenn,Samwell Tarly,34
+2,Robb Stark,Roose Bolton,34
+2,Petyr Baelish,Tyrion Lannister,33
+2,Bran Stark,Rickon Stark,32
+2,Brienne of Tarth,Renly Baratheon,31
+2,Daenerys Targaryen,Kovarro,31
+2,Jaime Lannister,Robb Stark,31
+2,Catelyn Stark,Renly Baratheon,30
+2,Bran Stark,Maester Luwin,29
+2,Craster,Jeor Mormont,29
+2,Sandor Clegane,Tyrion Lannister,29
+2,Bran Stark,Hodor,28
+2,Gendry,Hot Pie,28
+2,Margaery Tyrell,Petyr Baelish,28
+2,Petyr Baelish,Tywin Lannister,28
+2,Qhorin Halfhand,Ygritte,28
+2,Cersei Lannister,Petyr Baelish,27
+2,Davos Seaworth,Salladhor Saan,27
+2,Eddison Tollett,Grenn,27
+2,Catelyn Stark,Jaime Lannister,25
+2,Cersei Lannister,Tommen Baratheon,25
+2,Sansa Stark,Tyrion Lannister,25
+2,Catelyn Stark,Petyr Baelish,24
+2,Cersei Lannister,Lancel Lannister,24
+2,Gilly,Samwell Tarly,24
+2,Loras Tyrell,Renly Baratheon,24
+2,Daenerys Targaryen,Pyat Pree,23
+2,Loras Tyrell,Margaery Tyrell,23
+2,Rodrik Cassel,Theon Greyjoy,23
+2,Alton Lannister,Robb Stark,22
+2,Hodor,Osha,22
+2,Lord Varys,Ros,22
+2,Black Lorren,Theon Greyjoy,21
+2,Cersei Lannister,Shae,21
+2,Matthos Seaworth,Stannis Baratheon,21
+2,Robb Stark,Theon Greyjoy,21
+2,Arya Stark,Yoren,20
+2,Daenerys Targaryen,Doreah,20
+2,Petyr Baelish,Renly Baratheon,20
+2,Spice King,Xaro Xhoan Daxos,20
+2,Stannis Baratheon,Tyrion Lannister,20
+2,Bran Stark,Rodrik Cassel,18
+2,Jorah Mormont,Quaithe,18
+2,Captain's Daughter,Theon Greyjoy,17
+2,Catelyn Stark,Rickard Karstark,17
+2,Cersei Lannister,Grand Maester Pycelle,17
+2,Craster,Jon Snow,17
+2,Daisy,Ros,17
+2,Amory Lorch,Arya Stark,16
+2,Arya Stark,Rorge,16
+2,Davos Seaworth,Maester Cressen,16
+2,Hodor,Rickon Stark,16
+2,Rattleshirt,Ygritte,16
+2,Balon Greyjoy,Yara Greyjoy,15
+2,Cersei Lannister,Tywin Lannister,15
+2,Daenerys Targaryen,Irri,15
+2,Jorah Mormont,Kovarro,15
+2,Loras Tyrell,Petyr Baelish,15
+2,Osha,Rickon Stark,15
+2,Amory Lorch,Tywin Lannister,14
+2,Maester Luwin,Osha,14
+2,Matthos Seaworth,Salladhor Saan,14
+2,Bronn,Sandor Clegane,13
+2,Catelyn Stark,Stannis Baratheon,13
+2,Cersei Lannister,Jaime Lannister,13
+2,Dontos Hollard,Joffrey Baratheon,13
+2,Doreah,Xaro Xhoan Daxos,13
+2,Haylene,Tyrion Lannister,13
+2,Jeor Mormont,Qhorin Halfhand,13
+2,Joffrey Baratheon,Meryn Trant,13
+2,Petyr Baelish,Ros,13
+2,Meryn Trant,Tyrion Lannister,13
+2,Myrcella Baratheon,Tyrion Lannister,13
+2,Cersei Lannister,Myrcella Baratheon,12
+2,Daenerys Targaryen,Rakharo,12
+2,Davos Seaworth,Renly Baratheon,12
+2,Jaime Lannister,Tyrion Lannister,12
+2,Joffrey Baratheon,Lancel Lannister,12
+2,Joffrey Baratheon,Robb Stark,12
+2,Jon Snow,Rattleshirt,12
+2,Jorah Mormont,Xaro Xhoan Daxos,12
+2,Gregor Clegane,Tywin Lannister,12
+2,Eddard Stark,Robb Stark,12
+2,Rickard Karstark,Robb Stark,12
+2,Bronn,Lord Varys,11
+2,Catelyn Stark,Talisa Maegyr,11
+2,Cersei Lannister,Janos Slynt,11
+2,Cersei Lannister,Lord Varys,11
+2,Lord Varys,Shae,11
+2,Tyrion Lannister,Tywin Lannister,11
+2,Bronn,Haylene,10
+2,Maester Cressen,Melisandre,10
+2,Daenerys Targaryen,Khal Drogo,10
+2,Gilly,Jon Snow,10
+2,Hot Pie,Lommy Greenhands,10
+2,Jeor Mormont,Samwell Tarly,10
+2,Kovarro,Xaro Xhoan Daxos,10
+2,Meryn Trant,Sansa Stark,10
+2,Eddard Stark,Tyrion Lannister,10
+2,Lord Varys,Podrick Payne,10
+2,Qhorin Halfhand,Rattleshirt,10
+2,Alton Lannister,Cersei Lannister,9
+2,Bronn,Joffrey Baratheon,9
+2,Catelyn Stark,Loras Tyrell,9
+2,Hodor,Maester Luwin,9
+2,Lancel Lannister,Sandor Clegane,9
+2,Jaqen H'ghar,Rorge,9
+2,Joffrey Baratheon,Ros,9
+2,Joffrey Baratheon,Stannis Baratheon,9
+2,Joffrey Baratheon,Tywin Lannister,9
+2,Kevan Lannister,Tywin Lannister,9
+2,Petyr Baelish,Sansa Stark,9
+2,Lord Varys,Petyr Baelish,9
+2,Mance Rayder,Qhorin Halfhand,9
+2,Pyat Pree,Xaro Xhoan Daxos,9
+2,Sansa Stark,Tommen Baratheon,9
+2,Amory Lorch,Yoren,8
+2,Arya Stark,Biter,8
+2,Arya Stark,Petyr Baelish,8
+2,Balon Greyjoy,Robb Stark,8
+2,Biter,Rorge,8
+2,Catelyn Stark,Jacks,8
+2,Catelyn Stark,Eddard Stark,8
+2,Eddison Tollett,Jon Snow,8
+2,Jaime Lannister,Tywin Lannister,8
+2,Joffrey Baratheon,Loras Tyrell,8
+2,Joffrey Baratheon,Myrcella Baratheon,8
+2,Petyr Baelish,Stannis Baratheon,8
+2,Mandon Moore,Tyrion Lannister,8
+2,Melisandre,Renly Baratheon,8
+2,Grand Maester Pycelle,Lord Varys,8
+2,Reginald Lannister,Tywin Lannister,8
+2,Renly Baratheon,Robb Stark,8
+2,Robb Stark,Tywin Lannister,8
+2,Arya Stark,Cersei Lannister,7
+2,Arya Stark,Polliver,7
+2,Arya Stark,Robb Stark,7
+2,Black Lorren,Dagmer Cleftjaw,7
+2,Bran Stark,Robb Stark,7
+2,Brienne of Tarth,Jacks,7
+2,Brienne of Tarth,Loras Tyrell,7
+2,Daisy,Joffrey Baratheon,7
+2,Doreah,Jorah Mormont,7
+2,Gendry,Yoren,7
+2,Jaime Lannister,Joffrey Baratheon,7
+2,Joffrey Baratheon,Petyr Baelish,7
+2,Joffrey Baratheon,Lord Varys,7
+2,Theon Greyjoy,Winterfell Shepherd,7
+2,Arya Stark,Lommy Greenhands,6
+2,Arya Stark,Gregor Clegane,6
+2,Arya Stark,Sansa Stark,6
+2,Bran Stark,Dagmer Cleftjaw,6
+2,Bran Stark,Farlen,6
+2,Bronn,Lancel Lannister,6
+2,Bronn,Grand Maester Pycelle,6
+2,Catelyn Stark,Sansa Stark,6
+2,Cersei Lannister,Sandor Clegane,6
+2,Cersei Lannister,Eddard Stark,6
+2,Cersei Lannister,Robert Baratheon,6
+2,Craster,Gilly,6
+2,Gendry,Tickler,6
+2,Grenn,Jon Snow,6
+2,Joffrey Baratheon,Tommen Baratheon,6
+2,Lommy Greenhands,Polliver,6
+2,Mance Rayder,Ygritte,6
+2,Mandon Moore,Podrick Payne,6
+2,Rickon Stark,Theon Greyjoy,6
+2,Robb Stark,Stannis Baratheon,6
+2,Roose Bolton,Talisa Maegyr,6
+2,Alton Lannister,Torrhen Karstark,5
+2,Arya Stark,Catelyn Stark,5
+2,Arya Stark,Joffrey Baratheon,5
+2,Arya Stark,Tickler,5
+2,Balon Greyjoy,Eddard Stark,5
+2,Biter,Jaqen H'ghar,5
+2,Brienne of Tarth,Margaery Tyrell,5
+2,Brienne of Tarth,Robb Stark,5
+2,Brienne of Tarth,Stannis Baratheon,5
+2,Bronn,Meryn Trant,5
+2,Catelyn Stark,Margaery Tyrell,5
+2,Catelyn Stark,Tyrion Lannister,5
+2,Cersei Lannister,Loras Tyrell,5
+2,Cersei Lannister,Stannis Baratheon,5
+2,Craster,Samwell Tarly,5
+2,Maester Cressen,Stannis Baratheon,5
+2,Dagmer Cleftjaw,Maester Luwin,5
+2,Drowned Priest,Theon Greyjoy,5
+2,Gerard,Renly Baratheon,5
+2,Hodor,Theon Greyjoy,5
+2,Meryn Trant,Sandor Clegane,5
+2,Eddard Stark,Jaime Lannister,5
+2,Joffrey Baratheon,Podrick Payne,5
+2,Joffrey Baratheon,Robert Baratheon,5
+2,Jon Snow,Mance Rayder,5
+2,Jorah Mormont,Pyat Pree,5
+2,Loras Tyrell,Stannis Baratheon,5
+2,Maester Luwin,Rodrik Cassel,5
+2,Myrcella Baratheon,Sansa Stark,5
+2,Myrcella Baratheon,Tommen Baratheon,5
+2,Eddard Stark,Theon Greyjoy,5
+2,Grand Maester Pycelle,Timett,5
+2,Qhorin Halfhand,Samwell Tarly,5
+2,Robb Stark,Rodrik Cassel,5
+2,Robb Stark,Sansa Stark,5
+2,Robert Baratheon,Stannis Baratheon,5
+2,Lord Varys,Tywin Lannister,5
+2,Aerys Targaryen,Jaime Lannister,4
+2,Alton Lannister,Rickard Karstark,4
+2,Arya Stark,Eddard Stark,4
+2,Barra,Mhaegen,4
+2,Bronn,Sansa Stark,4
+2,Bronn,Timett,4
+2,Catelyn Stark,Colen of Greenpools,4
+2,Catelyn Stark,Roose Bolton,4
+2,Cersei Lannister,Podrick Payne,4
+2,Cersei Lannister,Robb Stark,4
+2,Daenerys Targaryen,Quaithe,4
+2,Daenerys Targaryen,Rhaego,4
+2,Daenerys Targaryen,Silk King,4
+2,Dagmer Cleftjaw,Rickon Stark,4
+2,Dontos Hollard,Meryn Trant,4
+2,Doreah,Irri,4
+2,Doreah,Kovarro,4
+2,Eddison Tollett,Gilly,4
+2,Gendry,Jaqen H'ghar,4
+2,Gendry,Lommy Greenhands,4
+2,Gendry,Tywin Lannister,4
+2,Haylene,Sandor Clegane,4
+2,Haylene,Joffrey Baratheon,4
+2,Podrick Payne,Sandor Clegane,4
+2,Ilyn Payne,Sansa Stark,4
+2,Ilyn Payne,Shae,4
+2,Jaime Lannister,Rickard Karstark,4
+2,Jaime Lannister,Stannis Baratheon,4
+2,Janos Slynt,Joffrey Baratheon,4
+2,Janos Slynt,Petyr Baelish,4
+2,Janos Slynt,Mhaegen,4
+2,Janos Slynt,Ros,4
+2,Joffrey Baratheon,Mandon Moore,4
+2,Joffrey Baratheon,Margaery Tyrell,4
+2,Eddard Stark,Jon Snow,4
+2,Lancel Lannister,Sansa Stark,4
+2,Grand Maester Pycelle,Petyr Baelish,4
+2,Maester Luwin,Rickon Stark,4
+2,Matthos Seaworth,Melisandre,4
+2,Eddard Stark,Robert Baratheon,4
+2,Eddard Stark,Stannis Baratheon,4
+2,Rickard Karstark,Torrhen Karstark,4
+2,Robb Stark,Yara Greyjoy,4
+2,Lord Varys,Stannis Baratheon,4
+2,Alton Lannister,Tyrion Lannister,3
+2,Amory Lorch,Jaqen H'ghar,3
+2,Amory Lorch,Polliver,3
+2,Arya Stark,Sandor Clegane,3
+2,Arya Stark,Visenya,3
+2,Black Lorren,Rodrik Cassel,3
+2,Bran Stark,Joffrey Baratheon,3
+2,Bran Stark,Winterfell Shepherd,3
+2,Bronn,Janos Slynt,3
+2,Bronn,Podrick Payne,3
+2,Bronn,Tywin Lannister,3
+2,Catelyn Stark,Joffrey Baratheon,3
+2,Cersei Lannister,Ilyn Payne,3
+2,Cersei Lannister,Mandon Moore,3
+2,Cersei Lannister,Meryn Trant,3
+2,Craster,Eddison Tollett,3
+2,Daenerys Targaryen,Malakko,3
+2,Dagmer Cleftjaw,Osha,3
+2,Dagmer Cleftjaw,Rodrik Cassel,3
+2,Khal Drogo,Rhaego,3
+2,Farlen,Theon Greyjoy,3
+2,Gendry,Gregor Clegane,3
+2,Gendry,Rorge,3
+2,Hot Pie,Jaqen H'ghar,3
+2,Gregor Clegane,Hot Pie,3
+2,Sandor Clegane,Shae,3
+2,Irri,Kovarro,3
+2,Irri,Xaro Xhoan Daxos,3
+2,Jaime Lannister,Matthos Seaworth,3
+2,Jaime Lannister,Robert Baratheon,3
+2,Jaime Lannister,Torrhen Karstark,3
+2,Janos Slynt,Podrick Payne,3
+2,Janos Slynt,Lord Varys,3
+2,Jaqen H'ghar,Tywin Lannister,3
+2,Eddard Stark,Joffrey Baratheon,3
+2,Grand Maester Pycelle,Joffrey Baratheon,3
+2,Joffrey Baratheon,Talisa Maegyr,3
+2,Eddard Stark,Jon Arryn,3
+2,Jorah Mormont,Spice King,3
+2,Kovarro,Malakko,3
+2,Kovarro,Pyat Pree,3
+2,Lancel Lannister,Stannis Baratheon,3
+2,Petyr Baelish,Robb Stark,3
+2,Petyr Baelish,Robin Arryn,3
+2,Grand Maester Pycelle,Loras Tyrell,3
+2,Loras Tyrell,Tywin Lannister,3
+2,Lord Portan,Maester Luwin,3
+2,Maester Luwin,Winterfell Shepherd,3
+2,Malakko,Xaro Xhoan Daxos,3
+2,Mance Rayder,Rattleshirt,3
+2,Gregor Clegane,Polliver,3
+2,Myrcella Baratheon,Robin Arryn,3
+2,Eddard Stark,Lord Varys,3
+2,Eddard Stark,Yara Greyjoy,3
+2,Grand Maester Pycelle,Podrick Payne,3
+2,Podrick Payne,Shae,3
+2,Pyat Pree,Spice King,3
+2,Grand Maester Pycelle,Robert Baratheon,3
+2,Grand Maester Pycelle,Tywin Lannister,3
+2,Quent,Robb Stark,3
+2,Renly Baratheon,Robert Baratheon,3
+2,Robb Stark,Septon,3
+2,Robert Baratheon,Tyrion Lannister,3
+2,Robin Arryn,Tyrion Lannister,3
+2,Rorge,Yoren,3
+2,Sansa Stark,Tywin Lannister,3
+2,Shae,Tommen Baratheon,3
+2,Stannis Baratheon,Tywin Lannister,3
+2,Lord Varys,Theon Greyjoy,3
+2,Timett,Tyrion Lannister,3
+2,Tommen Baratheon,Tyrion Lannister,3
+2,Aegon,Arya Stark,2
+2,Aerys Targaryen,Grand Maester Pycelle,2
+2,Aerys Targaryen,Robert Baratheon,2
+2,Aerys Targaryen,Tywin Lannister,2
+2,Alton Lannister,Talisa Maegyr,2
+2,Amory Lorch,Hot Pie,2
+2,Arya Stark,Kevan Lannister,2
+2,Arya Stark,Reginald Lannister,2
+2,Arya Stark,Rhaenys,2
+2,Arya Stark,Syrio Forel,2
+2,Arya Stark,Tyrion Lannister,2
+2,Balon Greyjoy,Catelyn Stark,2
+2,Barra,Janos Slynt,2
+2,Benjen Stark,Craster,2
+2,Billy,Rickon Stark,2
+2,Biter,Yoren,2
+2,Black Lorren,Maester Luwin,2
+2,Black Lorren,Osha,2
+2,Boros,Joffrey Baratheon,2
+2,Bran Stark,Catelyn Stark,2
+2,Bran Stark,Sansa Stark,2
+2,Brienne of Tarth,Colen of Greenpools,2
+2,Brienne of Tarth,Davos Seaworth,2
+2,Brienne of Tarth,Petyr Baelish,2
+2,Brienne of Tarth,Melisandre,2
+2,Brienne of Tarth,Rickard Karstark,2
+2,Bronn,Cersei Lannister,2
+2,Bronn,Shae,2
+2,Catelyn Stark,Davos Seaworth,2
+2,Catelyn Stark,Melisandre,2
+2,Catelyn Stark,Rickon Stark,2
+2,Cersei Lannister,Davos Seaworth,2
+2,Cersei Lannister,Haylene,2
+2,Cersei Lannister,Joanna,2
+2,Cersei Lannister,Matthos Seaworth,2
+2,Cersei Lannister,Salladhor Saan,2
+2,Colen of Greenpools,Loras Tyrell,2
+2,Colen of Greenpools,Margaery Tyrell,2
+2,Colen of Greenpools,Renly Baratheon,2
+2,Craster,Mance Rayder,2
+2,Maester Cressen,Matthos Seaworth,2
+2,Dagmer Cleftjaw,Farlen,2
+2,Dagmer Cleftjaw,Hodor,2
+2,Dagmer Cleftjaw,Yara Greyjoy,2
+2,Davos Seaworth,Father Seaworth,2
+2,Davos Seaworth,Joffrey Baratheon,2
+2,Davos Seaworth,Loras Tyrell,2
+2,Davos Seaworth,Marya,2
+2,Davos Seaworth,Robb Stark,2
+2,Davos Seaworth,Robert Baratheon,2
+2,Dontos Hollard,Sansa Stark,2
+2,Eddison Tollett,Jeor Mormont,2
+2,Farlen,Rickon Stark,2
+2,Frey Daughter,Robb Stark,2
+2,Eddard Stark,Gendry,2
+2,Gilly,Grenn,2
+2,Harren,Tywin Lannister,2
+2,Haylene,Podrick Payne,2
+2,High Septon,Myrcella Baratheon,2
+2,Hot Pie,Polliver,2
+2,Hot Pie,Tickler,2
+2,Eddard Stark,Sandor Clegane,2
+2,Sandor Clegane,Stannis Baratheon,2
+2,Sandor Clegane,Tommen Baratheon,2
+2,Ilyn Payne,Lancel Lannister,2
+2,Ilyn Payne,Tommen Baratheon,2
+2,Irri,Jorah Mormont,2
+2,Jacks,Jaime Lannister,2
+2,Jaime Lannister,Jon Snow,2
+2,Jaime Lannister,Petyr Baelish,2
+2,Grand Maester Pycelle,Janos Slynt,2
+2,Jaqen H'ghar,Yoren,2
+2,Jeor Mormont,Tyrion Lannister,2
+2,Joffrey Baratheon,Matthos Seaworth,2
+2,Joffrey Baratheon,Renly Baratheon,2
+2,Joffrey Baratheon,Shae,2
+2,Grand Maester Pycelle,Jon Arryn,2
+2,Jon Arryn,Robert Baratheon,2
+2,Jorah Mormont,Malakko,2
+2,Kevan Lannister,Stannis Baratheon,2
+2,Kovarro,Spice King,2
+2,Lancel Lannister,Shae,2
+2,Lancel Lannister,Tommen Baratheon,2
+2,Myrcella Baratheon,Petyr Baelish,2
+2,Loras Tyrell,Melisandre,2
+2,Loras Tyrell,Robb Stark,2
+2,Loras Tyrell,Tommen Baratheon,2
+2,Lysa Arryn,Tyrion Lannister,2
+2,Margaery Tyrell,Stannis Baratheon,2
+2,Margaery Tyrell,Tywin Lannister,2
+2,Matthos Seaworth,Robert Baratheon,2
+2,Melessa Tarly,Samwell Tarly,2
+2,Meryn Trant,Tommen Baratheon,2
+2,Mhaegen,Ros,2
+2,Myrcella Baratheon,Robert Baratheon,2
+2,Myrcella Baratheon,Trystane Martell,2
+2,Eddard Stark,Rodrik Cassel,2
+2,Eddard Stark,Sansa Stark,2
+2,Eddard Stark,Tywin Lannister,2
+2,Osha,Robb Stark,2
+2,Polliver,Tywin Lannister,2
+2,Protester,Tyrion Lannister,2
+2,Quaithe,Xaro Xhoan Daxos,2
+2,Ramsay Snow,Roose Bolton,2
+2,Randyll Tarly,Samwell Tarly,2
+2,Rennick,Robb Stark,2
+2,Rhaenys,Visenya,2
+2,Rickard Karstark,Roose Bolton,2
+2,Rickard Karstark,Talisa Maegyr,2
+2,Rickon Stark,Rodrik Cassel,2
+2,Robert Baratheon,Theon Greyjoy,2
+2,Robert Baratheon,Tommen Baratheon,2
+2,Septon,Talisa Maegyr,2
+2,Shae,Tywin Lannister,2
+2,Silk King,Spice King,2
+2,Talisa Maegyr,Torrhen Karstark,2
+2,Theon Greyjoy,Torrhen Karstark,2
+2,Theon Greyjoy,Tyrion Lannister,2
+2,Trystane Martell,Tyrion Lannister,2
+3,Jon Snow,Ygritte,159
+3,Brienne of Tarth,Jaime Lannister,127
+3,Tyrion Lannister,Tywin Lannister,115
+3,Ramsay Snow,Theon Greyjoy,114
+3,Cersei Lannister,Tyrion Lannister,95
+3,Gilly,Samwell Tarly,95
+3,Robb Stark,Talisa Maegyr,89
+3,Sansa Stark,Tyrion Lannister,85
+3,Arya Stark,Sandor Clegane,79
+3,Davos Seaworth,Stannis Baratheon,77
+3,Shae,Tyrion Lannister,75
+3,Bronn,Tyrion Lannister,71
+3,Daenerys Targaryen,Jorah Mormont,69
+3,Bran Stark,Osha,68
+3,Daenerys Targaryen,Missandei,67
+3,Bran Stark,Jojen Reed,65
+3,Joffrey Baratheon,Margaery Tyrell,64
+3,Arya Stark,Thoros of Myr,63
+3,Margaery Tyrell,Sansa Stark,63
+3,Jaime Lannister,Locke,59
+3,Barristan Selmy,Jorah Mormont,57
+3,Cersei Lannister,Tywin Lannister,57
+3,Cersei Lannister,Joffrey Baratheon,54
+3,Catelyn Stark,Robb Stark,52
+3,Kraznys mo Nakloz,Missandei,52
+3,Jaime Lannister,Qyburn,51
+3,Davos Seaworth,Gendry,50
+3,Joffrey Baratheon,Tywin Lannister,49
+3,Melisandre,Stannis Baratheon,49
+3,Edmure Tully,Robb Stark,46
+3,Gendry,Melisandre,46
+3,Arya Stark,Gendry,45
+3,Sansa Stark,Shae,45
+3,Bran Stark,Hodor,39
+3,Davos Seaworth,Shireen Baratheon,38
+3,Lord Varys,Olenna Tyrell,38
+3,Rickard Karstark,Robb Stark,38
+3,Barristan Selmy,Daenerys Targaryen,37
+3,Jon Snow,Orell,37
+3,Daario Naharis,Daenerys Targaryen,36
+3,Jon Snow,Mance Rayder,36
+3,Petyr Baelish,Sansa Stark,36
+3,Podrick Payne,Tyrion Lannister,36
+3,Olenna Tyrell,Tywin Lannister,35
+3,Jon Snow,Tormund Giantsbane,34
+3,Meera Reed,Osha,34
+3,Arya Stark,Beric Dondarrion,33
+3,Catelyn Stark,Talisa Maegyr,33
+3,Cersei Lannister,Margaery Tyrell,33
+3,Davos Seaworth,Melisandre,33
+3,Orell,Ygritte,32
+3,Loras Tyrell,Sansa Stark,31
+3,Olenna Tyrell,Tyrion Lannister,31
+3,Olenna Tyrell,Sansa Stark,30
+3,Orell,Tormund Giantsbane,30
+3,Bran Stark,Meera Reed,29
+3,Jaime Lannister,Roose Bolton,29
+3,Tormund Giantsbane,Ygritte,29
+3,Beric Dondarrion,Thoros of Myr,28
+3,Davos Seaworth,Salladhor Saan,28
+3,Jojen Reed,Osha,28
+3,Petyr Baelish,Tyrion Lannister,28
+3,Robb Stark,Walder Frey,28
+3,Brynden Tully,Catelyn Stark,27
+3,Joffrey Baratheon,Tyrion Lannister,27
+3,Anguy,Arya Stark,26
+3,Bran Stark,Rickon Stark,26
+3,Beric Dondarrion,Sandor Clegane,25
+3,Lord Varys,Ros,25
+3,Cersei Lannister,Olenna Tyrell,24
+3,Jojen Reed,Meera Reed,24
+3,Lord Varys,Tyrion Lannister,24
+3,Daenerys Targaryen,Kraznys mo Nakloz,23
+3,Hodor,Jojen Reed,23
+3,Roose Bolton,Walder Frey,23
+3,Joffrey Baratheon,Sansa Stark,22
+3,Myranda,Violet,22
+3,Lord Varys,Shae,22
+3,Loras Tyrell,Margaery Tyrell,21
+3,Margaery Tyrell,Olenna Tyrell,21
+3,Selyse Baratheon,Stannis Baratheon,21
+3,Anguy,Sandor Clegane,20
+3,Anguy,Thoros of Myr,20
+3,Bronn,Podrick Payne,20
+3,Gendry,Thoros of Myr,20
+3,Catelyn Stark,Walder Frey,19
+3,Daenerys Targaryen,Radzai,19
+3,Jeor Mormont,Rast,19
+3,Master Torturer,Theon Greyjoy,19
+3,Brynden Tully,Edmure Tully,18
+3,Bran Stark,Samwell Tarly,17
+3,Brynden Tully,Robb Stark,17
+3,Craster,Jeor Mormont,17
+3,Daario Naharis,Jorah Mormont,17
+3,Daario Naharis,Mero,17
+3,Grenn,Rast,17
+3,Sandor Clegane,Thoros of Myr,17
+3,Robb Stark,Roose Bolton,17
+3,Cersei Lannister,Petyr Baelish,16
+3,Daenerys Targaryen,Mero,16
+3,Lord Varys,Petyr Baelish,16
+3,Osha,Rickon Stark,16
+3,Shireen Baratheon,Stannis Baratheon,16
+3,Arya Stark,Hot Pie,15
+3,Brienne of Tarth,Locke,15
+3,Catelyn Stark,Edmure Tully,15
+3,Cersei Lannister,Loras Tyrell,15
+3,Bran Stark,Catelyn Stark,14
+3,Hodor,Meera Reed,14
+3,Hodor,Osha,14
+3,Jaime Lannister,Steelshanks Walton,14
+3,Mance Rayder,Tormund Giantsbane,14
+3,Melisandre,Thoros of Myr,14
+3,Catelyn Stark,Roose Bolton,13
+3,Craster,Karl Tanner,13
+3,Jorah Mormont,Missandei,13
+3,Meera Reed,Rickon Stark,13
+3,Mero,Prendahl na Ghezn,13
+3,Rast,Samwell Tarly,13
+3,Balon Greyjoy,Theon Greyjoy,12
+3,Daenerys Targaryen,Grey Worm,12
+3,Eddison Tollett,Grenn,12
+3,Edmure Tully,Roslin Frey,12
+3,Grey Worm,Jorah Mormont,12
+3,Jojen Reed,Samwell Tarly,12
+3,Martyn Lannister,Talisa Maegyr,12
+3,Myranda,Theon Greyjoy,12
+3,Ros,Shae,12
+3,Theon Greyjoy,Violet,12
+3,Anguy,Beric Dondarrion,11
+3,Anguy,Gendry,11
+3,Balon Greyjoy,Yara Greyjoy,11
+3,Eddison Tollett,Rast,11
+3,Jaime Lannister,Tywin Lannister,11
+3,Loras Tyrell,Olyvar,11
+3,Sansa Stark,Tywin Lannister,11
+3,Cersei Lannister,Jaime Lannister,10
+3,Cersei Lannister,Meryn Trant,10
+3,Edmure Tully,Walder Frey,10
+3,Gilly,Maester Aemon,10
+3,Jeor Mormont,Samwell Tarly,10
+3,Locke,Roose Bolton,10
+3,Loras Tyrell,Olenna Tyrell,10
+3,Loras Tyrell,Tyrion Lannister,10
+3,Maester Aemon,Samwell Tarly,10
+3,Mance Rayder,Orell,10
+3,Mance Rayder,Ygritte,10
+3,Meryn Trant,Tyrion Lannister,10
+3,Talisa Maegyr,Walder Frey,10
+3,Lord Varys,Tywin Lannister,10
+3,Brienne of Tarth,Roose Bolton,9
+3,Gendry,Hot Pie,9
+3,Gendry,Stannis Baratheon,9
+3,Grenn,Samwell Tarly,9
+3,Hodor,Rickon Stark,9
+3,Jojen Reed,Rickon Stark,9
+3,Baby Sam,Gilly,9
+3,Baby Sam,Samwell Tarly,9
+3,Loras Tyrell,Tywin Lannister,9
+3,Grand Maester Pycelle,Tyrion Lannister,9
+3,Robb Stark,Tywin Lannister,9
+3,Roose Bolton,Tywin Lannister,9
+3,Black Walder Rivers,Robb Stark,8
+3,Bran Stark,Jon Snow,8
+3,Bronn,Meryn Trant,8
+3,Brynden Tully,Roose Bolton,8
+3,Brynden Tully,Talisa Maegyr,8
+3,Catelyn Stark,Jaime Lannister,8
+3,Craster,Rast,8
+3,Daenerys Targaryen,Prendahl na Ghezn,8
+3,Eddison Tollett,Samwell Tarly,8
+3,Edmure Tully,Talisa Maegyr,8
+3,Farmer,Jon Snow,8
+3,Gilly,Meera Reed,8
+3,Hodor,Samwell Tarly,8
+3,Jeor Mormont,Karl Tanner,8
+3,Joffrey Baratheon,Loras Tyrell,8
+3,Joffrey Baratheon,Olenna Tyrell,8
+3,Jon Snow,Samwell Tarly,8
+3,Meera Reed,Samwell Tarly,8
+3,Meryn Trant,Taryn,8
+3,Roslin Frey,Walder Frey,8
+3,Barristan Selmy,Missandei,7
+3,Beric Dondarrion,Gendry,7
+3,Catelyn Stark,Hoster Tully,7
+3,Cersei Lannister,Grand Maester Pycelle,7
+3,Cersei Lannister,Sansa Stark,7
+3,Daario Naharis,Missandei,7
+3,Daario Naharis,Prendahl na Ghezn,7
+3,Edmure Tully,Lothar Frey,7
+3,Farmer,Tormund Giantsbane,7
+3,Grenn,Jeor Mormont,7
+3,Grand Maester Pycelle,Tywin Lannister,7
+3,Roose Bolton,Talisa Maegyr,7
+3,Lord Varys,Sansa Stark,7
+3,Theon Greyjoy,Yara Greyjoy,7
+3,Barristan Selmy,Daario Naharis,6
+3,Beric Dondarrion,Melisandre,6
+3,Brienne of Tarth,Catelyn Stark,6
+3,Brynden Tully,Walder Frey,6
+3,Catelyn Stark,Joyeuse Erenford,6
+3,Daario Naharis,Grey Worm,6
+3,Eddison Tollett,Jeor Mormont,6
+3,Farmer,Ygritte,6
+3,Hot Pie,Thoros of Myr,6
+3,Jaime Lannister,Renly Baratheon,6
+3,Jorah Mormont,Mero,6
+3,Mace Tyrell,Olenna Tyrell,6
+3,Mero,Missandei,6
+3,Eddard Stark,Sansa Stark,6
+3,Robb Stark,Roslin Frey,6
+3,Robb Stark,Theon Greyjoy,6
+3,Arya Stark,Melisandre,5
+3,Barristan Selmy,Grey Worm,5
+3,Barristan Selmy,Robert Baratheon,5
+3,Black Walder Rivers,Edmure Tully,5
+3,Black Walder Rivers,Lothar Frey,5
+3,Bran Stark,Eddard Stark,5
+3,Brynden Tully,Rickard Karstark,5
+3,Catelyn Stark,Rickard Karstark,5
+3,Cersei Lannister,Lord Varys,5
+3,Craster,Samwell Tarly,5
+3,Gendry,Sandor Clegane,5
+3,Hoster Tully,Robb Stark,5
+3,Eddard Stark,Joffrey Baratheon,5
+3,Grand Maester Pycelle,Joffrey Baratheon,5
+3,Jojen Reed,Jon Snow,5
+3,Jon Snow,Pypar,5
+3,Jorah Mormont,Kraznys mo Nakloz,5
+3,Jorah Mormont,Robert Baratheon,5
+3,Margaery Tyrell,Tyrion Lannister,5
+3,Martyn Lannister,Willem Lannister,5
+3,Pypar,Samwell Tarly,5
+3,Ramsay Snow,Roose Bolton,5
+3,Randyll Tarly,Samwell Tarly,5
+3,Robb Stark,Sansa Stark,5
+3,Arya Stark,Cersei Lannister,4
+3,Arya Stark,Joffrey Baratheon,4
+3,Balon Greyjoy,Ramsay Snow,4
+3,Bran Stark,Orell,4
+3,Bran Stark,Robb Stark,4
+3,Bronn,Joffrey Baratheon,4
+3,Catelyn Stark,Roslin Frey,4
+3,Cersei Lannister,Taryn,4
+3,Edmure Tully,Frey Septon,4
+3,Edmure Tully,Rickard Karstark,4
+3,Farmer,Orell,4
+3,Gilly,Jojen Reed,4
+3,Greizhen mo Ullhor,Missandei,4
+3,Jaime Lannister,Tyrion Lannister,4
+3,Joffrey Baratheon,Meryn Trant,4
+3,Joffrey Baratheon,Lord Varys,4
+3,Joyeuse Erenford,Robb Stark,4
+3,Joyeuse Erenford,Talisa Maegyr,4
+3,Joyeuse Erenford,Walder Frey,4
+3,Grand Maester Pycelle,Petyr Baelish,4
+3,Petyr Baelish,Tywin Lannister,4
+3,Locke,Tywin Lannister,4
+3,Mance Rayder,Rattleshirt,4
+3,Rattleshirt,Tormund Giantsbane,4
+3,Rattleshirt,Ygritte,4
+3,Lothar Frey,Walder Frey,4
+3,Marei,Tyrion Lannister,4
+3,Margaery Tyrell,Renly Baratheon,4
+3,Margaery Tyrell,Tywin Lannister,4
+3,Melisandre,Robert Baratheon,4
+3,Grand Maester Pycelle,Lord Varys,4
+3,Qyburn,Roose Bolton,4
+3,Qyburn,Talisa Maegyr,4
+3,Ramsay Snow,Yara Greyjoy,4
+3,Rickard Karstark,Roose Bolton,4
+3,Robert Baratheon,Stannis Baratheon,4
+3,Roslin Frey,Talisa Maegyr,4
+3,Lord Varys,Sorcerer,4
+3,Taryn,Tyrion Lannister,4
+3,Aerys Targaryen,Barristan Selmy,3
+3,Aerys Targaryen,Robert Baratheon,3
+3,Anguy,Melisandre,3
+3,Beric Dondarrion,Gregor Clegane,3
+3,Beric Dondarrion,Eddard Stark,3
+3,Black Walder Rivers,Brynden Tully,3
+3,Black Walder Rivers,Catelyn Stark,3
+3,Bran Stark,Gilly,3
+3,Brandon,Catelyn Stark,3
+3,Brandon,Jojen Reed,3
+3,Brienne of Tarth,Selwyn,3
+3,Bronn,Cersei Lannister,3
+3,Bronn,Sansa Stark,3
+3,Brynden Tully,Lothar Frey,3
+3,Catelyn Stark,Tyrion Lannister,3
+3,Craster,Grenn,3
+3,Daenerys Targaryen,Greizhen mo Ullhor,3
+3,Edmure Tully,Roose Bolton,3
+3,Farmer,Jojen Reed,3
+3,Gendry,Robert Baratheon,3
+3,Gilly,Hodor,3
+3,Gilly,Randyll Tarly,3
+3,High Septon,Joffrey Baratheon,3
+3,High Septon,Margaery Tyrell,3
+3,Hodor,Orell,3
+3,Hoster Tully,Walder Frey,3
+3,Joffrey Baratheon,Sandor Clegane,3
+3,Jaime Lannister,Robb Stark,3
+3,Jaime Lannister,Selwyn,3
+3,Joanna,Tywin Lannister,3
+3,Joffrey Baratheon,Renly Baratheon,3
+3,Joffrey Baratheon,Robb Stark,3
+3,Joffrey Baratheon,Shae,3
+3,Eddard Stark,Jojen Reed,3
+3,Jojen Reed,Orell,3
+3,Jon Snow,Rattleshirt,3
+3,Eddard Stark,Jon Snow,3
+3,Jon Snow,Osha,3
+3,Olyvar,Petyr Baelish,3
+3,Petyr Baelish,Ros,3
+3,Petyr Baelish,Shae,3
+3,Loras Tyrell,Mace Tyrell,3
+3,Lothar Frey,Robb Stark,3
+3,Mace Tyrell,Margaery Tyrell,3
+3,Meera Reed,Orell,3
+3,Merry Frey,Walder Frey,3
+3,Meryn Trant,Podrick Payne,3
+3,Missandei,Prendahl na Ghezn,3
+3,Missandei,Radzai,3
+3,Gregor Clegane,Robb Stark,3
+3,Eddard Stark,Robb Stark,3
+3,Eddard Stark,Robert Baratheon,3
+3,Eddard Stark,Lord Varys,3
+3,Olenna Tyrell,Podrick Payne,3
+3,Olenna Tyrell,Robert Baratheon,3
+3,Orell,Osha,3
+3,Orell,Rickon Stark,3
+3,Podrick Payne,Shae,3
+3,Qyburn,Robb Stark,3
+3,Ramsay Snow,Robb Stark,3
+3,Renly Baratheon,Stannis Baratheon,3
+3,Rickard Karstark,Talisa Maegyr,3
+3,Rickard Karstark,Willem Lannister,3
+3,Robb Stark,Stannis Baratheon,3
+3,Robb Stark,Tyrion Lannister,3
+3,Robert Baratheon,Thoros of Myr,3
+3,Roose Bolton,Steelshanks Walton,3
+3,Roose Bolton,Theon Greyjoy,3
+3,Ros,Tyrion Lannister,3
+3,Sorcerer,Tyrion Lannister,3
+3,Stannis Baratheon,Tywin Lannister,3
+3,Aegon,Davos Seaworth,2
+3,Aegon,Shireen Baratheon,2
+3,Aerys Targaryen,Jaime Lannister,2
+3,Aerys Targaryen,Joffrey Baratheon,2
+3,Aerys Targaryen,Eddard Stark,2
+3,Anguy,Hot Pie,2
+3,Arya Stark,Catelyn Stark,2
+3,Arya Stark,Ilyn Payne,2
+3,Arya Stark,Meryn Trant,2
+3,Arya Stark,Mycah,2
+3,Arya Stark,Robb Stark,2
+3,Arya Stark,Roose Bolton,2
+3,Arya Stark,Sansa Stark,2
+3,Balerion,Davos Seaworth,2
+3,Balon Greyjoy,Robb Stark,2
+3,Balon Greyjoy,Roose Bolton,2
+3,Barristan Selmy,Kraznys mo Nakloz,2
+3,Barristan Selmy,Radzai,2
+3,Bert,Shireen Baratheon,2
+3,Black Walder Rivers,Joyeuse Erenford,2
+3,Boros,Meryn Trant,2
+3,Bran Stark,Farmer,2
+3,Bran Stark,Maester Luwin,2
+3,Bran Stark,Theon Greyjoy,2
+3,Bran Stark,Tormund Giantsbane,2
+3,Bran Stark,Ygritte,2
+3,Bronn,High Septon,2
+3,Bronn,Loras Tyrell,2
+3,Bronn,Margaery Tyrell,2
+3,Bronn,Olenna Tyrell,2
+3,Bronn,Grand Maester Pycelle,2
+3,Bronn,Shae,2
+3,Bronn,Taryn,2
+3,Bronn,Tywin Lannister,2
+3,Brynden Tully,Hoster Tully,2
+3,Brynden Tully,Roslin Frey,2
+3,Catelyn Stark,Sandor Clegane,2
+3,Catelyn Stark,Jon Snow,2
+3,Catelyn Stark,Lothar Frey,2
+3,Catelyn Stark,Rickon Stark,2
+3,Catelyn Stark,Tywin Lannister,2
+3,Cersei Lannister,High Septon,2
+3,Cersei Lannister,Sandor Clegane,2
+3,Cersei Lannister,Ilyn Payne,2
+3,Cersei Lannister,Podrick Payne,2
+3,Cersei Lannister,Stannis Baratheon,2
+3,Craster,Eddison Tollett,2
+3,Craster,Jon Snow,2
+3,Daenerys Targaryen,Khal Drogo,2
+3,Daenerys Targaryen,Robert Baratheon,2
+3,Dareon,Hobb,2
+3,Dareon,Samwell Tarly,2
+3,Davos Seaworth,Matthos Seaworth,2
+3,Davos Seaworth,Robb Stark,2
+3,Davos Seaworth,Rylene,2
+3,Desmond Crakehall,Eldrick Sarsfield,2
+3,Desmond Crakehall,Sansa Stark,2
+3,Desmond Crakehall,Tyrion Lannister,2
+3,Eddison Tollett,Karl Tanner,2
+3,Edmure Tully,Sandor Clegane,2
+3,Edmure Tully,Joyeuse Erenford,2
+3,Edmure Tully,Gregor Clegane,2
+3,Edmure Tully,Tywin Lannister,2
+3,Farmer,Hodor,2
+3,Farmer,Meera Reed,2
+3,Farmer,Osha,2
+3,Farmer,Rickon Stark,2
+3,Frey Septon,Roslin Frey,2
+3,Frey Septon,Walder Frey,2
+3,Gendry,Tywin Lannister,2
+3,Gilly,Rast,2
+3,Greizhen mo Ullhor,Jorah Mormont,2
+3,Greizhen mo Ullhor,Kraznys mo Nakloz,2
+3,Grenn,Karl Tanner,2
+3,Grey Worm,Mero,2
+3,Grey Worm,Missandei,2
+3,High Septon,Loras Tyrell,2
+3,High Septon,Olenna Tyrell,2
+3,Grand Maester Pycelle,High Septon,2
+3,High Septon,Sansa Stark,2
+3,High Septon,Tyrion Lannister,2
+3,High Septon,Tywin Lannister,2
+3,Hodor,Jon Snow,2
+3,Hodor,Tormund Giantsbane,2
+3,Hodor,Ygritte,2
+3,Ilyn Payne,Sandor Clegane,2
+3,Meryn Trant,Sandor Clegane,2
+3,Eddard Stark,Sandor Clegane,2
+3,Robb Stark,Sandor Clegane,2
+3,Roose Bolton,Sandor Clegane,2
+3,Ilyn Payne,Joffrey Baratheon,2
+3,Ilyn Payne,Meryn Trant,2
+3,Eddard Stark,Ilyn Payne,2
+3,Jaime Lannister,Loras Tyrell,2
+3,Eddard Stark,Jaime Lannister,2
+3,Grand Maester Pycelle,Jaime Lannister,2
+3,Jaime Lannister,Stannis Baratheon,2
+3,Jeor Mormont,Jon Snow,2
+3,Joffrey Baratheon,Stannis Baratheon,2
+3,Jojen Reed,Tormund Giantsbane,2
+3,Jojen Reed,Ygritte,2
+3,Jon Snow,Meera Reed,2
+3,Jon Snow,Qhorin Halfhand,2
+3,Jon Snow,Rickon Stark,2
+3,Jorah Mormont,Prendahl na Ghezn,2
+3,Joyeuse Erenford,Roslin Frey,2
+3,Karl Tanner,Rast,2
+3,Karl Tanner,Samwell Tarly,2
+3,Petyr Baelish,Podrick Payne,2
+3,Locke,Qyburn,2
+3,Locke,Steelshanks Walton,2
+3,Grand Maester Pycelle,Loras Tyrell,2
+3,Loras Tyrell,Renly Baratheon,2
+3,Loras Tyrell,Shae,2
+3,Lothar Frey,Roslin Frey,2
+3,Lothar Frey,Talisa Maegyr,2
+3,Lysa Arryn,Tywin Lannister,2
+3,Lord Varys,Lysa Arryn,2
+3,Grand Maester Pycelle,Margaery Tyrell,2
+3,Martyn Lannister,Robb Stark,2
+3,Meera Reed,Tormund Giantsbane,2
+3,Meera Reed,Ygritte,2
+3,Melisandre,Selyse Baratheon,2
+3,Gregor Clegane,Thoros of Myr,2
+3,Gregor Clegane,Tywin Lannister,2
+3,Myranda,Ramsay Snow,2
+3,Eddard Stark,Rickard Karstark,2
+3,Eddard Stark,Thoros of Myr,2
+3,Eddard Stark,Tyrion Lannister,2
+3,Grand Maester Pycelle,Olenna Tyrell,2
+3,Olenna Tyrell,Renly Baratheon,2
+3,Osha,Tormund Giantsbane,2
+3,Osha,Ygritte,2
+3,Podrick Payne,Sansa Stark,2
+3,Grand Maester Pycelle,Sansa Stark,2
+3,Qhorin Halfhand,Ygritte,2
+3,Qyburn,Selwyn,2
+3,Qyburn,Tywin Lannister,2
+3,Ramsay Snow,Violet,2
+3,Renly Baratheon,Robert Baratheon,2
+3,Renly Baratheon,Sansa Stark,2
+3,Renly Baratheon,Tywin Lannister,2
+3,Rickard Karstark,Roslin Frey,2
+3,Rickard Karstark,Theon Greyjoy,2
+3,Rickard Karstark,Walder Frey,2
+3,Rickon Stark,Robb Stark,2
+3,Rickon Stark,Theon Greyjoy,2
+3,Rickon Stark,Tormund Giantsbane,2
+3,Rickon Stark,Ygritte,2
+3,Lord Varys,Robb Stark,2
+3,Robert Baratheon,Tywin Lannister,2
+3,Rylene,Stannis Baratheon,2
+3,Salladhor Saan,Stannis Baratheon,2
+3,Selyse Baratheon,Shireen Baratheon,2
+3,Shae,Tywin Lannister,2
+3,Steelshanks Walton,Tywin Lannister,2
+3,Tyrion Lannister,Walder Frey,2
+3,Tywin Lannister,Walder Frey,2
+4,Arya Stark,Sandor Clegane,162
+4,Jaime Lannister,Tyrion Lannister,147
+4,Cersei Lannister,Jaime Lannister,131
+4,Daenerys Targaryen,Jorah Mormont,106
+4,Cersei Lannister,Tywin Lannister,104
+4,Petyr Baelish,Sansa Stark,96
+4,Tyrion Lannister,Tywin Lannister,94
+4,Jon Snow,Samwell Tarly,89
+4,Lysa Arryn,Sansa Stark,88
+4,Bronn,Tyrion Lannister,86
+4,Jaime Lannister,Tywin Lannister,83
+4,Podrick Payne,Tyrion Lannister,80
+4,Gilly,Samwell Tarly,79
+4,Oberyn Martell,Tywin Lannister,79
+4,Brienne of Tarth,Podrick Payne,78
+4,Oberyn Martell,Tyrion Lannister,78
+4,Shae,Tyrion Lannister,78
+4,Alliser Thorne,Jon Snow,68
+4,Joffrey Baratheon,Tyrion Lannister,64
+4,Daenerys Targaryen,Missandei,63
+4,Ramsay Snow,Theon Greyjoy,63
+4,Cersei Lannister,Oberyn Martell,57
+4,Lysa Arryn,Petyr Baelish,55
+4,Daario Naharis,Daenerys Targaryen,54
+4,Grenn,Jon Snow,52
+4,Davos Seaworth,Stannis Baratheon,51
+4,Grey Worm,Missandei,50
+4,Jon Snow,Mance Rayder,50
+4,Ellaria Sand,Oberyn Martell,48
+4,Bran Stark,Meera Reed,47
+4,Margaery Tyrell,Olenna Tyrell,46
+4,Sansa Stark,Tyrion Lannister,46
+4,Robin Arryn,Sansa Stark,45
+4,Bran Stark,Hodor,44
+4,Jojen Reed,Meera Reed,44
+4,Cersei Lannister,Joffrey Baratheon,43
+4,Cersei Lannister,Tyrion Lannister,43
+4,Tommen Baratheon,Tywin Lannister,43
+4,Bran Stark,Jojen Reed,42
+4,Eddison Tollett,Jon Snow,41
+4,Brienne of Tarth,Jaime Lannister,40
+4,Janos Slynt,Jon Snow,39
+4,Ramsay Snow,Roose Bolton,39
+4,Cersei Lannister,Margaery Tyrell,38
+4,Arya Stark,Brienne of Tarth,36
+4,Joffrey Baratheon,Margaery Tyrell,36
+4,Melisandre,Selyse Baratheon,36
+4,Jon Snow,Tormund Giantsbane,35
+4,Barristan Selmy,Jorah Mormont,34
+4,Lord Varys,Oberyn Martell,34
+4,Pypar,Samwell Tarly,34
+4,Barristan Selmy,Daenerys Targaryen,32
+4,Styr,Ygritte,32
+4,Eddison Tollett,Grenn,31
+4,Jaime Lannister,Joffrey Baratheon,31
+4,Dontos Hollard,Sansa Stark,30
+4,Joffrey Baratheon,Tywin Lannister,30
+4,Petyr Baelish,Yohn Royce,30
+4,Bronn,Jaime Lannister,29
+4,Polliver,Sandor Clegane,29
+4,Margaery Tyrell,Tommen Baratheon,29
+4,Tormund Giantsbane,Ygritte,29
+4,Cersei Lannister,Grand Maester Pycelle,28
+4,Davos Seaworth,Shireen Baratheon,27
+4,Lord Varys,Tyrion Lannister,27
+4,Alliser Thorne,Janos Slynt,26
+4,Daenerys Targaryen,Grey Worm,26
+4,Maester Aemon,Samwell Tarly,26
+4,Cersei Lannister,Tommen Baratheon,25
+4,Joffrey Baratheon,Sansa Stark,25
+4,Daenerys Targaryen,Hizdahr zo Loraq,24
+4,Gilly,Mole's Town Whore,24
+4,Melisandre,Shireen Baratheon,24
+4,Brienne of Tarth,Hot Pie,23
+4,Brienne of Tarth,Sandor Clegane,22
+4,Anya Waynwood,Petyr Baelish,21
+4,Hodor,Jojen Reed,21
+4,Jon Snow,Locke,21
+4,Petyr Baelish,Robin Arryn,21
+4,Mace Tyrell,Tywin Lannister,21
+4,Oberyn Martell,Olyvar,21
+4,Selyse Baratheon,Stannis Baratheon,21
+4,Farmer Hamlet,Sandor Clegane,20
+4,Baby Sam,Gilly,20
+4,Hodor,Meera Reed,20
+4,Styr,Tormund Giantsbane,20
+4,Theon Greyjoy,Yara Greyjoy,20
+4,Arya Stark,Polliver,19
+4,Cersei Lannister,Qyburn,18
+4,Davos Seaworth,Tycho Nestoris,18
+4,Ellaria Sand,Olyvar,18
+4,Morgan,Oberyn Martell,18
+4,Gregor Clegane,Oberyn Martell,18
+4,Ralf Kenning,Theon Greyjoy,18
+4,Shae,Tywin Lannister,18
+4,Lord Varys,Tywin Lannister,18
+4,Arya Stark,Ternesio Terys,17
+4,Jon Snow,Ygritte,17
+4,Karl Tanner,Meera Reed,17
+4,Baby Sam,Samwell Tarly,17
+4,Lysa Arryn,Robin Arryn,17
+4,Myranda,Ramsay Snow,17
+4,Sansa Stark,Shae,17
+4,Stannis Baratheon,Tycho Nestoris,17
+4,Cersei Lannister,Lord Varys,16
+4,Grenn,Samwell Tarly,16
+4,Grand Maester Pycelle,Tywin Lannister,16
+4,Daenerys Targaryen,Fennesz,15
+4,Ramsay Snow,Tansy,15
+4,Sansa Stark,Yohn Royce,15
+4,Bran Stark,Jon Snow,14
+4,Brienne of Tarth,Cersei Lannister,14
+4,Daario Naharis,Grey Worm,14
+4,Davos Seaworth,Salladhor Saan,14
+4,Elia,Oberyn Martell,14
+4,Grenn,Locke,14
+4,Jaime Lannister,Loras Tyrell,14
+4,Jojen Reed,Karl Tanner,14
+4,Jon Snow,Olly,14
+4,Mace Tyrell,Oberyn Martell,14
+4,Mace Tyrell,Tyrion Lannister,14
+4,Olenna Tyrell,Tywin Lannister,14
+4,Roose Bolton,Theon Greyjoy,14
+4,Alliser Thorne,Grenn,13
+4,Arya Stark,Farmer Hamlet,13
+4,Barristan Selmy,Missandei,13
+4,Bran Stark,Locke,13
+4,Cersei Lannister,Mace Tyrell,13
+4,Cersei Lannister,Gregor Clegane,13
+4,Grenn,Janos Slynt,13
+4,Jaime Lannister,Podrick Payne,13
+4,Jaime Lannister,Tommen Baratheon,13
+4,Joffrey Baratheon,Tommen Baratheon,13
+4,Karl Tanner,Rast,13
+4,Brienne of Tarth,Margaery Tyrell,12
+4,Dying Man,Sandor Clegane,12
+4,Jaime Lannister,Oberyn Martell,12
+4,Jon Snow,Stannis Baratheon,12
+4,Mance Rayder,Stannis Baratheon,12
+4,Grand Maester Pycelle,Qyburn,12
+4,Tommen Baratheon,Tyrion Lannister,12
+4,Alliser Thorne,Maester Aemon,11
+4,Anya Waynwood,Sansa Stark,11
+4,Barristan Selmy,Grey Worm,11
+4,Catelyn Stark,Lysa Arryn,11
+4,Dontos Hollard,Petyr Baelish,11
+4,Ellaria Sand,Tyrion Lannister,11
+4,Farmer Hamlet,Sally,11
+4,Jaime Lannister,Margaery Tyrell,11
+4,Jon Snow,Karl Tanner,11
+4,Jorah Mormont,Missandei,11
+4,Anya Waynwood,Yohn Royce,10
+4,Arya Stark,Dying Man,10
+4,Daario Naharis,Jorah Mormont,10
+4,Karl Tanner,Sissy,10
+4,Morgan,Morgan's Friend,10
+4,Olly,Styr,10
+4,Alliser Thorne,Samwell Tarly,9
+4,Bran Stark,Three-Eyed Raven,9
+4,Bronn,Podrick Payne,9
+4,Cersei Lannister,Sansa Stark,9
+4,Craster,Jon Snow,9
+4,Daario Naharis,Missandei,9
+4,Ellaria Sand,Marei,9
+4,Ellaria Sand,Tywin Lannister,9
+4,Grey Worm,Jorah Mormont,9
+4,Jaime Lannister,Sansa Stark,9
+4,Janos Slynt,Samwell Tarly,9
+4,Joffrey Baratheon,Mace Tyrell,9
+4,Joffrey Baratheon,Olenna Tyrell,9
+4,Jon Snow,Maester Aemon,9
+4,Alliser Thorne,Pypar,8
+4,King Balon Greyjoy Dwarf,King Robb Stark Dwarf,8
+4,Bronn,Oberyn Martell,8
+4,Donnel Hill,Grenn,8
+4,Eddison Tollett,Janos Slynt,8
+4,Eddison Tollett,Samwell Tarly,8
+4,Ellaria Sand,Morgan,8
+4,Jaime Lannister,Mace Tyrell,8
+4,Joffrey Baratheon,Oberyn Martell,8
+4,Jon Snow,Morag,8
+4,Loras Tyrell,Margaery Tyrell,8
+4,Lord Varys,Mace Tyrell,8
+4,Margaery Tyrell,Tyrion Lannister,8
+4,Morgan's Friend,Oberyn Martell,8
+4,Grand Maester Pycelle,Lord Varys,8
+4,Sansa Stark,Tywin Lannister,8
+4,Alliser Thorne,Locke,7
+4,Barristan Selmy,Daario Naharis,7
+4,Bolton Guard,Yara Greyjoy,7
+4,Bran Stark,Karl Tanner,7
+4,Bran Stark,Leaf,7
+4,Cersei Lannister,Ellaria Sand,7
+4,Cersei Lannister,Loras Tyrell,7
+4,Cersei Lannister,Shae,7
+4,Craster,Eddison Tollett,7
+4,Daenerys Targaryen,Meereen Champion,7
+4,Davos Seaworth,Jon Snow,7
+4,Dongo the Giant,Mag the Mighty,7
+4,Dornish Lord,Tyrion Lannister,7
+4,Eddison Tollett,Pypar,7
+4,Endrew,Jaime Lannister,7
+4,Gilly,Pypar,7
+4,Grenn,Mag the Mighty,7
+4,Guymon,Olly,7
+4,Hizdahr zo Loraq,Hizdahr's Father,7
+4,Hodor,Locke,7
+4,Joffrey Baratheon,Petyr Baelish,7
+4,Joffrey Baratheon,Shae,7
+4,Jon Snow,Pypar,7
+4,Jon Snow,Sissy,7
+4,Loras Tyrell,Tommen Baratheon,7
+4,Mace Tyrell,Margaery Tyrell,7
+4,Mace Tyrell,Tommen Baratheon,7
+4,Marei,Oberyn Martell,7
+4,Melisandre,Stannis Baratheon,7
+4,Mole's Town Madam,Samwell Tarly,7
+4,Eddard Stark,Sansa Stark,7
+4,Grand Maester Pycelle,Oberyn Martell,7
+4,Oberyn Martell,Shae,7
+4,Olly,Samwell Tarly,7
+4,Olly,Ygritte,7
+4,Ramsay Snow,Yara Greyjoy,7
+4,King Renly Baratheon Dwarf,King Stannis Baratheon Dwarf,7
+4,Shireen Baratheon,Stannis Baratheon,7
+4,Alliser Thorne,Othell Yarwyck,6
+4,Arya Stark,Sally,6
+4,Balon Greyjoy,Theon Greyjoy,6
+4,Brienne of Tarth,Catelyn Stark,6
+4,Brienne of Tarth,Joffrey Baratheon,6
+4,Brienne of Tarth,Sansa Stark,6
+4,Catelyn Stark,Sansa Stark,6
+4,Cersei Lannister,Dontos Hollard,6
+4,Cersei Lannister,Myrcella Baratheon,6
+4,Davos Seaworth,Mance Rayder,6
+4,Davos Seaworth,Selyse Baratheon,6
+4,Dontos Hollard,Joffrey Baratheon,6
+4,Elder Meereen Slave,Mossador,6
+4,First Mate,Yara Greyjoy,6
+4,Goatherd,Missandei,6
+4,Grenn,Olly,6
+4,Grenn,Pypar,6
+4,Joffrey Baratheon,Sandor Clegane,6
+4,Lysa Arryn,Sandor Clegane,6
+4,Rorge,Sandor Clegane,6
+4,Sally,Sandor Clegane,6
+4,Jaime Lannister,Lord Varys,6
+4,King Joffrey Baratheon Dwarf,King Robb Stark Dwarf,6
+4,Jon Snow,Styr,6
+4,Jon Arryn,Lysa Arryn,6
+4,Loras Tyrell,Tywin Lannister,6
+4,Marei,Olyvar,6
+4,Margaery Tyrell,Sansa Stark,6
+4,Margaery Tyrell,Tywin Lannister,6
+4,Meera Reed,Three-Eyed Raven,6
+4,Meryn Trant,Tyrion Lannister,6
+4,Morgan,Olyvar,6
+4,Grand Maester Pycelle,Gregor Clegane,6
+4,Gregor Clegane,Qyburn,6
+4,Gregor Clegane,Tywin Lannister,6
+4,Myranda,Tansy,6
+4,Oberyn Martell,Tommen Baratheon,6
+4,Orson,Tyrion Lannister,6
+4,Grand Maester Pycelle,Tyrion Lannister,6
+4,Samwell Tarly,Tormund Giantsbane,6
+4,Tansy,Theon Greyjoy,6
+4,Alliser Thorne,Eddison Tollett,5
+4,Alliser Thorne,Tormund Giantsbane,5
+4,Brienne of Tarth,Olenna Tyrell,5
+4,Brienne of Tarth,Tyrion Lannister,5
+4,Catelyn Stark,Petyr Baelish,5
+4,Craster,Karl Tanner,5
+4,Craster,Rast,5
+4,Daenerys Targaryen,Goatherd,5
+4,Davos Seaworth,Melisandre,5
+4,Dontos Hollard,Tyrion Lannister,5
+4,Eddison Tollett,Locke,5
+4,Eddison Tollett,Morag,5
+4,Endrew,Joffrey Baratheon,5
+4,Fennesz,Master Mighdal,5
+4,First Mate,Theon Greyjoy,5
+4,Grenn,Morag,5
+4,High Septon,Joffrey Baratheon,5
+4,High Septon,Tommen Baratheon,5
+4,Hizdahr zo Loraq,Manservant,5
+4,Hot Pie,Podrick Payne,5
+4,Podrick Payne,Sandor Clegane,5
+4,Jaime Lannister,Qyburn,5
+4,Jaime Lannister,Shae,5
+4,Janos Slynt,Olly,5
+4,Joffrey Baratheon,Podrick Payne,5
+4,Joffrey Baratheon,Polliver,5
+4,Grand Maester Pycelle,Joffrey Baratheon,5
+4,Eddard Stark,Jon Snow,5
+4,Lhara,Salladhor Saan,5
+4,Luthor,Olenna Tyrell,5
+4,Lysa Arryn,Tyrion Lannister,5
+4,Grand Maester Pycelle,Mace Tyrell,5
+4,Mace Tyrell,Sansa Stark,5
+4,Mace Tyrell,Shae,5
+4,Margaery Tyrell,Oberyn Martell,5
+4,Gregor Clegane,Tyrion Lannister,5
+4,Oberyn Martell,Podrick Payne,5
+4,Olenna Tyrell,Tyrion Lannister,5
+4,Ramsay Snow,Walda Bolton,5
+4,Roose Bolton,Walda Bolton,5
+4,Selyse Baratheon,Shireen Baratheon,5
+4,Adrack Humble,Theon Greyjoy,4
+4,Aerys Targaryen,Jaime Lannister,4
+4,Aerys Targaryen,Robert Baratheon,4
+4,Arya Stark,Rorge,4
+4,Axell Florent,Melisandre,4
+4,Axell Florent,Selyse Baratheon,4
+4,King Balon Greyjoy Dwarf,King Joffrey Baratheon Dwarf,4
+4,King Balon Greyjoy Dwarf,King Stannis Baratheon Dwarf,4
+4,Black Jack Bulwer,Kegs,4
+4,Black Jack Bulwer,Mully,4
+4,Bran Stark,Craster,4
+4,Bran Stark,Rast,4
+4,Bronn,Morgan,4
+4,Catelyn Stark,Cersei Lannister,4
+4,Catelyn Stark,Eddard Stark,4
+4,Catelyn Stark,Robb Stark,4
+4,Cooper,Grenn,4
+4,Craster,Grenn,4
+4,Craster,Locke,4
+4,Craster,Morag,4
+4,Craster,Sissy,4
+4,Baby,Rast,4
+4,Baby,Sissy,4
+4,Daario Naharis,Meereen Champion,4
+4,Daenerys Targaryen,Hizdahr's Father,4
+4,Eddison Tollett,Sissy,4
+4,Elder Meereen Slave,Grey Worm,4
+4,Elder Meereen Slave,Meereen Slave,4
+4,Elia,Gregor Clegane,4
+4,Elia,Tywin Lannister,4
+4,Ellaria Sand,Jaime Lannister,4
+4,Ellaria Sand,Gregor Clegane,4
+4,Ellaria Sand,Podrick Payne,4
+4,Gilly,Janos Slynt,4
+4,Gilly,Styr,4
+4,Gilly,Ygritte,4
+4,Grenn,Sissy,4
+4,High Septon,Jaime Lannister,4
+4,High Septon,Margaery Tyrell,4
+4,Janos Slynt,Maester Aemon,4
+4,Joffrey Baratheon,King Joffrey Baratheon Dwarf,4
+4,Eddard Stark,Joffrey Baratheon,4
+4,Jon Snow,Mag the Mighty,4
+4,Jon Arryn,Petyr Baelish,4
+4,Kegs,Mully,4
+4,Leaf,Meera Reed,4
+4,Baby Sam,Mole's Town Whore,4
+4,Eddard Stark,Petyr Baelish,4
+4,Locke,Ramsay Snow,4
+4,Loras Tyrell,Oberyn Martell,4
+4,Eddard Stark,Lysa Arryn,4
+4,Lysa Arryn,Yohn Royce,4
+4,Mance Rayder,Tormund Giantsbane,4
+4,Meryn Trant,Roose Bolton,4
+4,Meryn Trant,Tywin Lannister,4
+4,Morag,Sissy,4
+4,Morgan,Tyrion Lannister,4
+4,Myranda,Theon Greyjoy,4
+4,Myranda,Yara Greyjoy,4
+4,Oberyn Martell,Sansa Stark,4
+4,Olly,Olly's Mother,4
+4,Podrick Payne,Sansa Stark,4
+4,Grand Maester Pycelle,Tommen Baratheon,4
+4,Samwell Tarly,Styr,4
+4,Samwell Tarly,Ygritte,4
+4,Sansa Stark,Tommen Baratheon,4
+4,Styr,Thenn Warg,4
+4,Aerys Targaryen,Tyrion Lannister,3
+4,Alliser Thorne,Olly,3
+4,Alliser Thorne,Qhorin Halfhand,3
+4,Anya Waynwood,Lysa Arryn,3
+4,Arya Stark,Catelyn Stark,3
+4,Arya Stark,Hot Pie,3
+4,Arya Stark,Joffrey Baratheon,3
+4,Arya Stark,Eddard Stark,3
+4,Arya Stark,Podrick Payne,3
+4,Arya Stark,Sansa Stark,3
+4,Baelor,Tywin Lannister,3
+4,King Balon Greyjoy Dwarf,King Renly Baratheon Dwarf,3
+4,Bolton Guard,First Mate,3
+4,Baby,Bran Stark,3
+4,Bran Stark,Eddard Stark,3
+4,Bran Stark,Ramsay Snow,3
+4,Brienne of Tarth,Selwyn,3
+4,Bronn,Ellaria Sand,3
+4,Bronn,Lollys Stokeworth,3
+4,Bronn,Gregor Clegane,3
+4,Bronn,Shae,3
+4,Catelyn Stark,Hoster Tully,3
+4,Catelyn Stark,Jaime Lannister,3
+4,Catelyn Stark,Tyrion Lannister,3
+4,Cersei Lannister,Eddard Stark,3
+4,Cersei Lannister,Olenna Tyrell,3
+4,Cersei Lannister,Podrick Payne,3
+4,Cersei Lannister,Robert Baratheon,3
+4,Cooper,Donnel Hill,3
+4,Craster,Jojen Reed,3
+4,Craster,Meera Reed,3
+4,Craster,Samwell Tarly,3
+4,Baby,Meera Reed,3
+4,Daenerys Targaryen,Manservant,3
+4,Donnel Waynwood,Sandor Clegane,3
+4,Doran Martell,Tyrion Lannister,3
+4,Eddison Tollett,Olly,3
+4,Ellaria Sand,Joffrey Baratheon,3
+4,Ellaria Sand,Loras Tyrell,3
+4,Gilly,Tormund Giantsbane,3
+4,Guymon,Olly's Mother,3
+4,Hodor,Leaf,3
+4,Hodor,Rast,3
+4,Hoster Tully,Lysa Arryn,3
+4,Innkeeper,Sandor Clegane,3
+4,Sandor Clegane,Syrio Forel,3
+4,Innkeeper,Polliver,3
+4,Jaime Lannister,Meryn Trant,3
+4,Jaime Lannister,Olenna Tyrell,3
+4,Jaime Lannister,Stannis Baratheon,3
+4,Joffrey Baratheon,Loras Tyrell,3
+4,Gregor Clegane,Joffrey Baratheon,3
+4,Joffrey Baratheon,Renly Baratheon,3
+4,Joffrey Baratheon,King Robb Stark Dwarf,3
+4,Joffrey Baratheon,Stannis Baratheon,3
+4,King Joffrey Baratheon Dwarf,Sansa Stark,3
+4,King Joffrey Baratheon Dwarf,King Stannis Baratheon Dwarf,3
+4,Jojen Reed,Leaf,3
+4,Jojen Reed,Three-Eyed Raven,3
+4,Jon Snow,Othell Yarwyck,3
+4,Petyr Baelish,Tyrion Lannister,3
+4,Loras Tyrell,Tyrion Lannister,3
+4,Mace Tyrell,Olenna Tyrell,3
+4,Mag the Mighty,Mance Rayder,3
+4,Mag the Mighty,Samwell Tarly,3
+4,Meereen Slave,Mossador,3
+4,Mole's Town Madam,Mole's Town Whore,3
+4,Eddard Stark,Tyrion Lannister,3
+4,Olenna Tyrell,Sansa Stark,3
+4,Olenna Tyrell,Tommen Baratheon,3
+4,Olly,Pypar,3
+4,Olly,Tormund Giantsbane,3
+4,Podrick Payne,Tywin Lannister,3
+4,Lord Varys,Podrick Payne,3
+4,Grand Maester Pycelle,Sansa Stark,3
+4,Pypar,Tormund Giantsbane,3
+4,Robb Stark,Sansa Stark,3
+4,Robert Baratheon,Tywin Lannister,3
+4,Stannis Baratheon,Tommen Baratheon,3
+4,Thenn Warg,Tormund Giantsbane,3
+4,Thenn Warg,Ygritte,3
+4,Vance Corbray,Yohn Royce,3
+4,Adrack Humble,Ralf Kenning,2
+4,Aerys Targaryen,Cersei Lannister,2
+4,Alliser Thorne,Craster,2
+4,Alliser Thorne,Ygritte,2
+4,Anya Waynwood,Robin Arryn,2
+4,Anya Waynwood,Vance Corbray,2
+4,Arya Stark,Donnel Waynwood,2
+4,Arya Stark,Innkeeper,2
+4,Arya Stark,Innkeeper's Daughter,2
+4,Arya Stark,Jaime Lannister,2
+4,Arya Stark,Jaqen H'ghar,2
+4,Arya Stark,Lommy Greenhands,2
+4,Arya Stark,Lysa Arryn,2
+4,Arya Stark,Meryn Trant,2
+4,Arya Stark,Syrio Forel,2
+4,Arya Stark,Tommy,2
+4,Axell Florent,Davos Seaworth,2
+4,Axell Florent,Stannis Baratheon,2
+4,Baelor,High Septon,2
+4,Baelor,Joffrey Baratheon,2
+4,Baelor,Tyrion Lannister,2
+4,Balon Greyjoy,Roose Bolton,2
+4,Joffrey Baratheon,King Balon Greyjoy Dwarf,2
+4,Barristan Selmy,Cersei Lannister,2
+4,Barristan Selmy,Goatherd,2
+4,Barristan Selmy,Joffrey Baratheon,2
+4,Barristan Selmy,Lord Varys,2
+4,Biter,Sandor Clegane,2
+4,Biter,Rorge,2
+4,Boros,Jaime Lannister,2
+4,Bran Stark,Rickon Stark,2
+4,Bran Stark,Samwell Tarly,2
+4,Brienne of Tarth,Bronn,2
+4,Brienne of Tarth,Loras Tyrell,2
+4,Brienne of Tarth,Eddard Stark,2
+4,Bronn,Cersei Lannister,2
+4,Bronn,Falyse,2
+4,Bronn,Morgan's Friend,2
+4,Bronn,Tywin Lannister,2
+4,Bronn,Lord Varys,2
+4,Catelyn Stark,Joffrey Baratheon,2
+4,Catelyn Stark,Jon Arryn,2
+4,Cersei Lannister,Elia,2
+4,Cersei Lannister,Fool,2
+4,Cersei Lannister,Joanna,2
+4,Cersei Lannister,King Joffrey Baratheon Dwarf,2
+4,Cersei Lannister,Meryn Trant,2
+4,Cersei Lannister,King Robb Stark Dwarf,2
+4,Baby,Craster,2
+4,Craster,Hodor,2
+4,Craster,Mance Rayder,2
+4,Baby,Hodor,2
+4,Baby,Jojen Reed,2
+4,Baby,Karl Tanner,2
+4,Baby,The Night King,2
+4,Baby,White Walker,2
+4,Daenerys Targaryen,Khal Drogo,2
+4,Daenerys Targaryen,Master Mighdal,2
+4,Daenerys Targaryen,Rhaegar Targaryen,2
+4,Daenerys Targaryen,Lord Varys,2
+4,Daenerys Targaryen,Viserys Targaryen,2
+4,Davos Seaworth,Eddison Tollett,2
+4,Davos Seaworth,Grenn,2
+4,Davos Seaworth,Maester Aemon,2
+4,Davos Seaworth,Samwell Tarly,2
+4,Dongo the Giant,Jon Snow,2
+4,Donnel Hill,Mag the Mighty,2
+4,Doran Martell,Oberyn Martell,2
+4,Dornish Lord,Oberyn Martell,2
+4,Khal Drogo,Rhaegar Targaryen,2
+4,Eddison Tollett,Maester Aemon,2
+4,Eddison Tollett,Melisandre,2
+4,Eddison Tollett,Selyse Baratheon,2
+4,Eddison Tollett,Shireen Baratheon,2
+4,Eddison Tollett,Stannis Baratheon,2
+4,Ellaria Sand,Mace Tyrell,2
+4,Ellaria Sand,Margaery Tyrell,2
+4,Ellaria Sand,Morgan's Friend,2
+4,Ellaria Sand,Sansa Stark,2
+4,Ellaria Sand,Lord Varys,2
+4,Fennesz,Missandei,2
+4,Fool,Joffrey Baratheon,2
+4,Fool,Tywin Lannister,2
+4,Gilly,Mole's Town Madam,2
+4,Goatherd,Goatherd's Son,2
+4,Goatherd,Grey Worm,2
+4,Goatherd,Jorah Mormont,2
+4,Grenn,Maester Aemon,2
+4,Grenn,Melisandre,2
+4,Grenn,Selyse Baratheon,2
+4,Grenn,Shireen Baratheon,2
+4,Grenn,Stannis Baratheon,2
+4,Grenn,Ygritte,2
+4,Grey Worm,Mossador,2
+4,Guymon,Styr,2
+4,Guymon,Ygritte,2
+4,High Septon,Mace Tyrell,2
+4,Hizdahr zo Loraq,Jorah Mormont,2
+4,Eddard Stark,Hodor,2
+4,Hodor,Three-Eyed Raven,2
+4,Hoster Tully,Jon Arryn,2
+4,Hoster Tully,Petyr Baelish,2
+4,Innkeeper's Daughter,Sandor Clegane,2
+4,Lommy Greenhands,Sandor Clegane,2
+4,Meryn Trant,Sandor Clegane,2
+4,Gregor Clegane,Sandor Clegane,2
+4,Sandor Clegane,Tommy,2
+4,Lord Varys,Sandor Clegane,2
+4,Innkeeper,Tommy,2
+4,Jaime Lannister,Joanna,2
+4,Eddard Stark,Jaime Lannister,2
+4,Grand Maester Pycelle,Jaime Lannister,2
+4,Baby Sam,Janos Slynt,2
+4,Janos Slynt,Locke,2
+4,Janos Slynt,Othell Yarwyck,2
+4,Janos Slynt,Pypar,2
+4,Jeor Mormont,Jon Snow,2
+4,Jeor Mormont,Karl Tanner,2
+4,Joffrey Baratheon,Lysa Arryn,2
+4,Joffrey Baratheon,Meryn Trant,2
+4,Joffrey Baratheon,King Renly Baratheon Dwarf,2
+4,Joffrey Baratheon,Robb Stark,2
+4,Joffrey Baratheon,King Stannis Baratheon Dwarf,2
+4,Joffrey Baratheon,Lord Varys,2
+4,King Joffrey Baratheon Dwarf,Margaery Tyrell,2
+4,King Joffrey Baratheon Dwarf,King Renly Baratheon Dwarf,2
+4,King Joffrey Baratheon Dwarf,Tyrion Lannister,2
+4,Jojen Reed,Jon Snow,2
+4,Jojen Reed,Locke,2
+4,Jojen Reed,Rast,2
+4,Jon Snow,Melisandre,2
+4,Jon Snow,Qhorin Halfhand,2
+4,Jon Snow,Selyse Baratheon,2
+4,Jon Snow,Shireen Baratheon,2
+4,Jon Arryn,Robin Arryn,2
+4,Jorah Mormont,Meereen Champion,2
+4,Jorah Mormont,Lord Varys,2
+4,Leaf,Three-Eyed Raven,2
+4,Baby Sam,Mole's Town Madam,2
+4,Baby Sam,Pypar,2
+4,Petyr Baelish,Tywin Lannister,2
+4,Petyr Baelish,Vance Corbray,2
+4,Locke,Meera Reed,2
+4,Locke,Morag,2
+4,Locke,Rast,2
+4,Locke,Roose Bolton,2
+4,Locke,Samwell Tarly,2
+4,Locke,Sissy,2
+4,Lollys Stokeworth,Tyrion Lannister,2
+4,Loras Tyrell,Olenna Tyrell,2
+4,King Renly Baratheon Dwarf,Loras Tyrell,2
+4,Loras Tyrell,Sansa Stark,2
+4,King Stannis Baratheon Dwarf,Loras Tyrell,2
+4,Luthor,Viola,2
+4,Gregor Clegane,Mace Tyrell,2
+4,Mace Tyrell,Podrick Payne,2
+4,Maester Aemon,Melisandre,2
+4,Maester Aemon,Olly,2
+4,Maester Aemon,Pypar,2
+4,Maester Aemon,Selyse Baratheon,2
+4,Maester Aemon,Shireen Baratheon,2
+4,Maester Aemon,Stannis Baratheon,2
+4,Marei,Morgan,2
+4,Marei,Shae,2
+4,Marei,Tyrion Lannister,2
+4,Grand Maester Pycelle,Margaery Tyrell,2
+4,King Robb Stark Dwarf,Margaery Tyrell,2
+4,Eddard Stark,Meera Reed,2
+4,Meera Reed,Rast,2
+4,Melisandre,Samwell Tarly,2
+4,Meryn Trant,Syrio Forel,2
+4,Meryn Trant,Theon Greyjoy,2
+4,Missandei,Zala,2
+4,Mole's Town Whore,Samwell Tarly,2
+4,Morgan's Friend,Tyrion Lannister,2
+4,Gregor Clegane,Polliver,2
+4,Gregor Clegane,Shae,2
+4,Musician #5,Olenna Tyrell,2
+4,Myrcella Baratheon,Oberyn Martell,2
+4,Eddard Stark,Robert Baratheon,2
+4,Eddard Stark,Stannis Baratheon,2
+4,Eddard Stark,Yohn Royce,2
+4,The Night King,White Walker,2
+4,Olenna Tyrell,Viola,2
+4,Olly's Mother,Styr,2
+4,Olly's Mother,Tormund Giantsbane,2
+4,Olly's Mother,Ygritte,2
+4,Orys,Orys's Brother,2
+4,Orys,Tywin Lannister,2
+4,Orys's Brother,Tywin Lannister,2
+4,Podrick Payne,Shae,2
+4,Polliver,Tommy,2
+4,Ralf Kenning,Roose Bolton,2
+4,Ramsay Snow,Rickon Stark,2
+4,Ramsay Snow,Robb Stark,2
+4,Randyll Tarly,Samwell Tarly,2
+4,King Renly Baratheon Dwarf,King Robb Stark Dwarf,2
+4,Robb Stark,Tyrion Lannister,2
+4,King Robb Stark Dwarf,Sansa Stark,2
+4,King Robb Stark Dwarf,Tyrion Lannister,2
+4,Robin Arryn,Tyrion Lannister,2
+4,Samwell Tarly,Selyse Baratheon,2
+4,Samwell Tarly,Shireen Baratheon,2
+4,Samwell Tarly,Stannis Baratheon,2
+4,Sansa Stark,Vance Corbray,2
+4,Lord Varys,Sansa Stark,2
+4,Sansa Stark,Waymar Royce,2
+4,Stannis Baratheon,Tywin Lannister,2
+4,Tommen Baratheon,Tycho Nestoris,2
+4,Lord Varys,Tommen Baratheon,2
+4,Tycho Nestoris,Tywin Lannister,2
+5,Arya Stark,Jaqen H'ghar,148
+5,Jorah Mormont,Tyrion Lannister,141
+5,Bronn,Jaime Lannister,121
+5,Lord Varys,Tyrion Lannister,110
+5,Daenerys Targaryen,Tyrion Lannister,98
+5,Cersei Lannister,High Sparrow,96
+5,Brienne of Tarth,Podrick Payne,90
+5,Jon Snow,Stannis Baratheon,90
+5,Petyr Baelish,Sansa Stark,89
+5,Jon Snow,Samwell Tarly,85
+5,Gilly,Samwell Tarly,83
+5,Daario Naharis,Daenerys Targaryen,81
+5,Margaery Tyrell,Tommen Baratheon,79
+5,Sansa Stark,Theon Greyjoy,77
+5,Daenerys Targaryen,Hizdahr zo Loraq,69
+5,Davos Seaworth,Stannis Baratheon,68
+5,Jon Snow,Tormund Giantsbane,63
+5,Cersei Lannister,Tommen Baratheon,62
+5,Jaime Lannister,Myrcella Baratheon,58
+5,Myranda,Sansa Stark,58
+5,Ramsay Snow,Theon Greyjoy,58
+5,Melisandre,Stannis Baratheon,52
+5,Ramsay Snow,Roose Bolton,51
+5,Ramsay Snow,Sansa Stark,51
+5,Cersei Lannister,Petyr Baelish,50
+5,Arya Stark,The Waif,48
+5,Shireen Baratheon,Stannis Baratheon,47
+5,Cersei Lannister,Margaery Tyrell,46
+5,Cersei Lannister,Qyburn,41
+5,Jon Snow,Olly,41
+5,Cersei Lannister,Jaime Lannister,40
+5,Daenerys Targaryen,Jorah Mormont,40
+5,Jon Snow,Melisandre,39
+5,Barristan Selmy,Daenerys Targaryen,38
+5,Davos Seaworth,Jon Snow,35
+5,Davos Seaworth,Shireen Baratheon,35
+5,Bronn,Tyene Sand,34
+5,Doran Martell,Ellaria Sand,33
+5,Jon Snow,Mance Rayder,33
+5,Alliser Thorne,Jon Snow,32
+5,Jaqen H'ghar,The Waif,32
+5,High Sparrow,Olenna Tyrell,30
+5,Loras Tyrell,Margaery Tyrell,30
+5,Olly,Samwell Tarly,30
+5,Grey Worm,Missandei,29
+5,Cersei Lannister,Mace Tyrell,28
+5,Daenerys Targaryen,Mossador,28
+5,Jon Snow,Karsi,28
+5,Myranda,Ramsay Snow,28
+5,Areo Hotah,Doran Martell,27
+5,Brienne of Tarth,Petyr Baelish,27
+5,Daario Naharis,Tyrion Lannister,27
+5,Cersei Lannister,Olenna Tyrell,26
+5,Daario Naharis,Hizdahr zo Loraq,24
+5,Doran Martell,Jaime Lannister,24
+5,Myrcella Baratheon,Trystane Martell,24
+5,Samwell Tarly,Stannis Baratheon,24
+5,Daenerys Targaryen,Missandei,22
+5,Petyr Baelish,Roose Bolton,22
+5,Cersei Lannister,Kevan Lannister,21
+5,High Sparrow,Loras Tyrell,21
+5,Cersei Lannister,Maggy,20
+5,Daario Naharis,Grey Worm,20
+5,Janos Slynt,Jon Snow,20
+5,Selyse Baratheon,Shireen Baratheon,20
+5,Areo Hotah,Bronn,19
+5,Ellaria Sand,Jaime Lannister,19
+5,Karsi,Tormund Giantsbane,19
+5,Mace Tyrell,Tycho Nestoris,19
+5,Areo Hotah,Jaime Lannister,18
+5,Cersei Lannister,Lancel Lannister,18
+5,Cersei Lannister,Grand Maester Pycelle,18
+5,Gilly,Shireen Baratheon,18
+5,Jon Snow,Maester Aemon,18
+5,Selyse Baratheon,Stannis Baratheon,18
+5,Strumpet,Tyrion Lannister,17
+5,Daario Naharis,Jorah Mormont,17
+5,High Sparrow,Margaery Tyrell,17
+5,Maester Aemon,Samwell Tarly,17
+5,Malko,Tyrion Lannister,17
+5,Arya Stark,Meryn Trant,16
+5,Daario Naharis,Missandei,16
+5,Jaime Lannister,Trystane Martell,16
+5,Jon Snow,Loboda,16
+5,Olenna Tyrell,Petyr Baelish,16
+5,Missandei,Tyrion Lannister,16
+5,Roose Bolton,Sansa Stark,16
+5,Areo Hotah,Ellaria Sand,15
+5,Areo Hotah,Myrcella Baratheon,15
+5,Brienne of Tarth,Sansa Stark,15
+5,Cersei Lannister,Loras Tyrell,15
+5,Loras Tyrell,Olyvar,15
+5,Alliser Thorne,Samwell Tarly,14
+5,Bronn,Lollys Stokeworth,14
+5,Cersei Lannister,Septa Unella,14
+5,Daenerys Targaryen,Grey Worm,14
+5,Lancel Lannister,Petyr Baelish,14
+5,Petyr Baelish,Ramsay Snow,14
+5,Mance Rayder,Stannis Baratheon,14
+5,Margaery Tyrell,Olenna Tyrell,14
+5,Nymeria Sand,Tyene Sand,14
+5,Arya Stark,Thin Man,13
+5,Cersei Lannister,High Septon,13
+5,Cersei Lannister,Meryn Trant,13
+5,Davos Seaworth,Melisandre,13
+5,Hizdahr zo Loraq,Tyrion Lannister,13
+5,Melisandre,Selyse Baratheon,13
+5,Myranda,Theon Greyjoy,13
+5,Bronn,Dornish Rider,12
+5,Cersei Lannister,Melara Hetherspoon,12
+5,Cersei Lannister,Tywin Lannister,12
+5,Eddison Tollett,Jon Snow,12
+5,Jorah Mormont,Malko,12
+5,Rattleshirt,Tormund Giantsbane,12
+5,Brand,Derryk,11
+5,Ellaria Sand,Obara Sand,11
+5,Ellaria Sand,Tyene Sand,11
+5,High Septon,Olyvar,11
+5,Jaqen H'ghar,Thin Man,11
+5,Davos Seaworth,Olly,10
+5,Ellaria Sand,Myrcella Baratheon,10
+5,Olly,Stannis Baratheon,10
+5,Grand Maester Pycelle,Qyburn,10
+5,Brienne of Tarth,Stannis Baratheon,9
+5,Bronn,Myrcella Baratheon,9
+5,Daenerys Targaryen,Lord Varys,9
+5,Davos Seaworth,Selyse Baratheon,9
+5,Doran Martell,Myrcella Baratheon,9
+5,Doran Martell,Trystane Martell,9
+5,High Sparrow,Olyvar,9
+5,Jorah Mormont,Missandei,9
+5,Petyr Baelish,Royce,9
+5,Loras Tyrell,Olenna Tyrell,9
+5,Loras Tyrell,Tommen Baratheon,9
+5,Mace Tyrell,Qyburn,9
+5,Melisandre,Shireen Baratheon,9
+5,Ramsay Snow,Walda Bolton,9
+5,Alliser Thorne,Olly,8
+5,Areo Hotah,Trystane Martell,8
+5,Brienne of Tarth,Renly Baratheon,8
+5,Baby Sam,Gilly,8
+5,High Sparrow,Tommen Baratheon,8
+5,Hizdahr zo Loraq,Missandei,8
+5,Janos Slynt,Samwell Tarly,8
+5,Karsi,Loboda,8
+5,Lancel Lannister,Loras Tyrell,8
+5,Roose Bolton,Theon Greyjoy,8
+5,Sansa Stark,Walda Bolton,8
+5,Tyrion Lannister,Tywin Lannister,8
+5,Areo Hotah,Obara Sand,7
+5,Barristan Selmy,Daario Naharis,7
+5,Bronn,Obara Sand,7
+5,Catelyn Stark,Sansa Stark,7
+5,Cersei Lannister,Myrcella Baratheon,7
+5,Derryk,Samwell Tarly,7
+5,Gilly,Olly,7
+5,Grey Worm,Jorah Mormont,7
+5,Hizdahr zo Loraq,Mossador,7
+5,Mace Tyrell,Meryn Trant,9
+5,Grand Maester Pycelle,Mace Tyrell,7
+5,Margaery Tyrell,Olyvar,7
+5,Owner,Tyrion Lannister,7
+5,Podrick Payne,Sansa Stark,7
+5,Ramsay Snow,Stannis Baratheon,7
+5,Alliser Thorne,Janos Slynt,6
+5,Brand,Samwell Tarly,6
+5,Bronn,Doran Martell,6
+5,Bronn,Trystane Martell,6
+5,Cersei Lannister,Tyrion Lannister,6
+5,Daario Naharis,Mossador,6
+5,Eddison Tollett,Samwell Tarly,6
+5,Ellaria Sand,Oberyn Martell,6
+5,Gilly,Jon Snow,6
+5,Gilly,Selyse Baratheon,6
+5,High Septon,Lancel Lannister,6
+5,High Septon,Qyburn,6
+5,Jaime Lannister,Tywin Lannister,6
+5,Jon Snow,Selyse Baratheon,6
+5,Jorah Mormont,Lord Varys,6
+5,Baby Sam,Samwell Tarly,6
+5,Madame,Meryn Trant,6
+5,Mance Rayder,Tormund Giantsbane,6
+5,Myranda,Walda Bolton,6
+5,Myrcella Baratheon,Obara Sand,6
+5,Nymeria Sand,Obara Sand,6
+5,Obara Sand,Tyene Sand,6
+5,Roose Bolton,Walda Bolton,6
+5,Alliser Thorne,Stannis Baratheon,5
+5,Bran Stark,Rickon Stark,5
+5,Bran Stark,Theon Greyjoy,5
+5,Brienne of Tarth,Catelyn Stark,5
+5,Bronn,Nymeria Sand,5
+5,Catelyn Stark,Petyr Baelish,5
+5,Cersei Lannister,Robert Baratheon,5
+5,Daenerys Targaryen,Owner,5
+5,Derryk,Gilly,5
+5,Doran Martell,Oberyn Martell,5
+5,Eddison Tollett,Olly,5
+5,Ellaria Sand,Nymeria Sand,5
+5,High Septon,Mace Tyrell,5
+5,Jon Snow,Rattleshirt,5
+5,Kevan Lannister,Tommen Baratheon,5
+5,Petyr Baelish,Stannis Baratheon,5
+5,Melisandre,Samwell Tarly,5
+5,Eddard Stark,Stannis Baratheon,5
+5,Podrick Payne,Stannis Baratheon,5
+5,Rickon Stark,Theon Greyjoy,5
+5,Samwell Tarly,Selyse Baratheon,5
+5,Alliser Thorne,Davos Seaworth,4
+5,Alliser Thorne,Eddison Tollett,4
+5,Alliser Thorne,Maester Aemon,4
+5,Alliser Thorne,Tormund Giantsbane,4
+5,Areo Hotah,Nymeria Sand,4
+5,Areo Hotah,Tyene Sand,4
+5,Arya Stark,Mace Tyrell,4
+5,Barristan Selmy,Mossador,4
+5,Cersei Lannister,Olyvar,4
+5,Cersei Lannister,Roose Bolton,4
+5,Cersei Lannister,Lord Varys,4
+5,Dornish Rider,Jaime Lannister,4
+5,Eddison Tollett,Stannis Baratheon,4
+5,Ellaria Sand,Trystane Martell,4
+5,Gilly,Maester Aemon,4
+5,Gilly,Stannis Baratheon,4
+5,High Septon,High Sparrow,4
+5,High Sparrow,Renly Baratheon,4
+5,High Sparrow,Robert Baratheon,4
+5,Hizdahr zo Loraq,Jorah Mormont,4
+5,Jaime Lannister,Tyene Sand,4
+5,Jon Snow,The Night King,4
+5,Jorah Mormont,Owner,4
+5,Petyr Baelish,Robin Arryn,4
+5,Petyr Baelish,Theon Greyjoy,4
+5,Loboda,Tormund Giantsbane,4
+5,Meryn Trant,Qyburn,4
+5,Myranda,Roose Bolton,4
+5,Quick,Strong Sam Stone,4
+5,Robert Baratheon,Stannis Baratheon,4
+5,Roose Bolton,Stannis Baratheon,4
+5,Roose Bolton,Tywin Lannister,4
+5,Samwell Tarly,Shireen Baratheon,4
+5,Sansa Stark,Yohn Royce,4
+5,Theon Greyjoy,Walda Bolton,4
+5,Aegon,Maester Aemon,3
+5,Aerys Targaryen,Daenerys Targaryen,3
+5,Arya Stark,Eddard Stark,3
+5,Arya Stark,Tycho Nestoris,3
+5,Barristan Selmy,Grey Worm,3
+5,Barristan Selmy,Rhaegar Targaryen,3
+5,Bran Stark,Sansa Stark,3
+5,Cersei Lannister,Joffrey Baratheon,3
+5,Cersei Lannister,Oberyn Martell,3
+5,Cersei Lannister,Sansa Stark,3
+5,Doran Martell,Tommen Baratheon,3
+5,Eddison Tollett,Janos Slynt,3
+5,Gilly,Janos Slynt,3
+5,Grey Worm,Mossador,3
+5,Grey Worm,Tyrion Lannister,3
+5,Jaime Lannister,Lollys Stokeworth,3
+5,Jaime Lannister,Obara Sand,3
+5,Jaime Lannister,Tyrion Lannister,3
+5,Jaime Lannister,Lord Varys,3
+5,Janos Slynt,Olly,3
+5,Janos Slynt,Stannis Baratheon,3
+5,Jeor Mormont,Jon Snow,3
+5,Joffrey Baratheon,Margaery Tyrell,3
+5,Joffrey Baratheon,Tommen Baratheon,3
+5,Jon Snow,Othell Yarwyck,3
+5,Jon Snow,Robb Stark,3
+5,Kevan Lannister,Lancel Lannister,3
+5,Grand Maester Pycelle,Kevan Lannister,3
+5,Kevan Lannister,Qyburn,3
+5,Baby Sam,Olly,3
+5,Lyanna Stark,Petyr Baelish,3
+5,Lysa Arryn,Petyr Baelish,3
+5,Eddard Stark,Petyr Baelish,3
+5,Petyr Baelish,Podrick Payne,3
+5,Petyr Baelish,Yohn Royce,3
+5,Lord Weebly,Samwell Tarly,3
+5,Lyanna Stark,Sansa Stark,3
+5,Mance Rayder,Melisandre,3
+5,Eddard Stark,Robert Baratheon,3
+5,Eddard Stark,Sansa Stark,3
+5,Obara Sand,Oberyn Martell,3
+5,Podrick Payne,Renly Baratheon,3
+5,Podrick Payne,Tyrion Lannister,3
+5,Rickon Stark,Sansa Stark,3
+5,Royce,Sansa Stark,3
+5,Sansa Stark,Stannis Baratheon,3
+5,Shae,Tyrion Lannister,3
+5,Shae,Tywin Lannister,3
+5,Stannis Baratheon,Tormund Giantsbane,3
+5,Aegon,Rhaenyra,2
+5,Aerys Targaryen,Barristan Selmy,2
+5,Alliser Thorne,Denys Mallister,2
+5,Alliser Thorne,Mance Rayder,2
+5,Arya Stark,Madame,2
+5,Arya Stark,Gregor Clegane,2
+5,Arya Stark,Sansa Stark,2
+5,Arya Stark,Walder Frey,2
+5,Barristan Selmy,Hizdahr zo Loraq,2
+5,Brian,Jon Snow,2
+5,Brienne of Tarth,Robert Baratheon,2
+5,Brienne of Tarth,Selwyn,2
+5,Bronn,Cersei Lannister,2
+5,Bronn,Falyse,2
+5,Catelyn Stark,Eddard Stark,2
+5,Catelyn Stark,Robb Stark,2
+5,Cersei Lannister,Ellaria Sand,2
+5,Cersei Lannister,Jorah Mormont,2
+5,Cley Cerwyn,Ramsay Snow,2
+5,Daario Naharis,Quick,2
+5,Daario Naharis,Strong Sam Stone,2
+5,Daenerys Targaryen,Quick,2
+5,Daenerys Targaryen,Robert Baratheon,2
+5,Daenerys Targaryen,Strong Sam Stone,2
+5,Davos Seaworth,Eddison Tollett,2
+5,Davos Seaworth,Samwell Tarly,2
+5,Doran Martell,Obara Sand,2
+5,Doran Martell,Tyene Sand,2
+5,Eddison Tollett,Gilly,2
+5,Baby Sam,Eddison Tollett,2
+5,Eddison Tollett,Pypar,2
+5,Eddison Tollett,Tormund Giantsbane,2
+5,Gilly,Melisandre,2
+5,Grenn,Pypar,2
+5,Grand Maester Pycelle,High Septon,2
+5,High Sparrow,Meryn Trant,2
+5,High Sparrow,Septa Unella,2
+5,Hizdahr zo Loraq,Owner,2
+5,Hizdahr zo Loraq,Quick,2
+5,Hizdahr zo Loraq,Strong Sam Stone,2
+5,Jaime Lannister,Petyr Baelish,2
+5,Jaime Lannister,Nymeria Sand,2
+5,Jaime Lannister,Tommen Baratheon,2
+5,Jaqen H'ghar,Mace Tyrell,2
+5,Jaqen H'ghar,Meryn Trant,2
+5,Jeor Mormont,Samwell Tarly,2
+5,Joffrey Baratheon,Renly Baratheon,2
+5,Joffrey Baratheon,Robert Baratheon,2
+5,Joffrey Baratheon,Sansa Stark,2
+5,Joffrey Baratheon,Tyrion Lannister,2
+5,Joffrey Baratheon,Tywin Lannister,2
+5,Baby Sam,Jon Snow,2
+5,Jon Snow,Lord Weebly,2
+5,Jon Snow,Roose Bolton,2
+5,Jon Snow,Shireen Baratheon,2
+5,Jorah Mormont,Mossador,2
+5,Karsi,The Night King,2
+5,Kevan Lannister,Tywin Lannister,2
+5,Lancel Lannister,Olyvar,2
+5,Grand Maester Pycelle,Lancel Lannister,2
+5,Baby Sam,Melisandre,2
+5,Baby Sam,Stannis Baratheon,2
+5,Loras Tyrell,Petyr Baelish,2
+5,Myranda,Petyr Baelish,2
+5,Olyvar,Petyr Baelish,2
+5,Petyr Baelish,Renly Baratheon,2
+5,Petyr Baelish,Robb Stark,2
+5,Petyr Baelish,Tommen Baratheon,2
+5,Petyr Baelish,Walda Bolton,2
+5,Lollys Stokeworth,Tanda,2
+5,Loras Tyrell,Tywin Lannister,2
+5,Lyanna Mormont,Stannis Baratheon,2
+5,Mace Tyrell,Thin Man,2
+5,Mace Tyrell,Tommen Baratheon,2
+5,Maester Wolkan,Roose Bolton,2
+5,Maggy,Melara Hetherspoon,2
+5,Maggy,Robert Baratheon,2
+5,Magnar,Samwell Tarly,2
+5,Mance Rayder,Samwell Tarly,2
+5,Margaery Tyrell,Robert Baratheon,2
+5,Melisandre,Olly,2
+5,Gregor Clegane,Meryn Trant,2
+5,Meryn Trant,Thin Man,2
+5,Mossador,Tyrion Lannister,2
+5,Eddard Stark,Theon Greyjoy,2
+5,Olenna Tyrell,Olyvar,2
+5,Olyvar,Tommen Baratheon,2
+5,Grand Maester Pycelle,Lord Varys,2
+5,Quick,Tyrion Lannister,2
+5,Randyll Tarly,Samwell Tarly,2
+5,Rhaegar Targaryen,Robert Baratheon,2
+5,Robb Stark,Sansa Stark,2
+5,Robb Stark,Theon Greyjoy,2
+5,Robert Baratheon,Tywin Lannister,2
+5,Lord Varys,Robert Baratheon,2
+5,Robin Arryn,Royce,2
+5,Robin Arryn,Sansa Stark,2
+5,Stannis Baratheon,Steffon,2
+5,Strong Sam Stone,Tyrion Lannister,2
+5,The Waif,Thin Man,2
+5,Tommen Baratheon,Tywin Lannister,2
+5,Jaqen H'ghar,Tycho Nestoris,2
+5,Meryn Trant,Tycho Nestoris,2
+5,Thin Man,Tycho Nestoris,2
+6,Jon Snow,Sansa Stark,151
+6,Missandei,Tyrion Lannister,88
+6,Lord Varys,Tyrion Lannister,86
+6,Arya Stark,Jaqen H'ghar,83
+6,Davos Seaworth,Melisandre,82
+6,Grey Worm,Tyrion Lannister,81
+6,Davos Seaworth,Jon Snow,80
+6,Gilly,Samwell Tarly,80
+6,Bran Stark,Three-Eyed Raven,76
+6,High Sparrow,Margaery Tyrell,76
+6,Theon Greyjoy,Yara Greyjoy,72
+6,Daenerys Targaryen,Tyrion Lannister,69
+6,Cersei Lannister,Jaime Lannister,66
+6,Arya Stark,Lady Crane,64
+6,Daario Naharis,Jorah Mormont,60
+6,Petyr Baelish,Sansa Stark,57
+6,Daario Naharis,Daenerys Targaryen,54
+6,Jon Snow,Melisandre,54
+6,Jon Snow,Tormund Giantsbane,54
+6,Bran Stark,Meera Reed,51
+6,Brienne of Tarth,Jaime Lannister,50
+6,Davos Seaworth,Tormund Giantsbane,50
+6,High Sparrow,Tommen Baratheon,49
+6,Arya Stark,The Waif,48
+6,Cersei Lannister,Tommen Baratheon,48
+6,Eddison Tollett,Jon Snow,48
+6,Brienne of Tarth,Sansa Stark,46
+6,Grey Worm,Missandei,44
+6,Brother Ray,Sandor Clegane,41
+6,Margaery Tyrell,Olenna Tyrell,40
+6,Hodor,Meera Reed,39
+6,Bran Stark,Hodor,38
+6,Davos Seaworth,Sansa Stark,38
+6,Ramsay Snow,Sansa Stark,37
+6,Bronn,Jaime Lannister,36
+6,Jaime Lannister,Tommen Baratheon,36
+6,Margaery Tyrell,Tommen Baratheon,36
+6,Brynden Tully,Jaime Lannister,35
+6,Daenerys Targaryen,Khal Moro,34
+6,Ramsay Snow,Smalljon Umber,34
+6,High Sparrow,Jaime Lannister,33
+6,Loras Tyrell,Margaery Tyrell,33
+6,Brienne of Tarth,Brynden Tully,32
+6,Edmure Tully,Jaime Lannister,31
+6,Jon Snow,Ramsay Snow,30
+6,Benjen Stark,Bran Stark,29
+6,Cersei Lannister,Olenna Tyrell,29
+6,Cersei Lannister,Qyburn,29
+6,Eddard Stark,Lyanna Stark,29
+6,Sansa Stark,Theon Greyjoy,29
+6,Davos Seaworth,Eddison Tollett,28
+6,Brienne of Tarth,Podrick Payne,27
+6,Beric Dondarrion,Sandor Clegane,26
+6,Sandor Clegane,Thoros of Myr,25
+6,Ramsay Snow,Roose Bolton,25
+6,Jon Snow,Lyanna Mormont,24
+6,Sansa Stark,Tormund Giantsbane,24
+6,Balon Greyjoy,Yara Greyjoy,23
+6,Osha,Ramsay Snow,23
+6,Alliser Thorne,Davos Seaworth,22
+6,High Sparrow,Loras Tyrell,22
+6,Bronn,Podrick Payne,21
+6,Camello,Lady Crane,21
+6,Daenerys Targaryen,Jorah Mormont,21
+6,Eddison Tollett,Tormund Giantsbane,21
+6,Grey Worm,Lord Varys,21
+6,Baby Sam,Samwell Tarly,21
+6,Margaery Tyrell,Septa Unella,21
+6,Melessa Tarly,Samwell Tarly,21
+6,Bran Stark,Eddard Stark,20
+6,Jaqen H'ghar,The Waif,20
+6,Ramsay Snow,Walda Bolton,20
+6,Bran Stark,Leaf,19
+6,Jaime Lannister,Walder Frey,19
+6,Jon Snow,Robett Glover,19
+6,Arya Stark,Walder Frey,18
+6,Cersei Lannister,Kevan Lannister,18
+6,Daenerys Targaryen,Yara Greyjoy,18
+6,Baby Sam,Gilly,18
+6,Balon Greyjoy,Euron Greyjoy,17
+6,Davos Seaworth,Lyanna Mormont,17
+6,Euron Greyjoy,Yara Greyjoy,17
+6,Bianca,Lady Crane,16
+6,Bobono,Lady Crane,16
+6,Cersei Lannister,Grand Maester Pycelle,16
+6,Euron Greyjoy,Theon Greyjoy,16
+6,Izembaro,Lady Crane,16
+6,Petyr Baelish,Yohn Royce,16
+6,Lord Varys,Missandei,16
+6,Tyrion Lannister,Yezzan zo Qaggaz,16
+6,Black Walder Rivers,Lothar Frey,15
+6,Black Walder Rivers,Walder Frey,15
+6,Cersei Lannister,High Sparrow,15
+6,Cersei Lannister,Lancel Lannister,15
+6,Daenerys Targaryen,Lhazareen Woman,15
+6,Daenerys Targaryen,Theon Greyjoy,15
+6,Gilly,Melessa Tarly,15
+6,Hodor,Three-Eyed Raven,15
+6,Kinvara,Tyrion Lannister,15
+6,Petyr Baelish,Robin Arryn,15
+6,Black Walder Rivers,Jaime Lannister,14
+6,Cersei Lannister,Margaery Tyrell,14
+6,Randyll Tarly,Samwell Tarly,14
+6,Lord Varys,Vala,14
+6,Alliser Thorne,Jon Snow,13
+6,Bianca,Izembaro,13
+6,Jaime Lannister,Lothar Frey,13
+6,Jon Snow,Wun Wun,13
+6,Leaf,Meera Reed,13
+6,Citadel Maester,Samwell Tarly,13
+6,Podrick Payne,Sansa Stark,13
+6,Grand Maester Pycelle,Qyburn,13
+6,Ramsay Snow,Rickon Stark,13
+6,Theon Greyjoy,Tyrion Lannister,13
+6,Arthur Dayne,Eddard Stark,12
+6,Benjen Stark,Meera Reed,12
+6,Bran Stark,The Night King,12
+6,Cersei Lannister,Septa Unella,12
+6,Jaime Lannister,Kevan Lannister,12
+6,Lyanna Mormont,Sansa Stark,12
+6,Maester Wolkan,Ramsay Snow,12
+6,Melessa Tarly,Talla Tarly,12
+6,Melisandre,Tormund Giantsbane,12
+6,Eddard Stark,Sansa Stark,12
+6,Tormund Giantsbane,Wun Wun,12
+6,Alliser Thorne,Eddison Tollett,11
+6,Brienne of Tarth,Davos Seaworth,11
+6,Brynden Tully,Edmure Tully,11
+6,Clarenzo,Lady Crane,11
+6,Daenerys Targaryen,Missandei,11
+6,Dickon Tarly,Samwell Tarly,11
+6,Eddison Tollett,Melisandre,11
+6,Eddison Tollett,Sansa Stark,11
+6,Joffrey Baratheon,Lady Crane,11
+6,Brother Ray,Lem Lemoncloak,11
+6,Mace Tyrell,Olenna Tyrell,11
+6,Meera Reed,Three-Eyed Raven,11
+6,Melessa Tarly,Randyll Tarly,11
+6,Eddard Stark,Three-Eyed Raven,11
+6,Ramsay Snow,Roose's Son,11
+6,Arya Stark,Bianca,10
+6,Benjen Stark,Eddard Stark,10
+6,Bianca,Bobono,10
+6,Bobono,Clarenzo,10
+6,Brienne of Tarth,Jon Snow,10
+6,Brienne of Tarth,Melisandre,10
+6,Grey Worm,Yezzan zo Qaggaz,10
+6,High Sparrow,Septa Unella,10
+6,Jaime Lannister,Olenna Tyrell,10
+6,Eddard Stark,Jon Snow,10
+6,Melisandre,Sansa Stark,10
+6,Grand Maester Pycelle,Tommen Baratheon,10
+6,Razdal mo Eraz,Tyrion Lannister,10
+6,Roose's Son,Walda Bolton,10
+6,Aeron Greyjoy,Yara Greyjoy,9
+6,Alliser Thorne,Tormund Giantsbane,9
+6,Arya Stark,Izembaro,9
+6,Black Walder Rivers,Edmure Tully,9
+6,Bobono,Izembaro,9
+6,Brienne of Tarth,Eddison Tollett,9
+6,Brienne of Tarth,Tormund Giantsbane,9
+6,Clarenzo,Izembaro,9
+6,Davos Seaworth,Stannis Baratheon,9
+6,Davos Seaworth,Wun Wun,9
+6,Ellaria Sand,Olenna Tyrell,9
+6,Gatins,Sandor Clegane,9
+6,Hodor,Leaf,9
+6,Jon Snow,Rickon Stark,9
+6,Lothar Frey,Walder Frey,9
+6,Mace Tyrell,Margaery Tyrell,9
+6,Nymeria Sand,Obara Sand,9
+6,Aeron Greyjoy,Euron Greyjoy,8
+6,Benjen Stark,Lyanna Stark,8
+6,Beric Dondarrion,Thoros of Myr,8
+6,Bianca,Clarenzo,8
+6,Daenerys Targaryen,Dosh Khaleen Leader,8
+6,Daenerys Targaryen,Grey Worm,8
+6,Daenerys Targaryen,Lord Varys,8
+6,Davos Seaworth,Ramsay Snow,8
+6,Doran Martell,Ellaria Sand,8
+6,Dosh Khaleen Leader,Lhazareen Woman,8
+6,Gilly,Randyll Tarly,8
+6,Gilly,Talla Tarly,8
+6,High Sparrow,Lancel Lannister,8
+6,Jaime Lannister,Mace Tyrell,8
+6,Jaime Lannister,Margaery Tyrell,8
+6,Jon Snow,Petyr Baelish,8
+6,Jon Snow,Smalljon Umber,8
+6,Kinvara,Lord Varys,8
+6,Leaf,Three-Eyed Raven,8
+6,Myranda,Ramsay Snow,8
+6,Qyburn,Tommen Baratheon,8
+6,Ramsay Snow,Rickard Karstark,8
+6,Ramsay Snow,Tormund Giantsbane,8
+6,Samwell Tarly,Talla Tarly,8
+6,Alliser Thorne,Olly,7
+6,Belicho Paenymion,Tyrion Lannister,7
+6,Benjen Stark,Three-Eyed Raven,7
+6,Bobono,Camello,7
+6,Edmure Tully,Guard Captain,7
+6,Glover,Jon Snow,7
+6,Grey Worm,Razdal mo Eraz,7
+6,Jaime Lannister,Qyburn,7
+6,Kevan Lannister,Olenna Tyrell,7
+6,Kevan Lannister,Tommen Baratheon,7
+6,Loras Tyrell,Tommen Baratheon,7
+6,Bear Island Maester,Lyanna Mormont,7
+6,Meera Reed,The Night King,7
+6,Missandei,Razdal mo Eraz,7
+6,Missandei,Yezzan zo Qaggaz,7
+6,Nymeria Sand,Trystane Martell,7
+6,Obara Sand,Olenna Tyrell,7
+6,Olenna Tyrell,Septa Unella,7
+6,Razdal mo Eraz,Yezzan zo Qaggaz,7
+6,Rickon Stark,Sansa Stark,7
+6,Robett Glover,Sansa Stark,7
+6,Robin Arryn,Yohn Royce,7
+6,Roose Bolton,Sansa Stark,7
+6,Alliser Thorne,Bowen Marsh,6
+6,Arthur,Qyburn,6
+6,Arya Stark,Clarenzo,6
+6,Arya Stark,Sansa Stark,6
+6,Belicho Paenymion,Razdal mo Eraz,6
+6,Bowen Marsh,Jon Snow,6
+6,Bran Stark,Lyanna Stark,6
+6,Brynden Tully,Guard Captain,6
+6,Brynden Tully,Podrick Payne,6
+6,Brynden Tully,Sansa Stark,6
+6,Camello,Clarenzo,6
+6,Camello,Izembaro,6
+6,Catelyn Stark,Jaime Lannister,6
+6,Cersei Lannister,Joffrey Baratheon,6
+6,Cersei Lannister,Lady Crane,6
+6,Cersei Lannister,Loras Tyrell,6
+6,Daenerys Targaryen,Khal Drogo,6
+6,Daenerys Targaryen,Razdal mo Eraz,6
+6,Davos Seaworth,Smalljon Umber,6
+6,Edmure Tully,Lothar Frey,6
+6,High Sparrow,Mace Tyrell,6
+6,Lem Lemoncloak,Sandor Clegane,6
+6,Jon Snow,Olly,6
+6,Lady Crane,Sansa Stark,6
+6,Lancel Lannister,Margaery Tyrell,6
+6,Leaf,The Night King,6
+6,Melisandre,Stannis Baratheon,6
+6,Obara Sand,Trystane Martell,6
+6,Rickon Stark,Smalljon Umber,6
+6,Smalljon Umber,Tormund Giantsbane,6
+6,Tyrion Lannister,Yara Greyjoy,6
+6,Arya Stark,Bobono,5
+6,Arya Stark,Camello,5
+6,Arya Stark,Joffrey Baratheon,5
+6,Belicho Paenymion,Grey Worm,5
+6,Belicho Paenymion,Missandei,5
+6,Belicho Paenymion,Yezzan zo Qaggaz,5
+6,Black Walder Rivers,Bronn,5
+6,Black Walder Rivers,Brynden Tully,5
+6,Bobono,Joffrey Baratheon,5
+6,Brienne of Tarth,Petyr Baelish,5
+6,Brienne of Tarth,Theon Greyjoy,5
+6,Brynden Tully,Walder Frey,5
+6,Cersei Lannister,Gregor Clegane,5
+6,Cersei Lannister,Myrcella Baratheon,5
+6,Cersei Lannister,Tywin Lannister,5
+6,Clarenzo,Joffrey Baratheon,5
+6,Clarenzo,Tyrion Lannister,5
+6,Daenerys Targaryen,Kinvara,5
+6,Davos Seaworth,Petyr Baelish,5
+6,Dim Dalba,Jon Snow,5
+6,Dom,Lord Varys,5
+6,Doran Martell,Dorne Maester,5
+6,Khal Drogo,Khal Moro,5
+6,Eddison Tollett,Olly,5
+6,Edmure Tully,Walder Frey,5
+6,Ellaria Sand,Tyene Sand,5
+6,Joffrey Baratheon,Sansa Stark,5
+6,Bear Island Maester,Jon Snow,5
+6,Jon Snow,Robb Stark,5
+6,Grand Maester Pycelle,Kevan Lannister,5
+6,Lady Crane,Tyrion Lannister,5
+6,Lancel Lannister,Loras Tyrell,5
+6,Baby Sam,Melessa Tarly,5
+6,Bear Island Maester,Sansa Stark,5
+6,Eddard Stark,Rickard Stark,5
+6,The Night King,Three-Eyed Raven,5
+6,Olly,Tormund Giantsbane,5
+6,Podrick Payne,Theon Greyjoy,5
+6,Ramsay Snow,Wun Wun,5
+6,Randyll Tarly,Talla Tarly,5
+6,Rickard Karstark,Roose Bolton,5
+6,Rickard Karstark,Smalljon Umber,5
+6,Sansa Stark,Wun Wun,5
+6,Aeron Greyjoy,Balon Greyjoy,4
+6,Aeron Greyjoy,Theon Greyjoy,4
+6,Arthur Dayne,Howland Reed,4
+6,Arya Stark,Cersei Lannister,4
+6,Balon Greyjoy,Theon Greyjoy,4
+6,Bianca,Camello,4
+6,Bianca,Joffrey Baratheon,4
+6,Bianca,Sansa Stark,4
+6,Bobono,Sansa Stark,4
+6,Bobono,Tyrion Lannister,4
+6,Bobono,Tywin Lannister,4
+6,Bowen Marsh,Davos Seaworth,4
+6,Bowen Marsh,Eddison Tollett,4
+6,Bowen Marsh,Melisandre,4
+6,Bowen Marsh,Olly,4
+6,Bowen Marsh,Othell Yarwyck,6
+6,Bowen Marsh,Tormund Giantsbane,4
+6,Brienne of Tarth,Stannis Baratheon,4
+6,Bronn,Lothar Frey,4
+6,Brynden Tully,Lothar Frey,4
+6,Cersei Lannister,Clarenzo,4
+6,Cersei Lannister,Mace Tyrell,4
+6,Cersei Lannister,Sansa Stark,4
+6,Clarenzo,Sansa Stark,4
+6,Daario Naharis,Lhazareen Woman,4
+6,Daenerys Targaryen,Yezzan zo Qaggaz,4
+6,Bear Island Maester,Davos Seaworth,4
+6,Davos Seaworth,Olly,4
+6,Dickon Tarly,Gilly,4
+6,Dim Dalba,Tormund Giantsbane,4
+6,Doran Martell,Tyene Sand,4
+6,Eddison Tollett,Podrick Payne,4
+6,Citadel Maester,Gilly,4
+6,Glover,Manderly,4
+6,Harald Karstark,Ramsay Snow,4
+6,High Sparrow,Olenna Tyrell,4
+6,Hodor,Lyanna Stark,4
+6,Hodor,The Night King,4
+6,Eddard Stark,Howland Reed,4
+6,Jaime Lannister,Myrcella Baratheon,4
+6,Edmure's Son,Jaime Lannister,4
+6,Joffrey Baratheon,Tyrion Lannister,4
+6,Jon Snow,Manderly,4
+6,Jon Snow,Podrick Payne,4
+6,Jon Snow,Samwell Tarly,4
+6,Jon Snow,Stannis Baratheon,4
+6,Kevan Lannister,Margaery Tyrell,4
+6,Petyr Baelish,Tormund Giantsbane,4
+6,Loras Tyrell,Olenna Tyrell,4
+6,Lyanna Mormont,Robb Stark,4
+6,Maester Wolkan,Myranda,4
+6,Maester Wolkan,Rickard Karstark,4
+6,Myrcella Baratheon,Tommen Baratheon,4
+6,Nymeria Sand,Olenna Tyrell,4
+6,Podrick Payne,Tormund Giantsbane,4
+6,Red Priest,Tyrion Lannister,4
+6,Sansa Stark,Smalljon Umber,4
+6,Sansa Stark,Tyrion Lannister,4
+6,Stannis Baratheon,Tormund Giantsbane,4
+6,Aerys Targaryen,Tyrion Lannister,3
+6,Alliser Thorne,Melisandre,3
+6,Alliser Thorne,Othell Yarwyck,3
+6,Alliser Thorne,Wun Wun,3
+6,Areo Hotah,Doran Martell,3
+6,Areo Hotah,Ellaria Sand,3
+6,Areo Hotah,Tyene Sand,3
+6,Arthur Dayne,Bran Stark,3
+6,Arthur Dayne,Three-Eyed Raven,3
+6,Arya Stark,Bran Stark,3
+6,Arya Stark,Tyrion Lannister,3
+6,Benjen Stark,Hodor,3
+6,Beric Dondarrion,Lem Lemoncloak,3
+6,Bianca,Cersei Lannister,3
+6,Bianca,Eddard Stark,3
+6,Bianca,Tyrion Lannister,3
+6,Bobono,Cersei Lannister,3
+6,Bobono,Eddard Stark,3
+6,Bran Stark,Jon Snow,3
+6,Bran Stark,Rickon Stark,3
+6,Bronn,Edmure Tully,3
+6,Catelyn Stark,Eddard Stark,3
+6,Catelyn Stark,Sansa Stark,3
+6,Cersei Lannister,Izembaro,3
+6,Cersei Lannister,Tyrion Lannister,3
+6,Clarenzo,Margaery Tyrell,3
+6,Daenerys Targaryen,Red Priest,3
+6,Davos Seaworth,Glover,3
+6,Davos Seaworth,Harald Karstark,3
+6,Davos Seaworth,Shireen Baratheon,3
+6,Dickon Tarly,Randyll Tarly,3
+6,Dim Dalba,Wun Wun,3
+6,Dom,Vala,3
+6,Doran Martell,Oberyn Martell,3
+6,Eddison Tollett,Wun Wun,3
+6,Glover,Sansa Stark,3
+6,Harald Karstark,Jon Snow,3
+6,Harald Karstark,Sansa Stark,3
+6,Harald Karstark,Smalljon Umber,3
+6,Harald Karstark,Tormund Giantsbane,3
+6,High Sparrow,Kevan Lannister,3
+6,Eddard Stark,Hodor,3
+6,Howland Reed,Three-Eyed Raven,3
+6,Izembaro,Joffrey Baratheon,3
+6,Eddard Stark,Izembaro,3
+6,Izembaro,Tywin Lannister,3
+6,Jaime Lannister,Podrick Payne,3
+6,Grand Maester Pycelle,Jaime Lannister,3
+6,Jaime Lannister,Sansa Stark,3
+6,Jeor Mormont,Jon Snow,3
+6,Joffrey Baratheon,Margaery Tyrell,3
+6,Jon Snow,Othell Yarwyck,3
+6,Jon Snow,Roose Bolton,3
+6,Jorah Mormont,Lhazareen Woman,3
+6,Kevan Lannister,Loras Tyrell,3
+6,Kevan Lannister,Mace Tyrell,3
+6,Lem Lemoncloak,Thoros of Myr,3
+6,Baby Sam,Talla Tarly,3
+6,Loras Tyrell,Mace Tyrell,3
+6,Lyanna Stark,Three-Eyed Raven,3
+6,Lyanna Mormont,Ramsay Snow,3
+6,Lyanna Mormont,Tormund Giantsbane,3
+6,Grand Maester Pycelle,Mace Tyrell,3
+6,Manderly,Robb Stark,3
+6,Margaery Tyrell,Tyrion Lannister,3
+6,Eddard Stark,Old Nan,3
+6,Eddard Stark,Ramsay Snow,3
+6,Grand Maester Pycelle,Olenna Tyrell,3
+6,Olenna Tyrell,Tommen Baratheon,3
+6,Olenna Tyrell,Tyene Sand,3
+6,Lord Varys,Razdal mo Eraz,3
+6,Lord Varys,Red Priest,3
+6,Robb Stark,Robett Glover,3
+6,Roose Bolton,Smalljon Umber,3
+6,Roose Bolton,Walda Bolton,3
+6,Sansa Stark,Stannis Baratheon,3
+6,Smalljon Umber,Wun Wun,3
+6,Areo Hotah,Dorne Maester,2
+6,Arya Stark,Eddard Stark,2
+6,Arya Stark,Rickon Stark,2
+6,Arya Stark,Robert Baratheon,2
+6,Belicho Paenymion,Daenerys Targaryen,2
+6,Belicho Paenymion,Lord Varys,2
+6,Benjen Stark,Rodrik Cassel,2
+6,Bianca,Margaery Tyrell,2
+6,Bobono,Margaery Tyrell,2
+6,Bran Stark,Howland Reed,2
+6,Bran Stark,Jaqen H'ghar,2
+6,Bran Stark,Old Nan,2
+6,Bran Stark,Rodrik Cassel,2
+6,Bran Stark,Sansa Stark,2
+6,Bronn,Brynden Tully,2
+6,Bronn,Walder Frey,2
+6,Brynden Tully,Minisa,2
+6,Camello,Eddard Stark,2
+6,Camello,Sansa Stark,2
+6,Camello,Tyrion Lannister,2
+6,Catelyn Stark,Edmure Tully,2
+6,Catelyn Stark,Robb Stark,2
+6,Cersei Lannister,Robert Baratheon,2
+6,Cersei Lannister,Edmure's Son,2
+6,Cersei Lannister,Lord Varys,2
+6,Clarenzo,Robert Baratheon,2
+6,Daario Naharis,Dosh Khaleen Leader,2
+6,Daario Naharis,Khal Moro,2
+6,Daenerys Targaryen,Vala,2
+6,Davos Seaworth,Dim Dalba,2
+6,Davos Seaworth,Othell Yarwyck,2
+6,Davos Seaworth,Rickon Stark,2
+6,Davos Seaworth,Robett Glover,2
+6,Dickon Tarly,Melessa Tarly,2
+6,Dickon Tarly,Talla Tarly,2
+6,Dim Dalba,Sansa Stark,2
+6,Dosh Khaleen Leader,Jorah Mormont,2
+6,Eddison Tollett,Othell Yarwyck,2
+6,Edmure Tully,Hoster Tully,2
+6,Edmure Tully,Edmure's Son,2
+6,Dorne Maester,Ellaria Sand,2
+6,Ellaria Sand,Nymeria Sand,2
+6,Ellaria Sand,Obara Sand,2
+6,Ellaria Sand,Oberyn Martell,2
+6,Flynn,Lem Lemoncloak,2
+6,Flynn,Morgan,2
+6,Brother Ray,Flynn,2
+6,Glover,Robb Stark,2
+6,Glover,Robett Glover,2
+6,Grey Worm,Theon Greyjoy,2
+6,Grey Worm,Yara Greyjoy,2
+6,Harald Karstark,Lyanna Mormont,2
+6,Hodor,Old Nan,2
+6,Izembaro,Robert Baratheon,2
+6,Izembaro,Sansa Stark,2
+6,Izembaro,Tyrion Lannister,2
+6,Jaime Lannister,Loras Tyrell,2
+6,Jaime Lannister,Robb Stark,2
+6,Jaime Lannister,Tyrion Lannister,2
+6,Jon Snow,Theon Greyjoy,2
+6,Jorah Mormont,Khal Moro,2
+6,Kevan Lannister,Qyburn,2
+6,Kraznys mo Nakloz,Missandei,2
+6,Lady Crane,Margaery Tyrell,2
+6,Lady Crane,Robert Baratheon,2
+6,Lady Crane,Tywin Lannister,2
+6,Lady Crane,The Waif,2
+6,Lancel Lannister,Mace Tyrell,2
+6,Lancel Lannister,Qyburn,2
+6,Lancel Lannister,Septa Unella,2
+6,Lem Lemoncloak,Morgan,2
+6,Baby Sam,Randyll Tarly,2
+6,Petyr Baelish,Ramsay Snow,2
+6,Petyr Baelish,Smalljon Umber,2
+6,Petyr Baelish,Wun Wun,2
+6,Lyanna Mormont,Manderly,2
+6,Lyanna Mormont,Smalljon Umber,2
+6,Maester Aemon,Samwell Tarly,2
+6,Dorne Maester,Tyene Sand,2
+6,Maester Wolkan,Roose Bolton,2
+6,Mance Rayder,Tormund Giantsbane,2
+6,Margaery Tyrell,Sansa Stark,2
+6,Meera Reed,Old Nan,2
+6,Melisandre,Olly,2
+6,Melisandre,Othell Yarwyck,2
+6,Melisandre,Podrick Payne,2
+6,Melisandre,Ramsay Snow,2
+6,Missandei,Theon Greyjoy,2
+6,Missandei,Yara Greyjoy,2
+6,Brother Ray,Morgan,2
+6,Eddard Stark,Robb Stark,2
+6,Eddard Stark,Robert Baratheon,2
+6,Eddard Stark,Robett Glover,2
+6,Eddard Stark,Rodrik Cassel,2
+6,Eddard Stark,Tyrion Lannister,2
+6,Nymeria Sand,Tyene Sand,2
+6,Obara Sand,Tyene Sand,2
+6,Old Nan,Three-Eyed Raven,2
+6,Olly,Othell Yarwyck,2
+6,Osha,Smalljon Umber,2
+6,Othell Yarwyck,Tormund Giantsbane,2
+6,Lord Varys,Qyburn,2
+6,Rickon Stark,Tormund Giantsbane,2
+6,Rickon Stark,Wun Wun,2
+6,Robb Stark,Walder Frey,2
+6,Robin Arryn,Sansa Stark,2
+6,Sansa Stark,Tywin Lannister,2
+6,Sansa Stark,Yohn Royce,2
+6,Lord Varys,Stannis Baratheon,2
+6,Lord Varys,Theon Greyjoy,2
+6,Tyrion Lannister,Tywin Lannister,2
+6,Lord Varys,Yara Greyjoy,2
+6,Lord Varys,Yezzan zo Qaggaz,2
+7,Daenerys Targaryen,Tyrion Lannister,179
+7,Daenerys Targaryen,Jon Snow,178
+7,Cersei Lannister,Jaime Lannister,172
+7,Arya Stark,Sansa Stark,156
+7,Jon Snow,Tyrion Lannister,107
+7,Petyr Baelish,Sansa Stark,107
+7,Davos Seaworth,Jon Snow,92
+7,Bronn,Jaime Lannister,85
+7,Jon Snow,Sansa Stark,79
+7,Marwyn,Samwell Tarly,75
+7,Cersei Lannister,Tyrion Lannister,74
+7,Daenerys Targaryen,Lord Varys,65
+7,Beric Dondarrion,Sandor Clegane,63
+7,Jon Snow,Jorah Mormont,59
+7,Sandor Clegane,Thoros of Myr,57
+7,Sandor Clegane,Tormund Giantsbane,57
+7,Davos Seaworth,Gendry,55
+7,Jon Snow,Tormund Giantsbane,50
+7,Davos Seaworth,Tyrion Lannister,46
+7,Lord Varys,Tyrion Lannister,45
+7,Bran Stark,Sansa Stark,44
+7,Cersei Lannister,Qyburn,44
+7,Beric Dondarrion,Jon Snow,41
+7,Cersei Lannister,Euron Greyjoy,38
+7,Cersei Lannister,Tycho Nestoris,37
+7,Jaime Lannister,Olenna Tyrell,37
+7,Jon Snow,Missandei,36
+7,Daenerys Targaryen,Missandei,35
+7,Jon Snow,Theon Greyjoy,35
+7,Daenerys Targaryen,Jorah Mormont,34
+7,Jaime Lannister,Tyrion Lannister,34
+7,Arya Stark,Hot Pie,33
+7,Cersei Lannister,Daenerys Targaryen,33
+7,Cersei Lannister,Gregor Clegane,33
+7,Daenerys Targaryen,Davos Seaworth,33
+7,Jaime Lannister,Randyll Tarly,33
+7,Davos Seaworth,Missandei,31
+7,Grey Worm,Missandei,31
+7,Missandei,Tyrion Lannister,31
+7,Beric Dondarrion,Thoros of Myr,30
+7,Gendry,Jon Snow,30
+7,Brienne of Tarth,Sansa Stark,29
+7,Beric Dondarrion,Tormund Giantsbane,27
+7,Jon Snow,Sandor Clegane,27
+7,Jorah Mormont,Samwell Tarly,27
+7,Euron Greyjoy,Jaime Lannister,26
+7,Jorah Mormont,Sandor Clegane,26
+7,Brienne of Tarth,Podrick Payne,25
+7,Dickon Tarly,Randyll Tarly,25
+7,Ellaria Sand,Yara Greyjoy,25
+7,Jaime Lannister,Qyburn,25
+7,Arya Stark,Petyr Baelish,24
+7,Cersei Lannister,Jon Snow,24
+7,Dickon Tarly,Jaime Lannister,24
+7,Harrag,Theon Greyjoy,24
+7,Jorah Mormont,Tormund Giantsbane,24
+7,Theon Greyjoy,Yara Greyjoy,24
+7,Gregor Clegane,Jaime Lannister,23
+7,Sansa Stark,Yohn Royce,23
+7,Arya Stark,Bran Stark,21
+7,Bran Stark,Meera Reed,21
+7,Bran Stark,Samwell Tarly,21
+7,Cersei Lannister,Ellaria Sand,21
+7,Ellaria Sand,Tyene Sand,21
+7,Eddard Stark,Jon Snow,21
+7,Lord Varys,Melisandre,21
+7,Lord Varys,Missandei,21
+7,Daenerys Targaryen,Jaime Lannister,20
+7,Gilly,Samwell Tarly,20
+7,Jon Snow,Petyr Baelish,20
+7,Arya Stark,Brienne of Tarth,19
+7,Bran Stark,Petyr Baelish,19
+7,Bronn,Tyrion Lannister,19
+7,Euron Greyjoy,Yara Greyjoy,19
+7,Jorah Mormont,Thoros of Myr,19
+7,Beric Dondarrion,Jorah Mormont,18
+7,Brienne of Tarth,Sandor Clegane,18
+7,Euron Greyjoy,Theon Greyjoy,18
+7,Gendry,Sandor Clegane,18
+7,Grey Worm,Tyrion Lannister,18
+7,Jon Snow,Lord Varys,18
+7,Jon Snow,The Night King,17
+7,Jorah Mormont,Tyrion Lannister,17
+7,Maester Wolkan,Sansa Stark,17
+7,Daenerys Targaryen,Olenna Tyrell,16
+7,Jorah Mormont,Marwyn,16
+7,Cersei Lannister,Tyene Sand,15
+7,Cersei Lannister,Tywin Lannister,15
+7,Gendry,Tormund Giantsbane,15
+7,Brienne of Tarth,Petyr Baelish,14
+7,Daenerys Targaryen,Randyll Tarly,14
+7,Davos Seaworth,Jorah Mormont,14
+7,Gendry,Thoros of Myr,14
+7,Grey Worm,Lord Varys,14
+7,Gregor Clegane,Qyburn,14
+7,Eddard Stark,Sansa Stark,14
+7,Daenerys Targaryen,Grey Worm,13
+7,Daenerys Targaryen,Melisandre,13
+7,Gendry,Jorah Mormont,13
+7,Davos Seaworth,Theon Greyjoy,12
+7,Jon Snow,Thoros of Myr,12
+7,Podrick Payne,Tyrion Lannister,12
+7,Aerys Targaryen,Daenerys Targaryen,11
+7,Beric Dondarrion,Gendry,11
+7,Bronn,Dickon Tarly,11
+7,Maester Wolkan,Petyr Baelish,11
+7,Petyr Baelish,Yohn Royce,11
+7,Lyanna Mormont,Robett Glover,11
+7,Thoros of Myr,Tormund Giantsbane,11
+7,Brienne of Tarth,Jaime Lannister,10
+7,Daenerys Targaryen,Dickon Tarly,10
+7,Daenerys Targaryen,The Night King,10
+7,Davos Seaworth,Lord Varys,10
+7,Missandei,Theon Greyjoy,10
+7,Gregor Clegane,Tyrion Lannister,10
+7,Theon Greyjoy,Tyrion Lannister,10
+7,Tyrion Lannister,Tywin Lannister,10
+7,Arya Stark,Jon Snow,9
+7,Brienne of Tarth,Jon Snow,9
+7,Cersei Lannister,Sansa Stark,9
+7,Davos Seaworth,Sansa Stark,9
+7,Euron Greyjoy,Gregor Clegane,9
+7,Sandor Clegane,Tyrion Lannister,9
+7,Nymeria Sand,Obara Sand,9
+7,Arya Stark,Eddard Stark,8
+7,Beric Dondarrion,The Night King,8
+7,Bran Stark,Jon Snow,8
+7,Bronn,Daenerys Targaryen,8
+7,Bronn,Podrick Payne,8
+7,Bronn,Randyll Tarly,8
+7,Ellaria Sand,Theon Greyjoy,8
+7,Euron Greyjoy,Tyrion Lannister,8
+7,Jon Snow,Robett Glover,8
+7,Robett Glover,Yohn Royce,8
+7,Benjen Stark,Jon Snow,7
+7,Bran Stark,Lyanna Stark,7
+7,Bran Stark,Maester Wolkan,7
+7,Cersei Lannister,Joffrey Baratheon,7
+7,Daenerys Targaryen,Euron Greyjoy,7
+7,Daenerys Targaryen,Theon Greyjoy,7
+7,Davos Seaworth,Tormund Giantsbane,7
+7,Ellaria Sand,Tyrion Lannister,7
+7,Jorah Mormont,Missandei,7
+7,Jorah Mormont,Theon Greyjoy,7
+7,Lyanna Stark,Rhaegar Targaryen,7
+7,Lyanna Mormont,Sansa Stark,7
+7,Obara Sand,Tyene Sand,7
+7,Podrick Payne,Sansa Stark,7
+7,Randyll Tarly,Tyrion Lannister,7
+7,Robett Glover,Sansa Stark,7
+7,Arya Stark,Joffrey Baratheon,6
+7,Arya Stark,Yohn Royce,6
+7,Brienne of Tarth,Tormund Giantsbane,6
+7,Cersei Lannister,Randyll Tarly,6
+7,Daenerys Targaryen,Sandor Clegane,6
+7,Ellaria Sand,Gregor Clegane,6
+7,Ellaria Sand,Qyburn,6
+7,Euron Greyjoy,Tyene Sand,6
+7,Gendry,Robert Baratheon,6
+7,Baby Sam,Gilly,6
+7,Jaime Lannister,Jon Snow,6
+7,Joffrey Baratheon,Sansa Stark,6
+7,Jon Snow,Lyanna Mormont,6
+7,Jorah Mormont,Lord Varys,6
+7,Baby Sam,Samwell Tarly,6
+7,Petyr Baelish,Robett Glover,6
+7,Lyanna Mormont,Yohn Royce,6
+7,The Night King,Tormund Giantsbane,6
+7,Lord Varys,Theon Greyjoy,6
+7,Tyene Sand,Yara Greyjoy,6
+7,Aerys Targaryen,Cersei Lannister,5
+7,Aerys Targaryen,Jon Snow,5
+7,Alys Karstark,Ned Umber,5
+7,Arya Stark,Catelyn Stark,5
+7,Arya Stark,Cersei Lannister,5
+7,Arya Stark,Maester Wolkan,5
+7,Arya Stark,Podrick Payne,5
+7,Brienne of Tarth,Bronn,5
+7,Bronn,Cersei Lannister,5
+7,Cersei Lannister,Eddard Stark,5
+7,Cersei Lannister,Olenna Tyrell,5
+7,Daenerys Targaryen,Tormund Giantsbane,5
+7,Davos Seaworth,Sandor Clegane,5
+7,Ellaria Sand,Euron Greyjoy,5
+7,Euron Greyjoy,Jon Snow,5
+7,Gregor Clegane,Sandor Clegane,5
+7,Sandor Clegane,The Night King,5
+7,Eddard Stark,Joffrey Baratheon,5
+7,Joffrey Baratheon,Tywin Lannister,5
+7,Jon Snow,Maester Wolkan,5
+7,Gregor Clegane,Jon Snow,5
+7,Jon Snow,Podrick Payne,5
+7,Jon Snow,Yohn Royce,5
+7,Petyr Baelish,Podrick Payne,5
+7,Eddard Stark,Robb Stark,5
+7,Qyburn,Tyene Sand,5
+7,Aerys Targaryen,Tyrion Lannister,4
+7,Arya Stark,Robett Glover,4
+7,Beric Dondarrion,Daenerys Targaryen,4
+7,Bran Stark,Eddison Tollett,4
+7,Bran Stark,Eddard Stark,4
+7,Bran Stark,Rhaegar Targaryen,4
+7,Brienne of Tarth,Cersei Lannister,4
+7,Brienne of Tarth,Davos Seaworth,4
+7,Brienne of Tarth,Lyanna Mormont,4
+7,Brienne of Tarth,Robett Glover,4
+7,Brienne of Tarth,Tyrion Lannister,4
+7,Brienne of Tarth,Yohn Royce,4
+7,Catelyn Stark,Petyr Baelish,4
+7,Cersei Lannister,Davos Seaworth,4
+7,Cersei Lannister,Sandor Clegane,4
+7,Cersei Lannister,Myrcella Baratheon,4
+7,Cersei Lannister,Theon Greyjoy,4
+7,Davos Seaworth,Petyr Baelish,4
+7,Davos Seaworth,Podrick Payne,4
+7,Dickon Tarly,Tyrion Lannister,4
+7,Eddison Tollett,Meera Reed,4
+7,Ellaria Sand,Obara Sand,4
+7,Euron Greyjoy,Nymeria Sand,4
+7,Euron Greyjoy,Obara Sand,4
+7,Euron Greyjoy,Qyburn,4
+7,Gendry,Tyrion Lannister,4
+7,Grey Worm,Theon Greyjoy,4
+7,Sandor Clegane,Theon Greyjoy,4
+7,Jaime Lannister,Tywin Lannister,4
+7,Jeor Mormont,Jon Snow,4
+7,Jeor Mormont,Jorah Mormont,4
+7,Jeor Mormont,Samwell Tarly,4
+7,Joffrey Baratheon,Tyrion Lannister,4
+7,Jon Snow,Lyanna Stark,4
+7,Jon Snow,Melisandre,4
+7,Jon Snow,Ned Umber,4
+7,Jon Snow,Qyburn,4
+7,Jorah Mormont,The Night King,4
+7,Lyanna Mormont,Petyr Baelish,4
+7,Eddard Stark,Petyr Baelish,4
+7,Eddard Stark,Lyanna Stark,4
+7,Lysa Arryn,Sansa Stark,4
+7,Maester Wolkan,Yohn Royce,4
+7,Melisandre,Tyrion Lannister,4
+7,Gregor Clegane,Oberyn Martell,4
+7,Gregor Clegane,Tyene Sand,4
+7,Nymeria Sand,Tyene Sand,4
+7,Nymeria Sand,Yara Greyjoy,4
+7,Obara Sand,Yara Greyjoy,4
+7,Olenna Tyrell,Randyll Tarly,4
+7,Olenna Tyrell,Tyrion Lannister,4
+7,Podrick Payne,Tormund Giantsbane,4
+7,Qyburn,Tyrion Lannister,4
+7,Robb Stark,Sansa Stark,4
+7,Aegon,Daenerys Targaryen,3
+7,Aerys Targaryen,Lord Varys,3
+7,Alys Karstark,Jon Snow,3
+7,Arya Stark,Lyanna Mormont,3
+7,Arya Stark,Robb Stark,3
+7,Arya Stark,Robert Baratheon,3
+7,Balerion,Qyburn,3
+7,Beric Dondarrion,Davos Seaworth,3
+7,Bran Stark,Daenerys Targaryen,3
+7,Bran Stark,Yohn Royce,3
+7,Brienne of Tarth,Gregor Clegane,3
+7,Brienne of Tarth,Qyburn,3
+7,Brienne of Tarth,Theon Greyjoy,3
+7,Bronn,Davos Seaworth,3
+7,Bronn,Sandor Clegane,3
+7,Bronn,Jon Snow,3
+7,Bronn,Lord Varys,3
+7,Catelyn Stark,Sansa Stark,3
+7,Cersei Lannister,Oberyn Martell,3
+7,Daenerys Targaryen,Ellaria Sand,3
+7,Daenerys Targaryen,Eddard Stark,3
+7,Daenerys Targaryen,Viserys Targaryen,3
+7,Daenerys Targaryen,Yara Greyjoy,3
+7,Davos Seaworth,Euron Greyjoy,3
+7,Davos Seaworth,Jaime Lannister,3
+7,Davos Seaworth,Lyanna Mormont,3
+7,Davos Seaworth,The Night King,3
+7,Davos Seaworth,Robert Baratheon,3
+7,Ellaria Sand,Olenna Tyrell,3
+7,Ellaria Sand,Lord Varys,3
+7,Harrag,Yara Greyjoy,3
+7,Jaime Lannister,Sandor Clegane,3
+7,Podrick Payne,Sandor Clegane,3
+7,Qyburn,Sandor Clegane,3
+7,Lord Varys,Sandor Clegane,3
+7,Jaime Lannister,Joffrey Baratheon,3
+7,Jaime Lannister,Tommen Baratheon,3
+7,Joffrey Baratheon,Olenna Tyrell,3
+7,Jon Snow,Samwell Tarly,3
+7,Meera Reed,Petyr Baelish,3
+7,Petyr Baelish,Tormund Giantsbane,3
+7,Gregor Clegane,Theon Greyjoy,3
+7,Eddard Stark,Robert Baratheon,3
+7,Ramsay Snow,Sansa Stark,3
+7,Lord Varys,Robert Baratheon,3
+7,Sansa Stark,Tormund Giantsbane,3
+7,Sansa Stark,Tyrion Lannister,3
+7,Theon Greyjoy,Tyene Sand,3
+7,Tycho Nestoris,Tywin Lannister,3
+7,Tyrion Lannister,Yara Greyjoy,3
+7,Aerys Targaryen,Eddard Stark,2
+7,Aerys Targaryen,Olenna Tyrell,2
+7,Aerys Targaryen,Sansa Stark,2
+7,Arya Stark,Walder Frey,2
+7,Balerion,Cersei Lannister,2
+7,Beric Dondarrion,Eddard Stark,2
+7,Bran Stark,Brienne of Tarth,2
+7,Bran Stark,The Night King,2
+7,Bran Stark,Podrick Payne,2
+7,Bran Stark,Tyrion Lannister,2
+7,Brienne of Tarth,Euron Greyjoy,2
+7,Brienne of Tarth,Hot Pie,2
+7,Brienne of Tarth,Jorah Mormont,2
+7,Brienne of Tarth,Qhono,2
+7,Brienne of Tarth,Lord Varys,2
+7,Bronn,Grey Worm,2
+7,Bronn,Jorah Mormont,2
+7,Bronn,Olenna Tyrell,2
+7,Bronn,Theon Greyjoy,2
+7,Catelyn Stark,Tyrion Lannister,2
+7,Cersei Lannister,Petyr Baelish,2
+7,Cersei Lannister,The Night King,2
+7,Cersei Lannister,Robb Stark,2
+7,Cersei Lannister,Lord Varys,2
+7,Cersei Lannister,Yara Greyjoy,2
+7,Daenerys Targaryen,Khal Drogo,2
+7,Daenerys Targaryen,Gendry,2
+7,Daenerys Targaryen,Petyr Baelish,2
+7,Daenerys Targaryen,Gregor Clegane,2
+7,Daenerys Targaryen,Qyburn,2
+7,Daenerys Targaryen,Robert Baratheon,2
+7,Daenerys Targaryen,Tywin Lannister,2
+7,Davos Seaworth,Grey Worm,2
+7,Davos Seaworth,Gregor Clegane,2
+7,Davos Seaworth,Qyburn,2
+7,Davos Seaworth,Robett Glover,2
+7,Davos Seaworth,Yohn Royce,2
+7,Dickon Tarly,Olenna Tyrell,2
+7,Dickon Tarly,Samwell Tarly,2
+7,Jon Snow,Khal Drogo,2
+7,Jorah Mormont,Khal Drogo,2
+7,Ellaria Sand,Grey Worm,2
+7,Ellaria Sand,Jaime Lannister,2
+7,Ellaria Sand,Missandei,2
+7,Ellaria Sand,Nymeria Sand,2
+7,Ellaria Sand,Oberyn Martell,2
+7,Euron Greyjoy,Sandor Clegane,2
+7,Gendry,Melisandre,2
+7,Grey Worm,Jaime Lannister,2
+7,Grey Worm,Jon Snow,2
+7,Grey Worm,Jorah Mormont,2
+7,Grey Worm,Melisandre,2
+7,Grey Worm,Olenna Tyrell,2
+7,Grey Worm,Yara Greyjoy,2
+7,High Septon,Samwell Tarly,2
+7,Hot Pie,Jon Snow,2
+7,Missandei,Sandor Clegane,2
+7,Qhono,Sandor Clegane,2
+7,Sandor Clegane,White Walker,2
+7,Howland Reed,Meera Reed,2
+7,Jaime Lannister,Sansa Stark,2
+7,Jaime Lannister,Theon Greyjoy,2
+7,Jaime Lannister,Tyene Sand,2
+7,Jeor Mormont,Tyrion Lannister,2
+7,Joanna,Tywin Lannister,2
+7,Joffrey Baratheon,Robb Stark,2
+7,Joffrey Baratheon,Robert Baratheon,2
+7,Joffrey Baratheon,Tommen Baratheon,2
+7,Jon Snow,Robb Stark,2
+7,Jon Snow,White Walker,2
+7,Jon Arryn,Lysa Arryn,2
+7,Jon Arryn,Sansa Stark,2
+7,Jorah Mormont,Podrick Payne,2
+7,Jorah Mormont,White Walker,2
+7,Lyanna Mormont,Podrick Payne,2
+7,Lyanna Mormont,Tormund Giantsbane,2
+7,Margaery Tyrell,Olenna Tyrell,2
+7,Maester Wolkan,Marwyn,2
+7,Marwyn,Robert Baratheon,2
+7,Marwyn,Shireen Baratheon,2
+7,Eddard Stark,Meera Reed,2
+7,Melisandre,Missandei,2
+7,Melisandre,Thoros of Myr,2
+7,Missandei,Olenna Tyrell,2
+7,Missandei,Yara Greyjoy,2
+7,Gregor Clegane,Myrcella Baratheon,2
+7,Gregor Clegane,Randyll Tarly,2
+7,Myrcella Baratheon,Oberyn Martell,2
+7,Eddard Stark,Tyrion Lannister,2
+7,The Night King,Tyrion Lannister,2
+7,Nymeria Sand,Theon Greyjoy,2
+7,Obara Sand,Theon Greyjoy,2
+7,Olenna Tyrell,Theon Greyjoy,2
+7,Lord Varys,Olenna Tyrell,2
+7,Olenna Tyrell,Yara Greyjoy,2
+7,Podrick Payne,Qhono,2
+7,Podrick Payne,Robett Glover,2
+7,Podrick Payne,Theon Greyjoy,2
+7,Lord Varys,Podrick Payne,2
+7,Podrick Payne,Yohn Royce,2
+7,Qhono,Tyrion Lannister,2
+7,Qyburn,Randyll Tarly,2
+7,Qyburn,Theon Greyjoy,2
+7,Rhaegar Targaryen,Robert Baratheon,2
+7,Robb Stark,Robert Baratheon,2
+7,Robert Baratheon,Samwell Tarly,2
+7,Robert Baratheon,Sansa Stark,2
+7,Robett Glover,Tormund Giantsbane,2
+7,Samwell Tarly,Stannis Baratheon,2
+7,Tormund Giantsbane,White Walker,2
+7,Tormund Giantsbane,Yohn Royce,2
+7,Lord Varys,Yara Greyjoy,2
+8,Daenerys Targaryen,Jon Snow,194
+8,Daenerys Targaryen,Tyrion Lannister,122
+8,Jaime Lannister,Tyrion Lannister,122
+8,Brienne of Tarth,Jaime Lannister,121
+8,Jon Snow,Tyrion Lannister,116
+8,Lord Varys,Tyrion Lannister,114
+8,Sansa Stark,Tyrion Lannister,86
+8,Davos Seaworth,Tyrion Lannister,72
+8,Daenerys Targaryen,Sansa Stark,71
+8,Arya Stark,Gendry,70
+8,Arya Stark,Jon Snow,70
+8,Jon Snow,Sansa Stark,70
+8,Jon Snow,Samwell Tarly,66
+8,Arya Stark,Sandor Clegane,63
+8,Bran Stark,Tyrion Lannister,55
+8,Arya Stark,Sansa Stark,52
+8,Daenerys Targaryen,Jorah Mormont,51
+8,Grey Worm,Jon Snow,50
+8,Jon Snow,Tormund Giantsbane,50
+8,Jon Snow,Lord Varys,49
+8,Davos Seaworth,Jon Snow,47
+8,Brienne of Tarth,Tyrion Lannister,46
+8,Daenerys Targaryen,Lord Varys,44
+8,Cersei Lannister,Qyburn,41
+8,Brienne of Tarth,Tormund Giantsbane,40
+8,Bronn,Tyrion Lannister,40
+8,Cersei Lannister,Euron Greyjoy,40
+8,Grey Worm,Tyrion Lannister,40
+8,Jaime Lannister,Tormund Giantsbane,38
+8,Daenerys Targaryen,Grey Worm,37
+8,Cersei Lannister,Daenerys Targaryen,36
+8,Beric Dondarrion,Sandor Clegane,34
+8,Brienne of Tarth,Podrick Payne,31
+8,Cersei Lannister,Jaime Lannister,31
+8,Bran Stark,Jon Snow,30
+8,Samwell Tarly,Tormund Giantsbane,30
+8,Bran Stark,Sansa Stark,28
+8,Jaime Lannister,Podrick Payne,28
+8,Bran Stark,Theon Greyjoy,27
+8,Davos Seaworth,Grey Worm,27
+8,Grey Worm,Missandei,27
+8,Gregor Clegane,Sandor Clegane,27
+8,Cersei Lannister,Tyrion Lannister,26
+8,Daenerys Targaryen,Samwell Tarly,26
+8,Gendry,Sandor Clegane,26
+8,Jorah Mormont,Samwell Tarly,26
+8,Beric Dondarrion,Tormund Giantsbane,24
+8,Bran Stark,Jaime Lannister,24
+8,Brienne of Tarth,Sansa Stark,24
+8,Cersei Lannister,Gregor Clegane,24
+8,Samwell Tarly,Tyrion Lannister,24
+8,Bran Stark,Samwell Tarly,23
+8,Brienne of Tarth,Grey Worm,23
+8,Brienne of Tarth,Samwell Tarly,23
+8,Daenerys Targaryen,Jaime Lannister,23
+8,Daenerys Targaryen,Missandei,23
+8,Grey Worm,Samwell Tarly,23
+8,Grey Worm,Tormund Giantsbane,23
+8,Arya Stark,Davos Seaworth,22
+8,Arya Stark,Nora,22
+8,Sandor Clegane,Tormund Giantsbane,22
+8,Nora,Vicky,22
+8,Lord Varys,Sansa Stark,22
+8,Arya Stark,Bran Stark,21
+8,Arya Stark,Daenerys Targaryen,21
+8,Daenerys Targaryen,Gendry,21
+8,Missandei,Tyrion Lannister,21
+8,Bronn,Qyburn,20
+8,Podrick Payne,Tormund Giantsbane,20
+8,Davos Seaworth,Tormund Giantsbane,19
+8,Gendry,Tormund Giantsbane,19
+8,Grey Worm,Jaime Lannister,19
+8,Jaime Lannister,Samwell Tarly,19
+8,Jon Snow,The Night King,19
+8,Qyburn,Tyrion Lannister,19
+8,Tormund Giantsbane,Tyrion Lannister,19
+8,Arya Stark,Beric Dondarrion,18
+8,Brienne of Tarth,Davos Seaworth,18
+8,Grey Worm,Sansa Stark,18
+8,Grey Worm,Lord Varys,18
+8,Jorah Mormont,Tormund Giantsbane,18
+8,Podrick Payne,Tyrion Lannister,18
+8,Daenerys Targaryen,Davos Seaworth,17
+8,Davos Seaworth,Sansa Stark,17
+8,Euron Greyjoy,Jaime Lannister,17
+8,Gendry,Samwell Tarly,17
+8,Jorah Mormont,Lyanna Mormont,17
+8,Bran Stark,Daenerys Targaryen,16
+8,Daenerys Targaryen,Tormund Giantsbane,16
+8,Eddison Tollett,Samwell Tarly,16
+8,Gendry,Grey Worm,16
+8,Beric Dondarrion,Samwell Tarly,15
+8,Bran Stark,Grey Worm,15
+8,Bran Stark,The Night King,15
+8,Lord Varys,Missandei,15
+8,Arya Stark,Vicky,14
+8,Davos Seaworth,Samwell Tarly,14
+8,Davos Seaworth,Lord Varys,14
+8,Sandor Clegane,Sansa Stark,14
+8,Jaime Lannister,Jorah Mormont,14
+8,Jaime Lannister,Sansa Stark,14
+8,Missandei,Sansa Stark,14
+8,Sansa Stark,Yohn Royce,14
+8,Arya Stark,Grey Worm,13
+8,Arya Stark,Melisandre,13
+8,Beric Dondarrion,Jorah Mormont,13
+8,Brienne of Tarth,Gendry,13
+8,Brienne of Tarth,Jorah Mormont,13
+8,Bronn,Jaime Lannister,13
+8,Eddison Tollett,Tormund Giantsbane,13
+8,Gendry,Jaime Lannister,13
+8,Lyanna Mormont,Samwell Tarly,13
+8,Beric Dondarrion,Grey Worm,12
+8,Craya,Dirah,12
+8,Gregor Clegane,Qyburn,12
+8,Samwell Tarly,Sansa Stark,12
+8,Maester Wolkan,Sansa Stark,12
+8,Arya Stark,Tyrion Lannister,11
+8,Bran Stark,Brienne of Tarth,11
+8,Brienne of Tarth,Daenerys Targaryen,11
+8,Brienne of Tarth,Jon Snow,11
+8,Cersei Lannister,Harry Strickland,11
+8,Daenerys Targaryen,Theon Greyjoy,11
+8,Gilly,Samwell Tarly,11
+8,Grey Worm,Jorah Mormont,11
+8,Jaime Lannister,Jon Snow,11
+8,Jon Snow,Jorah Mormont,11
+8,Jon Snow,Lyanna Mormont,11
+8,Jon Snow,Missandei,11
+8,Jorah Mormont,Melisandre,11
+8,Lord Varys,Martha,11
+8,Sansa Stark,Theon Greyjoy,11
+8,Arya Stark,Samwell Tarly,10
+8,Beric Dondarrion,Brienne of Tarth,10
+8,Bronn,Davos Seaworth,10
+8,Daenerys Targaryen,Euron Greyjoy,10
+8,Daenerys Targaryen,Maester Wolkan,10
+8,Daenerys Targaryen,The Night King,10
+8,Davos Seaworth,Jaime Lannister,10
+8,Davos Seaworth,Melisandre,10
+8,Jaime Lannister,Sandor Clegane,10
+8,Jaime Lannister,Lyanna Mormont,10
+8,Jorah Mormont,Sansa Stark,10
+8,Jorah Mormont,Tyrion Lannister,10
+8,Sansa Stark,Tormund Giantsbane,10
+8,Beric Dondarrion,Eddison Tollett,9
+8,Beric Dondarrion,Jaime Lannister,9
+8,Bran Stark,Davos Seaworth,9
+8,Brienne of Tarth,Lord Varys,9
+8,Cersei Lannister,Missandei,9
+8,Davos Seaworth,Podrick Payne,9
+8,Gilly,Jon Snow,9
+8,Baby Sam,Gilly,9
+8,Jorah Mormont,Sandor Clegane,9
+8,Jon Snow,Lyanna Stark,9
+8,Jorah Mormont,Lord Varys,9
+8,Maester Wolkan,Tyrion Lannister,9
+8,Tyrion Lannister,Yohn Royce,9
+8,Alys Karstark,Tyrion Lannister,8
+8,Beric Dondarrion,Jon Snow,8
+8,Bran Stark,Lord Varys,8
+8,Bronn,Samwell Tarly,8
+8,Eddison Tollett,Jon Snow,8
+8,Euron Greyjoy,Yara Greyjoy,8
+8,Gendry,Jorah Mormont,8
+8,Gendry,Podrick Payne,8
+8,Gilly,Sansa Stark,8
+8,Gilly,Tyrion Lannister,8
+8,Gilly,Lord Varys,8
+8,Melisandre,Sandor Clegane,8
+8,Samwell Tarly,Sandor Clegane,8
+8,The Night King,Theon Greyjoy,8
+8,Podrick Payne,Samwell Tarly,8
+8,Theon Greyjoy,Yara Greyjoy,8
+8,Arya Stark,Tormund Giantsbane,7
+8,Arya Stark,Lord Varys,7
+8,Brienne of Tarth,Sandor Clegane,7
+8,Brienne of Tarth,Lyanna Mormont,7
+8,Bronn,Craya,7
+8,Daenerys Targaryen,Sandor Clegane,7
+8,Daenerys Targaryen,Lyanna Mormont,7
+8,Gendry,Jon Snow,7
+8,Grey Worm,Lyanna Mormont,7
+8,Grey Worm,Podrick Payne,7
+8,Jaime Lannister,Lord Varys,7
+8,Eddard Stark,Jon Snow,7
+8,Jon Snow,Rhaegar Targaryen,7
+8,Lyanna Mormont,Sansa Stark,7
+8,Lyanna Mormont,Tyrion Lannister,7
+8,Alys Karstark,Davos Seaworth,6
+8,Alys Karstark,Lord Varys,6
+8,Arya Stark,Brienne of Tarth,6
+8,Beric Dondarrion,Gendry,6
+8,Beric Dondarrion,Melisandre,6
+8,Bran Stark,Jorah Mormont,6
+8,Bran Stark,Missandei,6
+8,Bran Stark,Yohn Royce,6
+8,Brienne of Tarth,Maester Wolkan,6
+8,Brienne of Tarth,Missandei,6
+8,Brienne of Tarth,Yohn Royce,6
+8,Cersei Lannister,Sandor Clegane,6
+8,Daenerys Targaryen,Yohn Royce,6
+8,Davos Seaworth,Gendry,6
+8,Davos Seaworth,Gilly,6
+8,Davos Seaworth,Maester Wolkan,6
+8,Davos Seaworth,Yohn Royce,6
+8,Euron Greyjoy,Gregor Clegane,6
+8,Euron Greyjoy,Qyburn,6
+8,Gendry,Tyrion Lannister,6
+8,Grey Worm,Sandor Clegane,6
+8,Grey Worm,Qhono,6
+8,Jon Snow,Maester Wolkan,6
+8,Baby Sam,Sansa Stark,6
+8,Baby Sam,Tyrion Lannister,6
+8,Baby Sam,Lord Varys,6
+8,Lyanna Mormont,Tormund Giantsbane,6
+8,Qhono,Samwell Tarly,6
+8,Lord Varys,Samwell Tarly,6
+8,Samwell Tarly,Yohn Royce,6
+8,Lord Varys,Tormund Giantsbane,6
+8,Alys Karstark,Bran Stark,5
+8,Alys Karstark,Daenerys Targaryen,5
+8,Alys Karstark,Grey Worm,5
+8,Alys Karstark,Jon Snow,5
+8,Alys Karstark,Jorah Mormont,5
+8,Alys Karstark,Lyanna Mormont,5
+8,Alys Karstark,Sansa Stark,5
+8,Arya Stark,Cersei Lannister,5
+8,Arya Stark,Jorah Mormont,5
+8,Arya Stark,Missandei,5
+8,Bran Stark,Lyanna Mormont,5
+8,Brienne of Tarth,Bronn,5
+8,Bronn,Dirah,5
+8,Bronn,Marei,5
+8,Cersei Lannister,Grey Worm,5
+8,Edmure Tully,Sansa Stark,5
+8,Gendry,Robert Baratheon,5
+8,Gendry,Sansa Stark,5
+8,Gilly,Tormund Giantsbane,5
+8,Grey Worm,Melisandre,5
+8,Grey Worm,Yohn Royce,5
+8,Joffrey Baratheon,Tyrion Lannister,5
+8,Lord Varys,Lyanna Mormont,5
+8,Melisandre,Tormund Giantsbane,5
+8,Gregor Clegane,Missandei,5
+8,Maester Wolkan,Samwell Tarly,5
+8,Theon Greyjoy,Tyrion Lannister,5
+8,Tormund Giantsbane,Willa,5
+8,Tyrion Lannister,Tywin Lannister,5
+8,Lord Varys,Maester Wolkan,5
+8,Alys Karstark,Brienne of Tarth,4
+8,Alys Karstark,Jaime Lannister,4
+8,Alys Karstark,Samwell Tarly,4
+8,Alys Karstark,Theon Greyjoy,4
+8,Alys Karstark,Yohn Royce,4
+8,Arya Stark,Lyanna Mormont,4
+8,Arya Stark,Maester Wolkan,4
+8,Arya Stark,Owen,4
+8,Arya Stark,Qhono,4
+8,Arya Stark,Theon Greyjoy,4
+8,Arya Stark,Yohn Royce,4
+8,Beric Dondarrion,Daenerys Targaryen,4
+8,Beric Dondarrion,Davos Seaworth,4
+8,Beric Dondarrion,Lyanna Mormont,4
+8,Beric Dondarrion,Sansa Stark,4
+8,Bran Stark,Gendry,4
+8,Bran Stark,Maester Wolkan,4
+8,Bran Stark,Qhono,4
+8,Bran Stark,Tormund Giantsbane,4
+8,Brienne of Tarth,Qhono,4
+8,Bronn,Cersei Lannister,4
+8,Daenerys Targaryen,Gregor Clegane,4
+8,Daenerys Targaryen,Podrick Payne,4
+8,Daenerys Targaryen,Qhono,4
+8,Daenerys Targaryen,Qyburn,4
+8,Daenerys Targaryen,Viserys Targaryen,4
+8,Davos Seaworth,Jorah Mormont,4
+8,Davos Seaworth,Lyanna Mormont,4
+8,Davos Seaworth,Missandei,4
+8,Davos Seaworth,Qhono,4
+8,Davos Seaworth,Teela,4
+8,Dornish Prince,Yara Greyjoy,4
+8,Eddison Tollett,Grey Worm,4
+8,Eddison Tollett,Jorah Mormont,4
+8,Edmure Tully,Yohn Royce,4
+8,Euron Greyjoy,Harry Strickland,4
+8,Euron Greyjoy,Missandei,4
+8,Euron Greyjoy,Tyrion Lannister,4
+8,Gilly,Missandei,4
+8,Grey Worm,Maester Wolkan,4
+8,Jon Snow,Sandor Clegane,4
+8,Nora,Sandor Clegane,4
+8,Podrick Payne,Sandor Clegane,4
+8,Qyburn,Sandor Clegane,4
+8,Jaime Lannister,Qhono,4
+8,Jaime Lannister,Yohn Royce,4
+8,Jon Snow,Qhono,4
+8,Jon Snow,Theon Greyjoy,4
+8,Jon Snow,Yohn Royce,4
+8,Jorah Mormont,Missandei,4
+8,Jorah Mormont,Podrick Payne,4
+8,Jorah Mormont,Qhono,4
+8,Jorah Mormont,Yohn Royce,4
+8,Eddard Stark,Lyanna Stark,4
+8,Lyanna Stark,Rhaegar Targaryen,4
+8,Lyanna Mormont,Qhono,4
+8,Lyanna Mormont,Theon Greyjoy,4
+8,Lyanna Mormont,Yohn Royce,4
+8,Maester Wolkan,Yohn Royce,4
+8,Missandei,Samwell Tarly,4
+8,Qhono,Sansa Stark,4
+8,Qhono,Tormund Giantsbane,4
+8,Qhono,Tyrion Lannister,4
+8,Lord Varys,Qhono,4
+8,Maester Wolkan,Robin Arryn,4
+8,Samwell Tarly,Theon Greyjoy,4
+8,Sansa Stark,Yara Greyjoy,4
+8,Lord Varys,Yohn Royce,4
+8,Alys Karstark,Arya Stark,3
+8,Alys Karstark,Maester Wolkan,3
+8,Alys Karstark,Tormund Giantsbane,3
+8,Arya Stark,Jaime Lannister,3
+8,Arya Stark,The Night King,3
+8,Arya Stark,Yara Greyjoy,3
+8,Beric Dondarrion,Bran Stark,3
+8,Beric Dondarrion,Ned Umber,3
+8,Beric Dondarrion,Theon Greyjoy,3
+8,Beric Dondarrion,Tyrion Lannister,3
+8,Beric Dondarrion,Lord Varys,3
+8,Bran Stark,Bronn,3
+8,Bran Stark,Podrick Payne,3
+8,Brienne of Tarth,Eddison Tollett,3
+8,Cersei Lannister,Jon Snow,3
+8,Cersei Lannister,Sansa Stark,3
+8,Cersei Lannister,Tywin Lannister,3
+8,Cersei Lannister,Lord Varys,3
+8,Craya,Marei,3
+8,Craya,Qyburn,3
+8,Daenerys Targaryen,Randyll Tarly,3
+8,Daenerys Targaryen,Yara Greyjoy,3
+8,Davos Seaworth,Sandor Clegane,3
+8,Davos Seaworth,Theon Greyjoy,3
+8,Dirah,Marei,3
+8,Dornish Prince,Robin Arryn,3
+8,Eddison Tollett,Gendry,3
+8,Eddison Tollett,Sandor Clegane,3
+8,Eddison Tollett,Jaime Lannister,3
+8,Edmure Tully,Maester Wolkan,3
+8,Edmure Tully,Riverlands Lord,3
+8,Edmure Tully,Robin Arryn,3
+8,Edmure Tully,Samwell Tarly,3
+8,Edmure Tully,Tyrion Lannister,3
+8,Gendry,Vale Lord,3
+8,Gendry,Yohn Royce,3
+8,Gregor Clegane,Grey Worm,3
+8,Grey Worm,Theon Greyjoy,3
+8,Grey Worm,Unsullied Captain,3
+8,Grey Worm,Yara Greyjoy,3
+8,Sandor Clegane,Sarra,3
+8,Sandor Clegane,Vicky,3
+8,Ironborn Lord,Vale Lord,3
+8,Ironborn Lord,Yara Greyjoy,3
+8,Jaime Lannister,Missandei,3
+8,Jon Snow,Robert Baratheon,3
+8,Jorah Mormont,Theon Greyjoy,3
+8,Lord Varys,Lyanna Stark,3
+8,Lyanna Mormont,Missandei,3
+8,Marwyn,Samwell Tarly,3
+8,Missandei,Qyburn,3
+8,Gregor Clegane,Tyrion Lannister,3
+8,Eddard Stark,Rhaegar Targaryen,3
+8,Eddard Stark,Sansa Stark,3
+8,Ned Umber,Sansa Stark,3
+8,Randyll Tarly,Samwell Tarly,3
+8,Lord Varys,Rhaegar Targaryen,3
+8,Riverlands Lord,Yohn Royce,3
+8,Robin Arryn,Samwell Tarly,3
+8,Robin Arryn,Sansa Stark,3
+8,Robin Arryn,Yohn Royce,3
+8,Theon Greyjoy,Tormund Giantsbane,3
+8,Lord Varys,Theon Greyjoy,3
+8,Aegon,Daenerys Targaryen,2
+8,Aerys Targaryen,Daenerys Targaryen,2
+8,Aerys Targaryen,Jon Snow,2
+8,Alanna,Owen,2
+8,Alton Lannister,Jaime Lannister,2
+8,Alys Karstark,Beric Dondarrion,2
+8,Alys Karstark,Gendry,2
+8,Alys Karstark,Missandei,2
+8,Alys Karstark,Qhono,2
+8,Arya Stark,Dornish Prince,2
+8,Arya Stark,Eddison Tollett,2
+8,Arya Stark,Edmure Tully,2
+8,Arya Stark,Ironborn Lord,2
+8,Arya Stark,Gregor Clegane,2
+8,Arya Stark,Podrick Payne,2
+8,Arya Stark,Riverlands Lord,2
+8,Arya Stark,Robin Arryn,2
+8,Arya Stark,Vale Lord,2
+8,Beric Dondarrion,Gilly,2
+8,Beric Dondarrion,The Night King,2
+8,Beric Dondarrion,Podrick Payne,2
+8,Beric Dondarrion,Qhono,2
+8,Beric Dondarrion,Teela,2
+8,Beric Dondarrion,Yohn Royce,2
+8,Bran Stark,Dornish Prince,2
+8,Bran Stark,Edmure Tully,2
+8,Bran Stark,Ironborn Lord,2
+8,Bran Stark,Riverlands Lord,2
+8,Bran Stark,Robin Arryn,2
+8,Bran Stark,Vale Lord,2
+8,Bran Stark,Yara Greyjoy,2
+8,Brienne of Tarth,Catelyn Stark,2
+8,Brienne of Tarth,Dornish Prince,2
+8,Brienne of Tarth,Edmure Tully,2
+8,Brienne of Tarth,Ironborn Lord,2
+8,Brienne of Tarth,Riverlands Lord,2
+8,Brienne of Tarth,Robin Arryn,2
+8,Brienne of Tarth,Theon Greyjoy,2
+8,Brienne of Tarth,Vale Lord,2
+8,Brienne of Tarth,Yara Greyjoy,2
+8,Bronn,Daenerys Targaryen,2
+8,Bronn,Joffrey Baratheon,2
+8,Cersei Lannister,Cersei's Baby,2
+8,Cersei Lannister,Robert Baratheon,2
+8,Cersei's Baby,Jaime Lannister,2
+8,Cersei's Baby,Tyrion Lannister,2
+8,Craya,William,2
+8,Daenerys Targaryen,Dickon Tarly,2
+8,Daenerys Targaryen,Eddison Tollett,2
+8,Daenerys Targaryen,Lyanna Stark,2
+8,Daenerys Targaryen,Ned Umber,2
+8,Daenerys Targaryen,Robert Baratheon,2
+8,Daenerys Targaryen,Tywin Lannister,2
+8,Davos Seaworth,Dornish Prince,2
+8,Davos Seaworth,Eddison Tollett,2
+8,Davos Seaworth,Edmure Tully,2
+8,Davos Seaworth,Harry Strickland,2
+8,Davos Seaworth,Ironborn Lord,2
+8,Davos Seaworth,Riverlands Lord,2
+8,Davos Seaworth,Robin Arryn,2
+8,Davos Seaworth,Vale Lord,2
+8,Davos Seaworth,Yara Greyjoy,2
+8,Dickon Tarly,Randyll Tarly,2
+8,Dickon Tarly,Samwell Tarly,2
+8,Dornish Prince,Edmure Tully,2
+8,Dornish Prince,Gendry,2
+8,Dornish Prince,Grey Worm,2
+8,Dornish Prince,Ironborn Lord,2
+8,Dornish Prince,Maester Wolkan,2
+8,Dornish Prince,Riverlands Lord,2
+8,Dornish Prince,Samwell Tarly,2
+8,Dornish Prince,Sansa Stark,2
+8,Dornish Prince,Tyrion Lannister,2
+8,Dornish Prince,Vale Lord,2
+8,Dornish Prince,Yohn Royce,2
+8,Eddison Tollett,Gilly,2
+8,Eddison Tollett,Lyanna Mormont,2
+8,Eddison Tollett,Ned Umber,2
+8,Eddison Tollett,Sansa Stark,2
+8,Eddison Tollett,Teela,2
+8,Edmure Tully,Gendry,2
+8,Edmure Tully,Grey Worm,2
+8,Edmure Tully,Ironborn Lord,2
+8,Edmure Tully,Vale Lord,2
+8,Edmure Tully,Yara Greyjoy,2
+8,Euron Greyjoy,Grey Worm,2
+8,Euron Greyjoy,Theon Greyjoy,2
+8,Euron Greyjoy,Lord Varys,2
+8,Gendry,Ironborn Lord,2
+8,Gendry,Lyanna Mormont,2
+8,Gendry,Maester Wolkan,2
+8,Gendry,Qhono,2
+8,Gendry,Riverlands Lord,2
+8,Gendry,Robin Arryn,2
+8,Gendry,Yara Greyjoy,2
+8,Gilly,Podrick Payne,2
+8,Gilly,Teela,2
+8,Grey Worm,Harry Strickland,2
+8,Grey Worm,Ironborn Lord,2
+8,Grey Worm,Riverlands Lord,2
+8,Grey Worm,Robin Arryn,2
+8,Grey Worm,Vale Lord,2
+8,Harry Strickland,Jon Snow,2
+8,Sandor Clegane,Tyrion Lannister,2
+8,Sandor Clegane,Willa,2
+8,Ironborn Lord,Maester Wolkan,2
+8,Ironborn Lord,Riverlands Lord,2
+8,Ironborn Lord,Robin Arryn,2
+8,Ironborn Lord,Samwell Tarly,2
+8,Ironborn Lord,Sansa Stark,2
+8,Ironborn Lord,Tyrion Lannister,2
+8,Ironborn Lord,Yohn Royce,2
+8,Jaime Lannister,Maester Wolkan,2
+8,Jaime Lannister,Qyburn,2
+8,Jaime Lannister,Theon Greyjoy,2
+8,Jaime Lannister,Tywin Lannister,2
+8,Joffrey Baratheon,Sansa Stark,2
+8,Jon Snow,Podrick Payne,2
+8,Jon Snow,Teela,2
+8,Jon Snow,Unsullied Captain,2
+8,Baby Sam,Missandei,2
+8,Baby Sam,Podrick Payne,2
+8,Baby Sam,Samwell Tarly,2
+8,Petyr Baelish,Ramsay Snow,2
+8,Lyanna Stark,Robert Baratheon,2
+8,Lyanna Stark,Samwell Tarly,2
+8,Maester Wolkan,Yara Greyjoy,2
+8,Melisandre,Qhono,2
+8,Maester Wolkan,Missandei,2
+8,Missandei,Podrick Payne,2
+8,Missandei,Qhono,2
+8,Missandei,Yohn Royce,2
+8,Gregor Clegane,Lord Varys,2
+8,Eddard Stark,Robert Baratheon,2
+8,Eddard Stark,Lord Varys,2
+8,Ned Umber,Tormund Giantsbane,2
+8,Podrick Payne,Sansa Stark,2
+8,Podrick Payne,Theon Greyjoy,2
+8,Lord Varys,Podrick Payne,2
+8,Maester Wolkan,Qhono,2
+8,Qhono,Theon Greyjoy,2
+8,Qhono,Yohn Royce,2
+8,Rhaegar Targaryen,Samwell Tarly,2
+8,Maester Wolkan,Riverlands Lord,2
+8,Riverlands Lord,Robin Arryn,2
+8,Riverlands Lord,Samwell Tarly,2
+8,Riverlands Lord,Sansa Stark,2
+8,Riverlands Lord,Tyrion Lannister,2
+8,Riverlands Lord,Vale Lord,2
+8,Riverlands Lord,Yara Greyjoy,2
+8,Robert Baratheon,Samwell Tarly,2
+8,Robin Arryn,Tyrion Lannister,2
+8,Robin Arryn,Vale Lord,2
+8,Robin Arryn,Yara Greyjoy,2
+8,Samwell Tarly,Teela,2
+8,Samwell Tarly,Vale Lord,2
+8,Samwell Tarly,Yara Greyjoy,2
+8,Sansa Stark,Sarra,2
+8,Sansa Stark,Vale Lord,2
+8,Sansa Stark,Willa,2
+8,Sarra,Tormund Giantsbane,2
+8,Sarra,Willa,2
+8,Teela,Tormund Giantsbane,2
+8,Maester Wolkan,Theon Greyjoy,2
+8,Theon Greyjoy,Yohn Royce,2
+8,Tormund Giantsbane,Yohn Royce,2
+8,Tyrion Lannister,Vale Lord,2
+8,Tyrion Lannister,Yara Greyjoy,2
+8,Maester Wolkan,Vale Lord,2
+8,Vale Lord,Yara Greyjoy,2
+8,Vale Lord,Yohn Royce,2
+8,Yara Greyjoy,Yohn Royce,2
