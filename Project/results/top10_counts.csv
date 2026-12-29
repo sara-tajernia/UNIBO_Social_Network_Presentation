@@ -1,80 +1,80 @@
 character,interaction,scene,total
-Tyrion Lannister,37,26,63
-Sansa Stark,32,24,56
-Jon Snow,29,22,51
-Cersei Lannister,29,17,46
-Jaime Lannister,27,12,39
-Arya Stark,20,18,38
-Daenerys Targaryen,22,15,37
-Joffrey Baratheon,16,12,28
-Samwell Tarly,13,14,27
-Davos Seaworth,10,15,25
-Brienne of Tarth,9,16,25
-Catelyn Stark,12,9,21
-Eddard Stark,15,5,20
+Tyrion Lannister,35,28,63
+Sansa Stark,31,28,59
+Jon Snow,27,26,53
+Cersei Lannister,31,17,48
+Jaime Lannister,27,14,41
+Daenerys Targaryen,22,17,39
+Arya Stark,18,17,35
+Davos Seaworth,11,15,26
+Joffrey Baratheon,13,12,25
+Brienne of Tarth,11,14,25
+Samwell Tarly,12,11,23
+Catelyn Stark,12,10,22
+Petyr Baelish,15,6,21
 Theon Greyjoy,7,12,19
-Lord Varys,8,11,19
-Tywin Lannister,13,5,18
 Robb Stark,12,6,18
-Petyr Baelish,11,6,17
-Sandor Clegane,4,12,16
-Stannis Baratheon,10,3,13
-Jorah Mormont,6,7,13
+Lord Varys,10,8,18
+Tywin Lannister,11,5,16
+Eddard Stark,9,5,14
+Jorah Mormont,7,6,13
+Tormund Giantsbane,4,8,12
+Sandor Clegane,4,8,12
 Bran Stark,5,7,12
-Podrick Payne,3,8,11
-Bronn,5,5,10
-Grey Worm,5,5,10
-Tormund Giantsbane,3,6,9
+Bronn,8,3,11
+Podrick Payne,3,7,10
+Stannis Baratheon,6,4,10
 Margaery Tyrell,3,6,9
-Robert Baratheon,8,0,8
-Roose Bolton,3,4,7
+Grey Worm,4,5,9
+Oberyn Martell,4,4,8
+Shae,6,2,8
+Ramsay Snow,4,4,8
+Robert Baratheon,6,1,7
+Tommen Baratheon,1,6,7
 Missandei,2,5,7
-Oberyn Martell,3,3,6
-Rodrik Cassel,0,6,6
-Eddison Tollett,1,5,6
-Olly,0,5,5
-Olenna Tyrell,2,3,5
-Talisa Maegyr,0,4,4
-Shae,3,1,4
-Meryn Trant,0,4,4
-Ramsay Snow,2,2,4
-Edmure Tully,0,3,3
-Barristan Selmy,2,1,3
-Lancel Lannister,0,3,3
+Eddison Tollett,1,6,7
+Meryn Trant,1,4,5
+Rodrik Cassel,0,4,4
+Olenna Tyrell,2,2,4
+Melisandre,2,2,4
+Roose Bolton,1,3,4
+Talisa Maegyr,1,3,4
+Olly,0,4,4
+Grand Maester Pycelle,2,1,3
 Mace Tyrell,0,3,3
-Melisandre,1,2,3
-Tommen Baratheon,1,2,3
+Edmure Tully,0,3,3
+Barristan Selmy,1,1,2
 Pypar,1,1,2
-Grand Maester Pycelle,1,1,2
-Qyburn,0,2,2
-Walder Frey,0,2,2
-Alliser Thorne,0,2,2
-Alton Lannister,0,2,2
-Hizdahr zo Loraq,1,1,2
-Daario Naharis,1,1,2
-Brynden Tully,0,2,2
-Loras Tyrell,0,2,2
+Renly Baratheon,1,1,2
 Qhono,0,2,2
 Locke,0,2,2
-Lyanna Mormont,1,0,1
+Hizdahr zo Loraq,1,1,2
+High Sparrow,1,1,2
+Daario Naharis,1,1,2
+Loras Tyrell,0,2,2
+Lancel Lannister,0,2,2
+Walder Frey,0,2,2
+Alliser Thorne,0,2,2
+Viserys Targaryen,1,0,1
 Mossador,1,0,1
+Jory Cassel,0,1,1
+Gendry,0,1,1
 Will,0,1,1
 Illyrio Mopatis,0,1,1
-Gendry,0,1,1
-Lothar Frey,0,1,1
-Janos Slynt,0,1,1
-Grenn,0,1,1
-Joyeuse Erenford,0,1,1
+Lyanna Mormont,1,0,1
 Roslin Frey,0,1,1
-High Septon,0,1,1
-High Sparrow,0,1,1
-Olyvar,0,1,1
+Joyeuse Erenford,0,1,1
+Lothar Frey,0,1,1
+Brynden Tully,0,1,1
+Grenn,0,1,1
 Gilly,0,1,1
+Qyburn,0,1,1
+Janos Slynt,0,1,1
+Septa Unella,0,1,1
 Lady Crane,0,1,1
+Izembaro,0,1,1
 Bobono,0,1,1
 Wun Wun,0,1,1
-Izembaro,0,1,1
 Smalljon Umber,0,1,1
-Bolton Officer,0,1,1
-Bolton Soldier,0,1,1
+Beric Dondarrion,0,1,1
 Euron Greyjoy,0,1,1

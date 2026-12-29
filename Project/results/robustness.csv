@@ -1,0 +1,609 @@
+kind,season,variant,statistic,value
+interaction,1,binary paths,betweenness_rho,0.769285120108127
+interaction,1,binary paths,betweenness_top10_shared,8
+interaction,1,binary paths,betweenness_first,Eddard Stark
+interaction,1,binary paths,closeness_rho,0.768176270167385
+interaction,1,binary paths,closeness_top10_shared,7
+interaction,1,binary paths,closeness_first,Eddard Stark
+interaction,1,distance 1/sqrt(w),betweenness_rho,0.9218897170986666
+interaction,1,distance 1/sqrt(w),betweenness_top10_shared,9
+interaction,1,distance 1/sqrt(w),betweenness_first,Eddard Stark
+interaction,1,distance 1/sqrt(w),closeness_rho,0.9801309405079156
+interaction,1,distance 1/sqrt(w),closeness_top10_shared,8
+interaction,1,distance 1/sqrt(w),closeness_first,Eddard Stark
+interaction,1,WRONG: weight as distance,betweenness_rho,0.6158098430763543
+interaction,1,WRONG: weight as distance,betweenness_top10_shared,4
+interaction,1,WRONG: weight as distance,betweenness_first,Eddard Stark
+interaction,1,WRONG: weight as distance,closeness_rho,0.43785819601686676
+interaction,1,WRONG: weight as distance,closeness_top10_shared,5
+interaction,1,WRONG: weight as distance,closeness_first,Eddard Stark
+interaction,1,unweighted,modularity,0.45432331014163857
+interaction,1,weighted ties,camp_assortativity,0.35789187256933147
+interaction,1,ties >= 2,nodes_left,126
+interaction,1,ties >= 2,modularity,0.5291387608582035
+interaction,1,ties >= 2,betweenness_rho,0.9999999999999999
+interaction,1,ties >= 2,betweenness_top10_shared,10
+interaction,1,ties >= 2,betweenness_first,Eddard Stark
+interaction,1,ties >= 2,closeness_rho,0.9999999999999998
+interaction,1,ties >= 2,closeness_top10_shared,10
+interaction,1,ties >= 2,closeness_first,Eddard Stark
+scene,1,binary paths,betweenness_rho,0.7159258909054672
+scene,1,binary paths,betweenness_top10_shared,7
+scene,1,binary paths,betweenness_first,Arya Stark
+scene,1,binary paths,closeness_rho,0.8279046694385812
+scene,1,binary paths,closeness_top10_shared,6
+scene,1,binary paths,closeness_first,Arya Stark
+scene,1,distance 1/sqrt(w),betweenness_rho,0.8866204322474457
+scene,1,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,1,distance 1/sqrt(w),betweenness_first,Arya Stark
+scene,1,distance 1/sqrt(w),closeness_rho,0.9826867267625559
+scene,1,distance 1/sqrt(w),closeness_top10_shared,8
+scene,1,distance 1/sqrt(w),closeness_first,Eddard Stark
+scene,1,WRONG: weight as distance,betweenness_rho,0.45646559080516974
+scene,1,WRONG: weight as distance,betweenness_top10_shared,6
+scene,1,WRONG: weight as distance,betweenness_first,Arya Stark
+scene,1,WRONG: weight as distance,closeness_rho,0.5981091508284985
+scene,1,WRONG: weight as distance,closeness_top10_shared,3
+scene,1,WRONG: weight as distance,closeness_first,Hodor
+scene,1,unweighted,modularity,0.4468503621205666
+scene,1,weighted ties,camp_assortativity,0.39298215066651554
+scene,1,ties >= 2,nodes_left,81
+scene,1,ties >= 2,modularity,0.5741342690983595
+scene,1,ties >= 2,betweenness_rho,0.836981263898892
+scene,1,ties >= 2,betweenness_top10_shared,8
+scene,1,ties >= 2,betweenness_first,Eddard Stark
+scene,1,ties >= 2,closeness_rho,0.9915308784172907
+scene,1,ties >= 2,closeness_top10_shared,8
+scene,1,ties >= 2,closeness_first,Eddard Stark
+scene,1,newman,betweenness_rho,0.936017918138722
+scene,1,newman,betweenness_top10_shared,8
+scene,1,newman,betweenness_first,Eddard Stark
+scene,1,newman,closeness_rho,0.8766279924600234
+scene,1,newman,closeness_top10_shared,9
+scene,1,newman,closeness_first,Eddard Stark
+scene,1,newman,strength_rho,0.9425433948033777
+scene,1,newman,strength_top10_shared,7
+scene,1,newman,strength_first,Eddard Stark
+scene,1,newman,modularity,0.6106282899976861
+scene,1,seconds,betweenness_rho,0.9715616148768708
+scene,1,seconds,betweenness_top10_shared,9
+scene,1,seconds,betweenness_first,Eddard Stark
+scene,1,seconds,closeness_rho,0.9330757297754879
+scene,1,seconds,closeness_top10_shared,7
+scene,1,seconds,closeness_first,Eddard Stark
+scene,1,seconds,strength_rho,0.9800193200167906
+scene,1,seconds,strength_top10_shared,8
+scene,1,seconds,strength_first,Eddard Stark
+scene,1,seconds,modularity,0.5014610737574823
+interaction,2,binary paths,betweenness_rho,0.7544579812315585
+interaction,2,binary paths,betweenness_top10_shared,8
+interaction,2,binary paths,betweenness_first,Arya Stark
+interaction,2,binary paths,closeness_rho,0.8580164369702041
+interaction,2,binary paths,closeness_top10_shared,6
+interaction,2,binary paths,closeness_first,Tyrion Lannister
+interaction,2,distance 1/sqrt(w),betweenness_rho,0.9136531670669109
+interaction,2,distance 1/sqrt(w),betweenness_top10_shared,9
+interaction,2,distance 1/sqrt(w),betweenness_first,Tyrion Lannister
+interaction,2,distance 1/sqrt(w),closeness_rho,0.9833781734588676
+interaction,2,distance 1/sqrt(w),closeness_top10_shared,7
+interaction,2,distance 1/sqrt(w),closeness_first,Tyrion Lannister
+interaction,2,WRONG: weight as distance,betweenness_rho,0.5820700886212266
+interaction,2,WRONG: weight as distance,betweenness_top10_shared,6
+interaction,2,WRONG: weight as distance,betweenness_first,Tyrion Lannister
+interaction,2,WRONG: weight as distance,closeness_rho,0.6985208718929738
+interaction,2,WRONG: weight as distance,closeness_top10_shared,2
+interaction,2,WRONG: weight as distance,closeness_first,Robert Baratheon
+interaction,2,unweighted,modularity,0.5692983793120967
+interaction,2,weighted ties,camp_assortativity,0.47281941879866607
+interaction,2,ties >= 2,nodes_left,129
+interaction,2,ties >= 2,modularity,0.6966547031743349
+interaction,2,ties >= 2,betweenness_rho,1.0
+interaction,2,ties >= 2,betweenness_top10_shared,10
+interaction,2,ties >= 2,betweenness_first,Tyrion Lannister
+interaction,2,ties >= 2,closeness_rho,0.9999999999999998
+interaction,2,ties >= 2,closeness_top10_shared,10
+interaction,2,ties >= 2,closeness_first,Tyrion Lannister
+scene,2,binary paths,betweenness_rho,0.7966579783249393
+scene,2,binary paths,betweenness_top10_shared,8
+scene,2,binary paths,betweenness_first,Alton Lannister
+scene,2,binary paths,closeness_rho,0.8890548802679504
+scene,2,binary paths,closeness_top10_shared,5
+scene,2,binary paths,closeness_first,Petyr Baelish
+scene,2,distance 1/sqrt(w),betweenness_rho,0.9562628979499386
+scene,2,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,2,distance 1/sqrt(w),betweenness_first,Theon Greyjoy
+scene,2,distance 1/sqrt(w),closeness_rho,0.969229712755334
+scene,2,distance 1/sqrt(w),closeness_top10_shared,7
+scene,2,distance 1/sqrt(w),closeness_first,Cersei Lannister
+scene,2,WRONG: weight as distance,betweenness_rho,0.5637280431107513
+scene,2,WRONG: weight as distance,betweenness_top10_shared,6
+scene,2,WRONG: weight as distance,betweenness_first,Alton Lannister
+scene,2,WRONG: weight as distance,closeness_rho,0.6992143971693426
+scene,2,WRONG: weight as distance,closeness_top10_shared,2
+scene,2,WRONG: weight as distance,closeness_first,Petyr Baelish
+scene,2,unweighted,modularity,0.7012765209193046
+scene,2,weighted ties,camp_assortativity,0.5322681063955627
+scene,2,ties >= 2,nodes_left,98
+scene,2,ties >= 2,modularity,0.7258514610004156
+scene,2,ties >= 2,betweenness_rho,0.8266611289165015
+scene,2,ties >= 2,betweenness_top10_shared,9
+scene,2,ties >= 2,betweenness_first,Catelyn Stark
+scene,2,ties >= 2,closeness_rho,0.9550600124377077
+scene,2,ties >= 2,closeness_top10_shared,8
+scene,2,ties >= 2,closeness_first,Petyr Baelish
+scene,2,newman,betweenness_rho,0.9296512780105157
+scene,2,newman,betweenness_top10_shared,10
+scene,2,newman,betweenness_first,Petyr Baelish
+scene,2,newman,closeness_rho,0.9063500556520445
+scene,2,newman,closeness_top10_shared,6
+scene,2,newman,closeness_first,Petyr Baelish
+scene,2,newman,strength_rho,0.9613094279146791
+scene,2,newman,strength_top10_shared,9
+scene,2,newman,strength_first,Tyrion Lannister
+scene,2,newman,modularity,0.7450597384232177
+scene,2,seconds,betweenness_rho,0.9468240461669666
+scene,2,seconds,betweenness_top10_shared,9
+scene,2,seconds,betweenness_first,Catelyn Stark
+scene,2,seconds,closeness_rho,0.8850109014783263
+scene,2,seconds,closeness_top10_shared,7
+scene,2,seconds,closeness_first,Petyr Baelish
+scene,2,seconds,strength_rho,0.9115740415655906
+scene,2,seconds,strength_top10_shared,8
+scene,2,seconds,strength_first,Tyrion Lannister
+scene,2,seconds,modularity,0.7538966006445748
+interaction,3,binary paths,betweenness_rho,0.7901192415173398
+interaction,3,binary paths,betweenness_top10_shared,7
+interaction,3,binary paths,betweenness_first,Robb Stark
+interaction,3,binary paths,closeness_rho,0.7444756048955868
+interaction,3,binary paths,closeness_top10_shared,6
+interaction,3,binary paths,closeness_first,Robb Stark
+interaction,3,distance 1/sqrt(w),betweenness_rho,0.9159508284834418
+interaction,3,distance 1/sqrt(w),betweenness_top10_shared,8
+interaction,3,distance 1/sqrt(w),betweenness_first,Robb Stark
+interaction,3,distance 1/sqrt(w),closeness_rho,0.9539635182597529
+interaction,3,distance 1/sqrt(w),closeness_top10_shared,8
+interaction,3,distance 1/sqrt(w),closeness_first,Robb Stark
+interaction,3,WRONG: weight as distance,betweenness_rho,0.5258878311843116
+interaction,3,WRONG: weight as distance,betweenness_top10_shared,5
+interaction,3,WRONG: weight as distance,betweenness_first,Robb Stark
+interaction,3,WRONG: weight as distance,closeness_rho,0.5283444036363792
+interaction,3,WRONG: weight as distance,closeness_top10_shared,4
+interaction,3,WRONG: weight as distance,closeness_first,Eddard Stark
+interaction,3,unweighted,modularity,0.6258857709750567
+interaction,3,weighted ties,camp_assortativity,0.44201111686087174
+interaction,3,ties >= 2,nodes_left,124
+interaction,3,ties >= 2,modularity,0.7571451881523839
+interaction,3,ties >= 2,betweenness_rho,0.9999999999999999
+interaction,3,ties >= 2,betweenness_top10_shared,10
+interaction,3,ties >= 2,betweenness_first,Robb Stark
+interaction,3,ties >= 2,closeness_rho,1.0
+interaction,3,ties >= 2,closeness_top10_shared,10
+interaction,3,ties >= 2,closeness_first,Robb Stark
+scene,3,binary paths,betweenness_rho,0.8220185172323521
+scene,3,binary paths,betweenness_top10_shared,8
+scene,3,binary paths,betweenness_first,Cersei Lannister
+scene,3,binary paths,closeness_rho,0.8807015825345976
+scene,3,binary paths,closeness_top10_shared,6
+scene,3,binary paths,closeness_first,Cersei Lannister
+scene,3,distance 1/sqrt(w),betweenness_rho,0.9898953799892043
+scene,3,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,3,distance 1/sqrt(w),betweenness_first,Jaime Lannister
+scene,3,distance 1/sqrt(w),closeness_rho,0.9683629400830199
+scene,3,distance 1/sqrt(w),closeness_top10_shared,8
+scene,3,distance 1/sqrt(w),closeness_first,Cersei Lannister
+scene,3,WRONG: weight as distance,betweenness_rho,0.4696758851296704
+scene,3,WRONG: weight as distance,betweenness_top10_shared,4
+scene,3,WRONG: weight as distance,betweenness_first,Cersei Lannister
+scene,3,WRONG: weight as distance,closeness_rho,0.7121865861923571
+scene,3,WRONG: weight as distance,closeness_top10_shared,4
+scene,3,WRONG: weight as distance,closeness_first,Cersei Lannister
+scene,3,unweighted,modularity,0.7893611244636721
+scene,3,weighted ties,camp_assortativity,0.47290900169553374
+scene,3,ties >= 2,nodes_left,93
+scene,3,ties >= 2,modularity,0.8386403252004799
+scene,3,ties >= 2,betweenness_rho,0.8721412967575954
+scene,3,ties >= 2,betweenness_top10_shared,8
+scene,3,ties >= 2,betweenness_first,Tyrion Lannister
+scene,3,ties >= 2,closeness_rho,0.810681965696551
+scene,3,ties >= 2,closeness_top10_shared,6
+scene,3,ties >= 2,closeness_first,Tyrion Lannister
+scene,3,newman,betweenness_rho,0.9658101490982428
+scene,3,newman,betweenness_top10_shared,10
+scene,3,newman,betweenness_first,Jaime Lannister
+scene,3,newman,closeness_rho,0.8691973332960627
+scene,3,newman,closeness_top10_shared,8
+scene,3,newman,closeness_first,Cersei Lannister
+scene,3,newman,strength_rho,0.9211520510258209
+scene,3,newman,strength_top10_shared,6
+scene,3,newman,strength_first,Tyrion Lannister
+scene,3,newman,modularity,0.844569899867381
+scene,3,seconds,betweenness_rho,0.9600716865855164
+scene,3,seconds,betweenness_top10_shared,9
+scene,3,seconds,betweenness_first,Jaime Lannister
+scene,3,seconds,closeness_rho,0.5898877974899075
+scene,3,seconds,closeness_top10_shared,1
+scene,3,seconds,closeness_first,Daenerys Targaryen
+scene,3,seconds,strength_rho,0.951780715875816
+scene,3,seconds,strength_top10_shared,8
+scene,3,seconds,strength_first,Robb Stark
+scene,3,seconds,modularity,0.8214651185389561
+interaction,4,binary paths,betweenness_rho,0.768197912476562
+interaction,4,binary paths,betweenness_top10_shared,7
+interaction,4,binary paths,betweenness_first,Joffrey Baratheon
+interaction,4,binary paths,closeness_rho,0.7351517412266302
+interaction,4,binary paths,closeness_top10_shared,6
+interaction,4,binary paths,closeness_first,Joffrey Baratheon
+interaction,4,distance 1/sqrt(w),betweenness_rho,0.940767422155891
+interaction,4,distance 1/sqrt(w),betweenness_top10_shared,7
+interaction,4,distance 1/sqrt(w),betweenness_first,Jon Snow
+interaction,4,distance 1/sqrt(w),closeness_rho,0.9578816043620688
+interaction,4,distance 1/sqrt(w),closeness_top10_shared,9
+interaction,4,distance 1/sqrt(w),closeness_first,Joffrey Baratheon
+interaction,4,WRONG: weight as distance,betweenness_rho,0.6205273764387
+interaction,4,WRONG: weight as distance,betweenness_top10_shared,4
+interaction,4,WRONG: weight as distance,betweenness_first,Stannis Baratheon
+interaction,4,WRONG: weight as distance,closeness_rho,0.4212301326591085
+interaction,4,WRONG: weight as distance,closeness_top10_shared,5
+interaction,4,WRONG: weight as distance,closeness_first,Joffrey Baratheon
+interaction,4,unweighted,modularity,0.6069086895832443
+interaction,4,weighted ties,camp_assortativity,0.4408341797347907
+interaction,4,ties >= 2,nodes_left,172
+interaction,4,ties >= 2,modularity,0.6750062474499268
+interaction,4,ties >= 2,betweenness_rho,1.0
+interaction,4,ties >= 2,betweenness_top10_shared,10
+interaction,4,ties >= 2,betweenness_first,Tyrion Lannister
+interaction,4,ties >= 2,closeness_rho,1.0
+interaction,4,ties >= 2,closeness_top10_shared,10
+interaction,4,ties >= 2,closeness_first,Tyrion Lannister
+scene,4,binary paths,betweenness_rho,0.811063996622592
+scene,4,binary paths,betweenness_top10_shared,6
+scene,4,binary paths,betweenness_first,Locke
+scene,4,binary paths,closeness_rho,0.8476602543677871
+scene,4,binary paths,closeness_top10_shared,7
+scene,4,binary paths,closeness_first,Podrick Payne
+scene,4,distance 1/sqrt(w),betweenness_rho,0.9746642050926333
+scene,4,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,4,distance 1/sqrt(w),betweenness_first,Jon Snow
+scene,4,distance 1/sqrt(w),closeness_rho,0.9733182844243795
+scene,4,distance 1/sqrt(w),closeness_top10_shared,10
+scene,4,distance 1/sqrt(w),closeness_first,Tyrion Lannister
+scene,4,WRONG: weight as distance,betweenness_rho,0.5051892582237049
+scene,4,WRONG: weight as distance,betweenness_top10_shared,5
+scene,4,WRONG: weight as distance,betweenness_first,Locke
+scene,4,WRONG: weight as distance,closeness_rho,0.5628520217960363
+scene,4,WRONG: weight as distance,closeness_top10_shared,1
+scene,4,WRONG: weight as distance,closeness_first,King Balon Greyjoy Dwarf
+scene,4,unweighted,modularity,0.6228694058641976
+scene,4,weighted ties,camp_assortativity,0.37910993156348705
+scene,4,ties >= 2,nodes_left,109
+scene,4,ties >= 2,modularity,0.5680717126053523
+scene,4,ties >= 2,betweenness_rho,0.9495104794423601
+scene,4,ties >= 2,betweenness_top10_shared,9
+scene,4,ties >= 2,betweenness_first,Jon Snow
+scene,4,ties >= 2,closeness_rho,0.9855111437285181
+scene,4,ties >= 2,closeness_top10_shared,10
+scene,4,ties >= 2,closeness_first,Tyrion Lannister
+scene,4,newman,betweenness_rho,0.9720847651101487
+scene,4,newman,betweenness_top10_shared,10
+scene,4,newman,betweenness_first,Jon Snow
+scene,4,newman,closeness_rho,0.7337943771803819
+scene,4,newman,closeness_top10_shared,0
+scene,4,newman,closeness_first,Jon Snow
+scene,4,newman,strength_rho,0.9436358600322076
+scene,4,newman,strength_top10_shared,8
+scene,4,newman,strength_first,Cersei Lannister
+scene,4,newman,modularity,0.6824645342262803
+scene,4,seconds,betweenness_rho,0.9912342252361735
+scene,4,seconds,betweenness_top10_shared,8
+scene,4,seconds,betweenness_first,Jon Snow
+scene,4,seconds,closeness_rho,0.894760009481274
+scene,4,seconds,closeness_top10_shared,8
+scene,4,seconds,closeness_first,Jon Snow
+scene,4,seconds,strength_rho,0.9301418492108741
+scene,4,seconds,strength_top10_shared,9
+scene,4,seconds,strength_first,Cersei Lannister
+scene,4,seconds,modularity,0.5560694333208839
+interaction,5,binary paths,betweenness_rho,0.74054537619307
+interaction,5,binary paths,betweenness_top10_shared,7
+interaction,5,binary paths,betweenness_first,Stannis Baratheon
+interaction,5,binary paths,closeness_rho,0.6998315575430308
+interaction,5,binary paths,closeness_top10_shared,4
+interaction,5,binary paths,closeness_first,Cersei Lannister
+interaction,5,distance 1/sqrt(w),betweenness_rho,0.9442816856191658
+interaction,5,distance 1/sqrt(w),betweenness_top10_shared,8
+interaction,5,distance 1/sqrt(w),betweenness_first,Cersei Lannister
+interaction,5,distance 1/sqrt(w),closeness_rho,0.956677331312306
+interaction,5,distance 1/sqrt(w),closeness_top10_shared,9
+interaction,5,distance 1/sqrt(w),closeness_first,Cersei Lannister
+interaction,5,WRONG: weight as distance,betweenness_rho,0.5496856252506221
+interaction,5,WRONG: weight as distance,betweenness_top10_shared,5
+interaction,5,WRONG: weight as distance,betweenness_first,Stannis Baratheon
+interaction,5,WRONG: weight as distance,closeness_rho,0.28962764347678394
+interaction,5,WRONG: weight as distance,closeness_top10_shared,5
+interaction,5,WRONG: weight as distance,closeness_first,Sansa Stark
+interaction,5,unweighted,modularity,0.6701165697377818
+interaction,5,weighted ties,camp_assortativity,0.33060849618271926
+interaction,5,ties >= 2,nodes_left,119
+interaction,5,ties >= 2,modularity,0.7498302762565809
+interaction,5,ties >= 2,betweenness_rho,1.0
+interaction,5,ties >= 2,betweenness_top10_shared,10
+interaction,5,ties >= 2,betweenness_first,Cersei Lannister
+interaction,5,ties >= 2,closeness_rho,1.0
+interaction,5,ties >= 2,closeness_top10_shared,10
+interaction,5,ties >= 2,closeness_first,Cersei Lannister
+scene,5,binary paths,betweenness_rho,0.7802670837016282
+scene,5,binary paths,betweenness_top10_shared,7
+scene,5,binary paths,betweenness_first,Cersei Lannister
+scene,5,binary paths,closeness_rho,0.6675236384595481
+scene,5,binary paths,closeness_top10_shared,6
+scene,5,binary paths,closeness_first,Cersei Lannister
+scene,5,distance 1/sqrt(w),betweenness_rho,0.9553206254876845
+scene,5,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,5,distance 1/sqrt(w),betweenness_first,Cersei Lannister
+scene,5,distance 1/sqrt(w),closeness_rho,0.8770881371214344
+scene,5,distance 1/sqrt(w),closeness_top10_shared,8
+scene,5,distance 1/sqrt(w),closeness_first,Cersei Lannister
+scene,5,WRONG: weight as distance,betweenness_rho,0.41212730499894473
+scene,5,WRONG: weight as distance,betweenness_top10_shared,6
+scene,5,WRONG: weight as distance,betweenness_first,Petyr Baelish
+scene,5,WRONG: weight as distance,closeness_rho,0.4152036234753933
+scene,5,WRONG: weight as distance,closeness_top10_shared,3
+scene,5,WRONG: weight as distance,closeness_first,Cersei Lannister
+scene,5,unweighted,modularity,0.7787754257026034
+scene,5,weighted ties,camp_assortativity,0.386904013752376
+scene,5,ties >= 2,nodes_left,121
+scene,5,ties >= 2,modularity,0.7379361463973344
+scene,5,ties >= 2,betweenness_rho,0.8392151481891614
+scene,5,ties >= 2,betweenness_top10_shared,6
+scene,5,ties >= 2,betweenness_first,Cersei Lannister
+scene,5,ties >= 2,closeness_rho,0.17219750085425123
+scene,5,ties >= 2,closeness_top10_shared,0
+scene,5,ties >= 2,closeness_first,Jon Snow
+scene,5,newman,betweenness_rho,0.9244258482796529
+scene,5,newman,betweenness_top10_shared,9
+scene,5,newman,betweenness_first,Cersei Lannister
+scene,5,newman,closeness_rho,0.8238900474901691
+scene,5,newman,closeness_top10_shared,8
+scene,5,newman,closeness_first,Cersei Lannister
+scene,5,newman,strength_rho,0.8897471944518813
+scene,5,newman,strength_top10_shared,6
+scene,5,newman,strength_first,Jon Snow
+scene,5,newman,modularity,0.7714340325227558
+scene,5,seconds,betweenness_rho,0.948448166270573
+scene,5,seconds,betweenness_top10_shared,9
+scene,5,seconds,betweenness_first,Cersei Lannister
+scene,5,seconds,closeness_rho,0.7851435610484258
+scene,5,seconds,closeness_top10_shared,8
+scene,5,seconds,closeness_first,Cersei Lannister
+scene,5,seconds,strength_rho,0.9333412938502448
+scene,5,seconds,strength_top10_shared,9
+scene,5,seconds,strength_first,Jon Snow
+scene,5,seconds,modularity,0.7425562666757797
+interaction,6,binary paths,betweenness_rho,0.6749965634905615
+interaction,6,binary paths,betweenness_top10_shared,8
+interaction,6,binary paths,betweenness_first,Sansa Stark
+interaction,6,binary paths,closeness_rho,0.6770794052297875
+interaction,6,binary paths,closeness_top10_shared,5
+interaction,6,binary paths,closeness_first,Sansa Stark
+interaction,6,distance 1/sqrt(w),betweenness_rho,0.9190502483612387
+interaction,6,distance 1/sqrt(w),betweenness_top10_shared,9
+interaction,6,distance 1/sqrt(w),betweenness_first,Sansa Stark
+interaction,6,distance 1/sqrt(w),closeness_rho,0.9370720375746885
+interaction,6,distance 1/sqrt(w),closeness_top10_shared,9
+interaction,6,distance 1/sqrt(w),closeness_first,Sansa Stark
+interaction,6,WRONG: weight as distance,betweenness_rho,0.4437398940754547
+interaction,6,WRONG: weight as distance,betweenness_top10_shared,7
+interaction,6,WRONG: weight as distance,betweenness_first,Lord Varys
+interaction,6,WRONG: weight as distance,closeness_rho,0.4477769581633556
+interaction,6,WRONG: weight as distance,closeness_top10_shared,4
+interaction,6,WRONG: weight as distance,closeness_first,Sansa Stark
+interaction,6,unweighted,modularity,0.6548050607999836
+interaction,6,weighted ties,camp_assortativity,0.39365419307322563
+interaction,6,ties >= 2,nodes_left,142
+interaction,6,ties >= 2,modularity,0.7242995620424915
+interaction,6,ties >= 2,betweenness_rho,1.0
+interaction,6,ties >= 2,betweenness_top10_shared,10
+interaction,6,ties >= 2,betweenness_first,Sansa Stark
+interaction,6,ties >= 2,closeness_rho,1.0
+interaction,6,ties >= 2,closeness_top10_shared,10
+interaction,6,ties >= 2,closeness_first,Sansa Stark
+scene,6,binary paths,betweenness_rho,0.7544503349699477
+scene,6,binary paths,betweenness_top10_shared,8
+scene,6,binary paths,betweenness_first,Jaime Lannister
+scene,6,binary paths,closeness_rho,0.8544153135422594
+scene,6,binary paths,closeness_top10_shared,5
+scene,6,binary paths,closeness_first,Brienne of Tarth
+scene,6,distance 1/sqrt(w),betweenness_rho,0.9352460562308844
+scene,6,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,6,distance 1/sqrt(w),betweenness_first,Jaime Lannister
+scene,6,distance 1/sqrt(w),closeness_rho,0.9758704735721687
+scene,6,distance 1/sqrt(w),closeness_top10_shared,8
+scene,6,distance 1/sqrt(w),closeness_first,Brienne of Tarth
+scene,6,WRONG: weight as distance,betweenness_rho,0.3686229073100985
+scene,6,WRONG: weight as distance,betweenness_top10_shared,6
+scene,6,WRONG: weight as distance,betweenness_first,Daenerys Targaryen
+scene,6,WRONG: weight as distance,closeness_rho,0.6380198929744143
+scene,6,WRONG: weight as distance,closeness_top10_shared,3
+scene,6,WRONG: weight as distance,closeness_first,Podrick Payne
+scene,6,unweighted,modularity,0.7939656571119524
+scene,6,weighted ties,camp_assortativity,0.34417226171648135
+scene,6,ties >= 2,nodes_left,146
+scene,6,ties >= 2,modularity,0.7756483921516087
+scene,6,ties >= 2,betweenness_rho,0.8398698752774033
+scene,6,ties >= 2,betweenness_top10_shared,6
+scene,6,ties >= 2,betweenness_first,Sansa Stark
+scene,6,ties >= 2,closeness_rho,0.9557017987922503
+scene,6,ties >= 2,closeness_top10_shared,9
+scene,6,ties >= 2,closeness_first,Sansa Stark
+scene,6,newman,betweenness_rho,0.9420993629164808
+scene,6,newman,betweenness_top10_shared,9
+scene,6,newman,betweenness_first,Sansa Stark
+scene,6,newman,closeness_rho,0.8827488147482959
+scene,6,newman,closeness_top10_shared,9
+scene,6,newman,closeness_first,Sansa Stark
+scene,6,newman,strength_rho,0.8570215969883511
+scene,6,newman,strength_top10_shared,7
+scene,6,newman,strength_first,Jon Snow
+scene,6,newman,modularity,0.7783024477360979
+scene,6,seconds,betweenness_rho,0.9097532892116107
+scene,6,seconds,betweenness_top10_shared,9
+scene,6,seconds,betweenness_first,Sansa Stark
+scene,6,seconds,closeness_rho,0.900242558488167
+scene,6,seconds,closeness_top10_shared,9
+scene,6,seconds,closeness_first,Sansa Stark
+scene,6,seconds,strength_rho,0.884862565802569
+scene,6,seconds,strength_top10_shared,8
+scene,6,seconds,strength_first,Jon Snow
+scene,6,seconds,modularity,0.7733477939520641
+interaction,7,binary paths,betweenness_rho,0.8068020523125874
+interaction,7,binary paths,betweenness_top10_shared,9
+interaction,7,binary paths,betweenness_first,Jon Snow
+interaction,7,binary paths,closeness_rho,0.8418645419023735
+interaction,7,binary paths,closeness_top10_shared,7
+interaction,7,binary paths,closeness_first,Jon Snow
+interaction,7,distance 1/sqrt(w),betweenness_rho,0.9603908307709395
+interaction,7,distance 1/sqrt(w),betweenness_top10_shared,10
+interaction,7,distance 1/sqrt(w),betweenness_first,Jon Snow
+interaction,7,distance 1/sqrt(w),closeness_rho,0.9840104790081075
+interaction,7,distance 1/sqrt(w),closeness_top10_shared,9
+interaction,7,distance 1/sqrt(w),closeness_first,Jon Snow
+interaction,7,WRONG: weight as distance,betweenness_rho,0.6528628029768845
+interaction,7,WRONG: weight as distance,betweenness_top10_shared,6
+interaction,7,WRONG: weight as distance,betweenness_first,Robert Baratheon
+interaction,7,WRONG: weight as distance,closeness_rho,0.6214427695175818
+interaction,7,WRONG: weight as distance,closeness_top10_shared,4
+interaction,7,WRONG: weight as distance,closeness_first,Daenerys Targaryen
+interaction,7,unweighted,modularity,0.32092739655009894
+interaction,7,weighted ties,camp_assortativity,0.23277088034759713
+interaction,7,ties >= 2,nodes_left,81
+interaction,7,ties >= 2,modularity,0.44984245513321375
+interaction,7,ties >= 2,betweenness_rho,1.0
+interaction,7,ties >= 2,betweenness_top10_shared,10
+interaction,7,ties >= 2,betweenness_first,Jon Snow
+interaction,7,ties >= 2,closeness_rho,0.9999999999999999
+interaction,7,ties >= 2,closeness_top10_shared,10
+interaction,7,ties >= 2,closeness_first,Jon Snow
+scene,7,binary paths,betweenness_rho,0.8233824203649286
+scene,7,binary paths,betweenness_top10_shared,7
+scene,7,binary paths,betweenness_first,Jon Snow
+scene,7,binary paths,closeness_rho,0.900906191199793
+scene,7,binary paths,closeness_top10_shared,7
+scene,7,binary paths,closeness_first,Jon Snow
+scene,7,distance 1/sqrt(w),betweenness_rho,0.9022472372398772
+scene,7,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,7,distance 1/sqrt(w),betweenness_first,Jon Snow
+scene,7,distance 1/sqrt(w),closeness_rho,0.9845674772175667
+scene,7,distance 1/sqrt(w),closeness_top10_shared,8
+scene,7,distance 1/sqrt(w),closeness_first,Jon Snow
+scene,7,WRONG: weight as distance,betweenness_rho,0.5128287716451553
+scene,7,WRONG: weight as distance,betweenness_top10_shared,4
+scene,7,WRONG: weight as distance,betweenness_first,Grey Worm
+scene,7,WRONG: weight as distance,closeness_rho,0.5485126784906592
+scene,7,WRONG: weight as distance,closeness_top10_shared,3
+scene,7,WRONG: weight as distance,closeness_first,Davos Seaworth
+scene,7,unweighted,modularity,0.34607458873162955
+scene,7,weighted ties,camp_assortativity,0.06405137650472084
+scene,7,ties >= 2,nodes_left,57
+scene,7,ties >= 2,modularity,0.3040145498828699
+scene,7,ties >= 2,betweenness_rho,0.9624223544184863
+scene,7,ties >= 2,betweenness_top10_shared,9
+scene,7,ties >= 2,betweenness_first,Jon Snow
+scene,7,ties >= 2,closeness_rho,0.9985737901526692
+scene,7,ties >= 2,closeness_top10_shared,9
+scene,7,ties >= 2,closeness_first,Jon Snow
+scene,7,newman,betweenness_rho,0.9673564166346561
+scene,7,newman,betweenness_top10_shared,9
+scene,7,newman,betweenness_first,Jon Snow
+scene,7,newman,closeness_rho,0.8900032055685305
+scene,7,newman,closeness_top10_shared,9
+scene,7,newman,closeness_first,Jon Snow
+scene,7,newman,strength_rho,0.9386091742848666
+scene,7,newman,strength_top10_shared,7
+scene,7,newman,strength_first,Jon Snow
+scene,7,newman,modularity,0.4524801184178932
+scene,7,seconds,betweenness_rho,0.8393738935991801
+scene,7,seconds,betweenness_top10_shared,8
+scene,7,seconds,betweenness_first,Jon Snow
+scene,7,seconds,closeness_rho,0.9571718051205967
+scene,7,seconds,closeness_top10_shared,8
+scene,7,seconds,closeness_first,Jon Snow
+scene,7,seconds,strength_rho,0.9722046775958383
+scene,7,seconds,strength_top10_shared,10
+scene,7,seconds,strength_first,Jon Snow
+scene,7,seconds,modularity,0.2795407457419441
+interaction,8,binary paths,betweenness_rho,0.8453456900728437
+interaction,8,binary paths,betweenness_top10_shared,8
+interaction,8,binary paths,betweenness_first,Daenerys Targaryen
+interaction,8,binary paths,closeness_rho,0.79690033085951
+interaction,8,binary paths,closeness_top10_shared,9
+interaction,8,binary paths,closeness_first,Samwell Tarly
+interaction,8,distance 1/sqrt(w),betweenness_rho,0.9287503849951991
+interaction,8,distance 1/sqrt(w),betweenness_top10_shared,9
+interaction,8,distance 1/sqrt(w),betweenness_first,Tyrion Lannister
+interaction,8,distance 1/sqrt(w),closeness_rho,0.9887890053362836
+interaction,8,distance 1/sqrt(w),closeness_top10_shared,9
+interaction,8,distance 1/sqrt(w),closeness_first,Tyrion Lannister
+interaction,8,WRONG: weight as distance,betweenness_rho,0.5972238834224164
+interaction,8,WRONG: weight as distance,betweenness_top10_shared,7
+interaction,8,WRONG: weight as distance,betweenness_first,Daenerys Targaryen
+interaction,8,WRONG: weight as distance,closeness_rho,0.3984330455415198
+interaction,8,WRONG: weight as distance,closeness_top10_shared,3
+interaction,8,WRONG: weight as distance,closeness_first,Riverlands Lord
+interaction,8,unweighted,modularity,0.2088182492993993
+interaction,8,weighted ties,camp_assortativity,0.04487095030425464
+interaction,8,ties >= 2,nodes_left,74
+interaction,8,ties >= 2,modularity,0.20912430787466996
+interaction,8,ties >= 2,betweenness_rho,1.0
+interaction,8,ties >= 2,betweenness_top10_shared,10
+interaction,8,ties >= 2,betweenness_first,Jon Snow
+interaction,8,ties >= 2,closeness_rho,1.0
+interaction,8,ties >= 2,closeness_top10_shared,10
+interaction,8,ties >= 2,closeness_first,Jon Snow
+scene,8,binary paths,betweenness_rho,0.8345440789935041
+scene,8,binary paths,betweenness_top10_shared,7
+scene,8,binary paths,betweenness_first,Arya Stark
+scene,8,binary paths,closeness_rho,0.8789981789286604
+scene,8,binary paths,closeness_top10_shared,8
+scene,8,binary paths,closeness_first,Tyrion Lannister
+scene,8,distance 1/sqrt(w),betweenness_rho,0.9443409430692087
+scene,8,distance 1/sqrt(w),betweenness_top10_shared,9
+scene,8,distance 1/sqrt(w),betweenness_first,Tyrion Lannister
+scene,8,distance 1/sqrt(w),closeness_rho,0.9645272576645846
+scene,8,distance 1/sqrt(w),closeness_top10_shared,9
+scene,8,distance 1/sqrt(w),closeness_first,Tyrion Lannister
+scene,8,WRONG: weight as distance,betweenness_rho,0.5377746080693311
+scene,8,WRONG: weight as distance,betweenness_top10_shared,3
+scene,8,WRONG: weight as distance,betweenness_first,Beric Dondarrion
+scene,8,WRONG: weight as distance,closeness_rho,0.5819134539485071
+scene,8,WRONG: weight as distance,closeness_top10_shared,5
+scene,8,WRONG: weight as distance,closeness_first,Theon Greyjoy
+scene,8,unweighted,modularity,0.19064388519484893
+scene,8,weighted ties,camp_assortativity,0.007383400115674965
+scene,8,ties >= 2,nodes_left,54
+scene,8,ties >= 2,modularity,0.15685686672885155
+scene,8,ties >= 2,betweenness_rho,0.9805741234269282
+scene,8,ties >= 2,betweenness_top10_shared,9
+scene,8,ties >= 2,betweenness_first,Tyrion Lannister
+scene,8,ties >= 2,closeness_rho,0.9989290904918533
+scene,8,ties >= 2,closeness_top10_shared,10
+scene,8,ties >= 2,closeness_first,Tyrion Lannister
+scene,8,newman,betweenness_rho,0.880450783944553
+scene,8,newman,betweenness_top10_shared,8
+scene,8,newman,betweenness_first,Tyrion Lannister
+scene,8,newman,closeness_rho,0.8785700416859491
+scene,8,newman,closeness_top10_shared,8
+scene,8,newman,closeness_first,Tyrion Lannister
+scene,8,newman,strength_rho,0.9065770319222063
+scene,8,newman,strength_top10_shared,9
+scene,8,newman,strength_first,Jon Snow
+scene,8,newman,modularity,0.2622995540800534
+scene,8,seconds,betweenness_rho,0.8951338110977478
+scene,8,seconds,betweenness_top10_shared,9
+scene,8,seconds,betweenness_first,Tyrion Lannister
+scene,8,seconds,closeness_rho,0.8393821614254706
+scene,8,seconds,closeness_top10_shared,8
+scene,8,seconds,closeness_first,Tyrion Lannister
+scene,8,seconds,strength_rho,0.9390855086956906
+scene,8,seconds,strength_top10_shared,8
+scene,8,seconds,strength_first,Tyrion Lannister
+scene,8,seconds,modularity,0.1445458331262734

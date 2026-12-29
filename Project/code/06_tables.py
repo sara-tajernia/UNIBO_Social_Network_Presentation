@@ -35,9 +35,9 @@ def first(kind, season, measure):
 
 save("top", "clllllll", [r"& \multicolumn{3}{c}{Interaction} & \multicolumn{4}{c}{Scene} \\",
      r"\cmidrule(lr){2-4}\cmidrule(lr){5-8}",
-     r"Season & Strength & Eigenv. & Betw. & Strength & Eigenv. & Betw. & Key player \\"],
-     [(s, *(first("interaction", s, m) for m in ("strength", "eigenvector", "betweenness")),
-       *(first("scene", s, m) for m in ("strength", "eigenvector", "betweenness", "compactness_loss"))) for s in SEASONS])
+     r"Season & Strength & Betw. & Binary & Strength & Betw. & Binary & Key player \\"],
+     [(s, *(first("interaction", s, m) for m in ("strength", "betweenness", "betweenness_binary")),
+       *(first("scene", s, m) for m in ("strength", "betweenness", "betweenness_binary", "compactness_loss"))) for s in SEASONS])
 
 f = "{:.2f}".format
 save("structure", "crrrrrrrr", [r"& \multicolumn{4}{c}{Interaction} & \multicolumn{4}{c}{Scene} \\",

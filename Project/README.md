@@ -10,9 +10,9 @@ Mohammad Choupan, Sara Tajernia, Fateme Valipourpasha.
 - `data/manual/`: our own coding. `name_map.csv` matches the names of the two datasets, `character_attributes.csv` has gender, house and political camp.
 - `data/processed/`: cleaned data. `scene_bipartite.csv` (character, scene), one edge list per tie definition, deaths, and the log of removed appearances.
 - `data/scene_check_sample.csv`: 30 random scenes to compare with the episodes. Not used in the report.
-- `code/`: six scripts, run in order. `common.py` holds the shared functions.
+- `code/`: six numbered scripts, run in order. `common.py` holds the shared functions and the distance 1/weight used for the shortest paths. `check_weights.py` checks that every measure reads the weights in the right way.
 - `results/`: all measures and tests as CSV.
-- `gephi/`: the 16 networks as `.gexf`, with camp and gender on the nodes.
+- `gephi/`: the 16 networks as `.gexf`, with camp and gender on the nodes, and weight and distance (1/weight) on the ties.
 
 ## Run
 
