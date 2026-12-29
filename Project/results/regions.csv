@@ -1,0 +1,993 @@
+season,character,regions,scenes
+1,Addam Marbrand,1,1
+1,Alliser Thorne,1,6
+1,Armeca,1,1
+1,Arya Stark,3,32
+1,Barristan Selmy,1,10
+1,Benjen Stark,2,8
+1,Beric Dondarrion,1,1
+1,Bran Stark,1,26
+1,Bronn,3,15
+1,Catelyn Stark,4,41
+1,Catspaw Assassin,1,1
+1,Cersei Lannister,3,22
+1,Chella,2,2
+1,Daenerys Targaryen,4,36
+1,Doreah,3,12
+1,Dothraki Crone,1,1
+1,Eddard Stark,3,68
+1,Gared,2,6
+1,Gendry,1,2
+1,Grand Maester Pycelle,1,14
+1,Greatjon Umber,2,8
+1,Gregor Clegane,1,2
+1,Grenn,2,12
+1,Hodor,1,6
+1,Hot Pie,1,1
+1,Hugh of the Vale,1,2
+1,Illyrio Mopatis,2,4
+1,Ilyn Payne,2,5
+1,Irri,3,15
+1,Jafer Flowers,1,1
+1,Jaime Lannister,4,15
+1,Janos Slynt,1,4
+1,Jaremy Rykker,1,1
+1,Jeor Mormont,1,11
+1,Jhiqui,1,2
+1,Joffrey Baratheon,3,17
+1,Jon Arryn,1,1
+1,Jon Snow,3,44
+1,Jonos Bracken,1,1
+1,Jorah Mormont,4,22
+1,Jory Cassel,3,18
+1,Joss,1,1
+1,Joyeuse Erenford,1,1
+1,Kevan Lannister,2,3
+1,Khal Drogo,4,20
+1,King's Landing Baker,1,1
+1,Lancel Lannister,1,4
+1,Lannister Messenger,1,1
+1,Lannister Scout,1,2
+1,Leo Lefford,1,1
+1,Little Bird,1,1
+1,Lommy Greenhands,1,1
+1,Loras Tyrell,1,2
+1,Lord Varys,1,18
+1,Lysa Arryn,1,4
+1,Maester Aemon,1,3
+1,Maester Luwin,1,10
+1,Mago,1,2
+1,Marillion,3,3
+1,Meryn Trant,1,4
+1,Mhaegen,1,1
+1,Mirri Maz Duur,2,7
+1,Mord,1,4
+1,Mycah,1,2
+1,Myrcella Baratheon,2,4
+1,Old Nan,1,2
+1,Osha,1,6
+1,Othell Yarwyck,2,4
+1,Othor,1,1
+1,Petyr Baelish,1,24
+1,Pypar,2,13
+1,Qotho,4,7
+1,Rakharo,3,12
+1,Rast,2,11
+1,Red Keep Stableboy,1,1
+1,Renly Baratheon,1,12
+1,Rhaego,2,2
+1,Rickard Karstark,1,1
+1,Rickon Stark,1,4
+1,Robb Stark,2,26
+1,Robert Baratheon,3,18
+1,Robin Arryn,1,4
+1,Rodrik Cassel,4,24
+1,Ros,2,5
+1,Royal Steward,1,6
+1,Ryger Rivers,1,1
+1,Samwell Tarly,3,16
+1,Sandor Clegane,3,14
+1,Sansa Stark,3,22
+1,Septa Mordane,2,9
+1,Shae,1,4
+1,Shagga,3,4
+1,Stevron Frey,1,1
+1,Stiv,1,1
+1,Street Urchin,1,1
+1,Syrio Forel,1,5
+1,Theon Greyjoy,2,26
+1,Timett,2,3
+1,Tobho Mott,1,1
+1,Tomard,1,1
+1,Tommen Baratheon,2,4
+1,Tyrion Lannister,5,38
+1,Tywin Lannister,2,6
+1,Vardis Egen,1,4
+1,Varly,1,1
+1,Vayon Poole,1,1
+1,Viserys Targaryen,3,12
+1,Walder Frey,1,2
+1,Wallen,1,1
+1,Waymar Royce,2,5
+1,White Walker,1,2
+1,Wight Wildling Girl,1,2
+1,Will,3,12
+1,Wine Merchant,1,3
+1,Yoren,4,11
+2,Aggo,1,1
+2,Alton Lannister,3,4
+2,Amory Lorch,1,6
+2,Armeca,1,4
+2,Arya Stark,1,42
+2,Balon Greyjoy,1,4
+2,Barra,1,1
+2,Biter,1,2
+2,Black Lorren,2,5
+2,Bran Stark,1,19
+2,Brienne of Tarth,3,18
+2,Bronn,1,20
+2,Brothel Customer,1,1
+2,Captain of the Archers,1,9
+2,Captain's Daughter,1,1
+2,Catelyn Stark,3,18
+2,Cersei Lannister,1,46
+2,Colen of Greenpools,1,1
+2,Craster,1,4
+2,Daenerys Targaryen,2,35
+2,Dagmer Cleftjaw,2,16
+2,Daisy,1,4
+2,Davos Seaworth,2,21
+2,Dontos Hollard,1,2
+2,Doreah,2,8
+2,Drennan,1,1
+2,Drowned Priest,1,1
+2,Eddison Tollett,1,8
+2,Farlen,1,1
+2,Gendry,1,22
+2,Gerard,1,1
+2,Gilly,1,4
+2,Goldcloak,1,1
+2,Grand Maester Pycelle,1,10
+2,Gregor Clegane,1,5
+2,Grenn,1,9
+2,Hallyne,1,10
+2,Handmaid,1,2
+2,High Septon,1,2
+2,Hodor,1,15
+2,Hot Pie,1,16
+2,Ilyn Payne,1,6
+2,Irri,2,4
+2,Jacks,1,3
+2,Jaime Lannister,2,10
+2,Janos Slynt,1,6
+2,Jaqen H'ghar,1,10
+2,Jaqen's Disguise,1,1
+2,Jeor Mormont,1,6
+2,Joffrey Baratheon,1,36
+2,Jon Snow,1,28
+2,Jorah Mormont,2,22
+2,Kevan Lannister,1,1
+2,King's Landing Rioter #1,1,3
+2,King's Landing Rioter #2,1,3
+2,King's Landing Rioter #3,1,3
+2,Kovarro,2,16
+2,Lancel Lannister,1,15
+2,Lannister Guard,2,3
+2,Lommy Greenhands,1,4
+2,Loras Tyrell,2,10
+2,Lord Portan,1,1
+2,Lord Varys,1,15
+2,Lordsport Dockhand,1,1
+2,Maester Cressen,1,3
+2,Maester Luwin,1,19
+2,Mandon Moore,1,7
+2,Margaery Tyrell,2,7
+2,Matthos Seaworth,1,12
+2,Melisandre,2,8
+2,Meryn Trant,1,12
+2,Mhaegen,1,1
+2,Myrcella Baratheon,1,4
+2,Northern Lord,1,1
+2,Old Woman Prisoner,1,2
+2,Osha,1,17
+2,Petyr Baelish,3,19
+2,Podrick Payne,1,28
+2,Polliver,1,3
+2,Protestor,1,1
+2,Pyat Pree,1,5
+2,Qartheen Woman,1,1
+2,Qhorin Halfhand,1,7
+2,Quaithe,1,3
+2,Quent,1,1
+2,Rakharo,1,3
+2,Rattleshirt,1,3
+2,Reginald Lannister,1,1
+2,Renly Baratheon,1,8
+2,Rennick,1,1
+2,Rickard Karstark,1,3
+2,Rickon Stark,1,10
+2,Robb Stark,2,24
+2,Rodrik Cassel,2,3
+2,Roose Bolton,1,8
+2,Rorge,1,2
+2,Ros,1,6
+2,Salladhor Saan,1,1
+2,Samwell Tarly,1,14
+2,Sandor Clegane,1,30
+2,Sansa Stark,1,41
+2,Selyse Baratheon,1,1
+2,Septon,1,1
+2,Shae,1,24
+2,Silk King,1,2
+2,Singing Lannister Soldier,1,4
+2,Soldier Tom,1,1
+2,Spice King,1,3
+2,Stannis Baratheon,2,29
+2,Stark Messenger,1,1
+2,Stark Soldier,1,1
+2,Talisa Maegyr,1,12
+2,The Tickler,1,4
+2,Theon Greyjoy,4,36
+2,Timett,1,1
+2,Tobho Mott,1,1
+2,Tommen Baratheon,1,18
+2,Torrhen Karstark,1,3
+2,Tortured Prisoner,1,3
+2,Tyrion Lannister,1,82
+2,Tywin Lannister,2,12
+2,White Walker,1,3
+2,Winterfell Shepherd,1,2
+2,Wounded Lannister Soldier,1,2
+2,Xaro Xhoan Daxos,1,12
+2,Yara Greyjoy,2,10
+2,Ygritte,1,14
+2,Yoren,1,4
+3,Anguy,1,13
+3,Arya Stark,1,38
+3,Baby Sam,2,13
+3,Balon Greyjoy,1,1
+3,Bannen,1,1
+3,Barristan Selmy,2,29
+3,Beric Dondarrion,1,11
+3,Black Walder Rivers,1,4
+3,Boat Commander,1,1
+3,Bran Stark,2,24
+3,Brienne of Tarth,2,21
+3,Bronn,1,12
+3,Brynden Tully,1,14
+3,Catelyn Stark,1,32
+3,Cersei Lannister,1,28
+3,Craster,1,6
+3,Craster's Wife,1,1
+3,Craster's Younger Wife,1,1
+3,Daario Naharis,1,14
+3,Daenerys Targaryen,3,45
+3,Davos Seaworth,1,15
+3,Desmond Crakehall,1,1
+3,Dongo the Giant,1,1
+3,Eddison Tollett,1,10
+3,Edmure Tully,1,16
+3,Eldrick Sarsfield,1,1
+3,Frey Guard,1,2
+3,Frey Soldier #1,1,1
+3,Frey Soldier #2,1,1
+3,Fruit Vendor,1,1
+3,Gendry,2,22
+3,Genna,1,1
+3,Gilly,2,13
+3,Grand Maester Pycelle,1,6
+3,Greizhen mo Ullhor,1,3
+3,Grenn,1,10
+3,Grey Worm,1,12
+3,Handmaid,1,1
+3,High Septon,1,1
+3,Hodor,2,17
+3,Hog Farmer,1,1
+3,Hoster Tully,1,1
+3,Hot Pie,1,6
+3,Jaime Lannister,2,32
+3,Jeor Mormont,1,13
+3,Joffrey Baratheon,1,25
+3,Jojen Reed,2,21
+3,Jon Snow,3,36
+3,Jorah Mormont,3,36
+3,Joyeuse Erenford,1,9
+3,Karl Tanner,1,7
+3,Karstark Lookout,1,1
+3,Kayla,1,1
+3,King's Landing Tailor,1,2
+3,Kraznys mo Nakloz,1,5
+3,Locke,1,17
+3,Loras Tyrell,1,12
+3,Lord Varys,1,14
+3,Lothar Frey,1,7
+3,Maester Aemon,1,1
+3,Man of the Nightswatch,1,1
+3,Mance Rayder,1,5
+3,Marei,1,1
+3,Margaery Tyrell,1,27
+3,Margaery's Handmaiden,1,3
+3,Martyn Lannister,1,2
+3,Master Torturer,1,4
+3,Meera Reed,2,18
+3,Melisandre,2,13
+3,Mero,1,3
+3,Merry Frey,1,1
+3,Meryn Trant,1,3
+3,Mirelle,1,2
+3,Missandei,2,25
+3,Myranda,1,2
+3,Old Man,1,6
+3,Olenna Tyrell,1,19
+3,Olyvar,1,3
+3,Orell,3,18
+3,Orphan Kid,1,1
+3,Osha,1,16
+3,Petyr Baelish,1,10
+3,Podrick Payne,1,15
+3,Prendahl na Ghezn,1,3
+3,Pypar,1,1
+3,Qyburn,2,11
+3,Ramsay Snow,1,10
+3,Rast,1,12
+3,Rattleshirt,1,3
+3,Razdal mo Eraz,1,2
+3,Rickard Karstark,1,6
+3,Rickon Stark,1,11
+3,Riverlands Traveller,1,2
+3,Robb Stark,1,35
+3,Roose Bolton,1,20
+3,Ros,1,5
+3,Roslin Frey,1,6
+3,Salladhor Saan,1,1
+3,Samwell Tarly,2,33
+3,Sandor Clegane,1,20
+3,Sansa Stark,1,38
+3,Selyse Baratheon,1,2
+3,Septon,1,1
+3,Shae,1,18
+3,Shireen Baratheon,1,3
+3,Sorcerer,1,1
+3,Stannis Baratheon,1,11
+3,Steelshanks Walton,1,4
+3,Talisa Maegyr,1,28
+3,The Bear,1,3
+3,Theon Greyjoy,1,14
+3,Thoros of Myr,1,20
+3,Todder,1,1
+3,Tormund Giantsbane,3,22
+3,Tortured Slave,1,1
+3,Tyrell Lady,1,2
+3,Tyrell Servant,1,2
+3,Tyrion Lannister,1,48
+3,Tywin Lannister,1,16
+3,Unsullied,1,1
+3,Violet,1,2
+3,Walder Frey,1,15
+3,Warlock,1,1
+3,Wendel Manderly,1,3
+3,White Walker,1,3
+3,Willem Lannister,1,2
+3,Yara Greyjoy,1,2
+3,Ygritte,3,32
+3,Yunkai'i Whore,1,1
+4,Adrack Humble,1,3
+4,Alliser Thorne,1,19
+4,Anya Waynwood,1,3
+4,Arya Stark,2,31
+4,Axell Florent,1,1
+4,Baby Sam,1,11
+4,Barristan Selmy,1,24
+4,Bathhouse Prostitute,1,2
+4,Biter,1,1
+4,Black Jack Bulwer,1,2
+4,Bolton Guard,1,2
+4,Bran Stark,1,26
+4,Brienne of Tarth,3,20
+4,Bronn,1,11
+4,Cersei Lannister,1,74
+4,Cooper,1,7
+4,Craster's Wife #2,1,1
+4,Craster's Wife #3,1,1
+4,Daario Naharis,1,15
+4,Daenerys Targaryen,1,39
+4,Davos Seaworth,4,12
+4,Dongo the Giant,1,10
+4,Donnel Hill,1,7
+4,Donnel Waynwood,1,2
+4,Dontos Hollard,1,9
+4,Eddison Tollett,2,30
+4,Elder Meereen Slave,1,2
+4,Ellaria Sand,1,20
+4,Farmer Hamlet,1,3
+4,Farmer's Daughter,1,3
+4,Fennesz,1,1
+4,First Mate,1,4
+4,Gilly,1,12
+4,Goatherd,1,3
+4,Goatherd's Son,1,1
+4,Grand Maester Pycelle,1,19
+4,Great Master #1,1,1
+4,Gregor Clegane,1,7
+4,Grenn,2,32
+4,Grey Worm,1,19
+4,Guymon,1,1
+4,Handmaid,1,3
+4,High Septon,1,11
+4,Hizdahr zo Loraq,1,4
+4,Hodor,1,24
+4,Hot Pie,1,2
+4,Innkeeper,1,2
+4,Innkeeper's Daughter,1,1
+4,Ironborn in Skiff,1,1
+4,Jaime Lannister,1,55
+4,Janos Slynt,1,19
+4,Joffrey Baratheon,1,33
+4,Jojen Reed,1,20
+4,Jon Snow,2,71
+4,Jorah Mormont,1,23
+4,Karl Tanner,1,7
+4,Kayla,1,1
+4,Kegs,1,2
+4,King Balon Greyjoy Dwarf,1,1
+4,King Joffrey Baratheon Dwarf,1,1
+4,King Renly Baratheon Dwarf,1,1
+4,King Robb Stark Dwarf,1,1
+4,King Stannis Baratheon Dwarf,1,1
+4,King's Landing Whore,1,2
+4,Leaf,1,3
+4,Lhara,1,2
+4,Little Bird,1,1
+4,Locke,3,16
+4,Loras Tyrell,1,12
+4,Lord Blackmont,1,1
+4,Lord Varys,1,17
+4,Lysa Arryn,1,6
+4,Mace Tyrell,1,35
+4,Maester Aemon,1,6
+4,Mag the Mighty,2,15
+4,Mance Rayder,1,4
+4,Manservant,1,1
+4,Marei,1,4
+4,Margaery Tyrell,1,47
+4,Meera Reed,1,23
+4,Melisandre,2,7
+4,Meryn Trant,1,8
+4,Missandei,1,29
+4,Mole's Town Madam,1,1
+4,Mole's Town Whore,1,3
+4,Morag,1,3
+4,Morgan,1,2
+4,Morgan's Friend,1,2
+4,Mossador,1,2
+4,Mully,1,2
+4,Musician #1,1,3
+4,Musician #2,1,3
+4,Musician #3,1,3
+4,Myranda,1,5
+4,Night's Watchman,1,1
+4,Oberyn Martell,1,37
+4,Olenna Tyrell,1,24
+4,Olly,1,16
+4,Olly's Mother,1,1
+4,Olyvar,1,7
+4,Othell Yarwyck,1,4
+4,Oznak zo Pahl,1,7
+4,Petyr Baelish,2,18
+4,Podrick Payne,3,23
+4,Polliver,1,5
+4,Pypar,1,11
+4,Qyburn,1,4
+4,Ralf Kenning,1,1
+4,Ramsay Snow,1,15
+4,Rast,1,9
+4,Robin Arryn,1,4
+4,Roose Bolton,1,6
+4,Rorge,1,1
+4,Salladhor Saan,1,2
+4,Samwell Tarly,1,36
+4,Sandor Clegane,2,26
+4,Sansa Stark,2,53
+4,Selyse Baratheon,2,6
+4,Ser Endrew Tarth,1,1
+4,Shae,1,13
+4,Shireen Baratheon,2,3
+4,Sissy,1,8
+4,Stannis Baratheon,4,11
+4,Styr,1,15
+4,Tansy,1,1
+4,Ternesio Terys,1,1
+4,The Night King,1,1
+4,Thenn Warg,1,10
+4,Theon Greyjoy,1,12
+4,Three-Eyed Raven,1,1
+4,Tommen Baratheon,1,35
+4,Tormund Giantsbane,1,18
+4,Tycho Nestoris,1,1
+4,Tyrion Lannister,1,74
+4,Tywin Lannister,1,56
+4,Valyrian Slave,1,2
+4,Vance Corbray,1,2
+4,Walda Bolton,1,1
+4,White Walker,1,2
+4,Whore #1,1,1
+4,Whore #2,1,1
+4,Yara Greyjoy,1,9
+4,Ygritte,1,21
+4,Yohn Royce,1,3
+5,Alliser Thorne,1,19
+5,Anara,1,1
+5,Areo Hotah,1,13
+5,Arya Stark,1,45
+5,Aya,1,1
+5,Baby Sam,1,6
+5,Baratheon General,1,7
+5,Baratheon Soldier #1,1,2
+5,Baratheon Soldier #2,1,1
+5,Barristan Selmy,1,13
+5,Beggar Woman,1,1
+5,Bowen Marsh,1,7
+5,Braavosi Captain,1,1
+5,Braavosi Madam,1,1
+5,Brant,1,3
+5,Brea,1,1
+5,Brienne of Tarth,2,14
+5,Bronn,3,20
+5,Brothel Child #1,1,1
+5,Brothel Child #2,1,1
+5,Brothel Customer,1,2
+5,Brothel Guard,1,1
+5,Brusco,1,1
+5,Cersei Lannister,1,48
+5,Clea,1,3
+5,Daario Naharis,1,34
+5,Daenerys Targaryen,2,48
+5,Davos Seaworth,2,19
+5,Denys Mallister,1,2
+5,Derek,1,3
+5,Despondent Man,1,2
+5,Dim Dalba,1,1
+5,Doran Martell,1,11
+5,Dwarf Hunter #1,1,1
+5,Dwarf Hunter #2,1,1
+5,Eddison Tollett,2,30
+5,Ellaria Sand,1,13
+5,Eyrie Guard,1,3
+5,Faceless Man,1,4
+5,Faith Militant #1,1,3
+5,Faith Militant #2,1,2
+5,Ghita,1,6
+5,Gilly,1,21
+5,Gordy,1,1
+5,Grand Maester Pycelle,1,9
+5,Great Master #1,1,2
+5,Great Master #2,1,3
+5,Great Master #3,1,3
+5,Great Master #4,1,3
+5,Great Master #5,1,3
+5,Great Master #6,1,3
+5,Great Master #7,1,3
+5,Gregor Clegane,1,3
+5,Grey Worm,1,20
+5,High Septon,1,7
+5,High Sparrow,1,10
+5,Hizdahr zo Loraq,1,25
+5,Inn Waitress,1,1
+5,Jaime Lannister,3,25
+5,Janos Slynt,1,7
+5,Jaqen H'ghar,1,17
+5,Johnna,1,3
+5,Jon Snow,2,76
+5,Jorah Mormont,3,33
+5,Joss,1,2
+5,Karsi,1,8
+5,Kevan Lannister,1,5
+5,King's Landing Drunkard,1,1
+5,King's Landing Flasher #1,1,1
+5,King's Landing Flasher #2,1,1
+5,King's Landing Whore,1,1
+5,Lancel Lannister,1,10
+5,Lannister Guard #1,1,2
+5,Lannister Guard #2,1,2
+5,Lead Dornish Guard,1,1
+5,Lead Kingsguard,1,1
+5,Lhara,1,2
+5,Loboda,1,6
+5,Lollys Stokeworth,1,2
+5,Loras Tyrell,1,8
+5,Lord Varys,3,11
+5,Mace Tyrell,2,10
+5,Maester Aemon,1,8
+5,Malko,2,3
+5,Mallister Supporter,1,1
+5,Mance Rayder,1,8
+5,Margaery Tyrell,1,13
+5,Melisandre,2,24
+5,Merchant Captain,2,2
+5,Meryn Trant,2,15
+5,Missandei,1,29
+5,Mossador,1,5
+5,Myranda,1,7
+5,Myrcella Baratheon,1,14
+5,Nymeria Sand,1,12
+5,Obara Sand,1,12
+5,Old Woman,1,3
+5,Olenna Tyrell,1,8
+5,Olly,1,23
+5,Olyvar,1,8
+5,Othell Yarwyck,1,8
+5,Petyr Baelish,3,16
+5,Pit Announcer,1,2
+5,Podrick Payne,2,13
+5,Qyburn,1,13
+5,Ramsay Snow,1,17
+5,Rattleshirt,1,1
+5,Red Priestess,1,2
+5,Robin Arryn,1,2
+5,Roose Bolton,1,9
+5,Sailor,1,1
+5,Samwell Tarly,1,38
+5,Sansa Stark,2,40
+5,Second Son,1,1
+5,Sellsword #1,1,2
+5,Sellsword #2,1,2
+5,Selyse Baratheon,2,11
+5,Septa Moelle,1,2
+5,Septa Scolera,1,2
+5,Septa Unella,1,10
+5,Shireen Baratheon,2,12
+5,Simpson,1,1
+5,Slaver,1,2
+5,Son of the Harpy,1,4
+5,Sparring Boy,1,2
+5,Stannis Baratheon,2,39
+5,Stone Man,1,1
+5,Street Tough #1,1,2
+5,Street Tough #2,1,2
+5,Strong Sam Stone,1,1
+5,Ternesio Terys,1,2
+5,The Crone,1,1
+5,The Maiden,1,3
+5,The Mother,1,1
+5,The Mother of Dragons,1,2
+5,The Night King,1,6
+5,The Smith,1,1
+5,The Stranger,1,3
+5,The Waif,1,9
+5,The Warrior,1,1
+5,Theon Greyjoy,1,19
+5,Thin Man,1,3
+5,Todder,1,4
+5,Tommen Baratheon,1,11
+5,Tormund Giantsbane,2,29
+5,Trystane Martell,1,11
+5,Tycho Nestoris,1,3
+5,Tyene Sand,1,12
+5,Tyrell Guard,1,1
+5,Tyrion Lannister,4,47
+5,Vala,1,3
+5,Walda Bolton,1,4
+5,White Rat,1,2
+5,White Walker,1,3
+5,Whore,1,1
+5,Whore #1,1,1
+5,Whore #2,1,1
+5,Whore #3,1,1
+5,Whore #4,1,1
+5,Whore #5,1,1
+5,Whore #6,1,1
+5,Willa,1,3
+5,Winter Town Man,1,1
+5,Wun Wun,2,10
+5,Yezzan zo Qaggaz,1,7
+5,Yohn Royce,1,2
+5,Young Braavosi,1,1
+6,Aeron Greyjoy,1,9
+6,Akho,2,7
+6,Alliser Thorne,1,6
+6,Areo Hotah,1,2
+6,Arthur,1,8
+6,Arya Stark,2,41
+6,Ash,1,1
+6,Baby Sam,1,9
+6,Balon Greyjoy,1,2
+6,Bear Island Maester,1,2
+6,Belicho Paenymion,1,5
+6,Benjen Stark,1,3
+6,Beric Dondarrion,1,2
+6,Bianca,1,10
+6,Black Walder Rivers,1,6
+6,Bobono,1,12
+6,Bolton General,1,1
+6,Bolton Officer,1,2
+6,Bolton Soldier,1,2
+6,Bowen Marsh,1,4
+6,Braavosi Theatre Server,1,1
+6,Braavosi Theatre Sound Artist,1,3
+6,Braavosi Woman #1,1,1
+6,Braavosi Woman #2,1,1
+6,Bran Stark,1,32
+6,Brienne of Tarth,3,22
+6,Bronn,2,10
+6,Brother Ray,1,8
+6,Brynden Tully,1,8
+6,Camello,1,8
+6,Cersei Lannister,1,38
+6,Citadel Maester,1,2
+6,Clarenzo,1,8
+6,Cley Cerwyn,1,2
+6,Daario Naharis,3,14
+6,Daenerys Targaryen,4,33
+6,Davos Seaworth,2,53
+6,Dickon Tarly,1,2
+6,Dim Dalba,1,2
+6,Doran Martell,1,3
+6,Dothraki Bloodrider #1,2,5
+6,Dothraki Bloodrider #2,2,5
+6,Dothraki Man Having Sex,1,1
+6,Dothraki Widow #1,1,2
+6,Dothraki Widow #2,1,2
+6,Dothraki Woman Having Sex,1,1
+6,Eddison Tollett,1,23
+6,Edmure Tully,1,11
+6,Ellaria Sand,1,5
+6,Euron Greyjoy,1,8
+6,Frances,1,6
+6,Gatins,1,5
+6,Gilly,1,11
+6,Grand Maester Pycelle,1,14
+6,Gregor Clegane,1,20
+6,Grey Worm,2,17
+6,Handmaid,2,3
+6,Harald Karstark,1,9
+6,High Priestess,1,7
+6,High Sparrow,1,27
+6,Hodor,1,21
+6,Iggo,1,1
+6,Ironborn #1,1,2
+6,Ironborn #2,1,2
+6,Ironborn #3,1,2
+6,Ironborn Abusing a Volantene Whore,1,1
+6,Ironborn at Brothel,1,1
+6,Izembaro,1,11
+6,Jaime Lannister,2,39
+6,Jaqen H'ghar,1,10
+6,Jon Snow,2,67
+6,Jorah Mormont,2,9
+6,Kesh,1,1
+6,Kevan Lannister,1,15
+6,Khal Brozho,1,4
+6,Khal Forzho,1,4
+6,Khal Moro,2,6
+6,Khal Qorro,1,4
+6,Khal Rhalko,1,4
+6,King's Landing Boaster,1,2
+6,Kinvara,1,1
+6,Kitty Frey,1,2
+6,Lady Crane,1,15
+6,Lancel Lannister,1,21
+6,Lannister Captain,1,1
+6,Lannister Soldier,1,2
+6,Leaf,1,13
+6,Lem Lemoncloak,1,2
+6,Little Bird #3,1,6
+6,Little Bird #4,1,5
+6,Little Bird #5,1,5
+6,Little Bird #6,1,5
+6,Little Bird #7,1,5
+6,Loras Tyrell,1,11
+6,Lord Varys,3,18
+6,Lothar Frey,1,8
+6,Loyal Night's Watchman #1,1,7
+6,Loyal Night's Watchman #2,1,7
+6,Lyanna Mormont,1,8
+6,Mace Tyrell,1,18
+6,Maester Caleotte,1,1
+6,Maester Wolkan,1,2
+6,Marei,1,1
+6,Margaery Tyrell,1,31
+6,Margaery Tyrell Mummer,1,7
+6,Meera Reed,1,25
+6,Meereenese Homeless Mother,1,1
+6,Melessa Tarly,1,2
+6,Melisandre,2,19
+6,Missandei,2,18
+6,Morgan,1,4
+6,Moro's Wife #1,1,1
+6,Moro's Wife #2,1,1
+6,Mummer #2,1,3
+6,Mummer #3,1,3
+6,Mummer #4,1,3
+6,Musician #1,1,3
+6,Musician #2,1,3
+6,Musician #3,1,3
+6,Musician #4,1,3
+6,Musician #5,1,3
+6,Newborn Bolton,1,1
+6,Night's Watchman,1,1
+6,Night's Watchman #1,1,1
+6,Night's Watchman #2,1,2
+6,Northman Rioter,1,1
+6,Nymeria Sand,2,3
+6,Obara Sand,2,3
+6,Olenna Tyrell,2,11
+6,Olly,1,5
+6,Ornela,1,7
+6,Osha,1,3
+6,Othell Yarwyck,1,4
+6,Petyr Baelish,3,9
+6,Podrick Payne,3,16
+6,Qhono,2,8
+6,Qyburn,1,15
+6,Ramsay Snow,1,39
+6,Randyll Tarly,1,2
+6,Razdal mo Eraz,1,5
+6,Red Priestess,1,1
+6,Rickon Stark,1,7
+6,Riddell,1,3
+6,Robett Glover,1,3
+6,Robin Arryn,1,4
+6,Roose Bolton,1,3
+6,Samwell Tarly,1,13
+6,Sandor Clegane,1,15
+6,Sansa Stark,2,45
+6,Septa Unella,1,12
+6,Smalljon Umber,1,14
+6,Steve,1,2
+6,Talla Tarly,1,2
+6,The Night King,1,6
+6,The Waif,1,13
+6,The Waif's Disguise,1,3
+6,Theon Greyjoy,5,18
+6,Thoros of Myr,1,2
+6,Three-Eyed Raven,1,15
+6,Tommen Baratheon,1,20
+6,Tommen's Manservant,1,2
+6,Tormund Giantsbane,2,45
+6,Trystane Martell,1,1
+6,Tully Bannerman,1,3
+6,Tyene Sand,1,5
+6,Tyrion Lannister,2,32
+6,Vala,1,1
+6,Volantene Whore #1,1,1
+6,Volantene Whore #2,1,1
+6,Volantene Whore #3,1,1
+6,Volantene Whore #4,1,1
+6,Volantene Whore #5,1,1
+6,Walda Bolton,1,1
+6,Walder Frey,1,6
+6,Westerosi Trader,1,1
+6,White Walker,1,1
+6,Wildling Rioter,1,1
+6,Wun Wun,2,13
+6,Wyman Manderly,1,2
+6,Yara Greyjoy,4,14
+6,Yezzan zo Qaggaz,1,6
+6,Yohn Royce,2,5
+6,Zanrush,1,2
+7,Adele Smyth-Kennedy,1,1
+7,Alys Karstark,1,3
+7,Archmaester Ebrose,1,7
+7,Arya Stark,2,32
+7,Baby Sam,2,4
+7,Benjen Stark,1,3
+7,Beric Dondarrion,3,44
+7,Bernadette,1,1
+7,Bran Stark,2,16
+7,Brienne of Tarth,2,26
+7,Bronn,2,34
+7,Cersei Lannister,1,30
+7,Daenerys Targaryen,5,80
+7,Davos Seaworth,4,53
+7,Dickon Tarly,2,11
+7,Eddison Tollett,1,2
+7,Ellaria Sand,2,9
+7,Euron Greyjoy,2,18
+7,Farmer Hamlet,1,1
+7,Farmer's Daughter,1,1
+7,Gendry,3,28
+7,Gilly,2,4
+7,Gregor Clegane,1,20
+7,Grey Worm,2,14
+7,Harrag,2,4
+7,Henk,1,3
+7,Hot Pie,1,1
+7,Jaime Lannister,2,70
+7,Jon Snow,6,105
+7,Jorah Mormont,4,65
+7,Kevin Eldon,1,2
+7,Kitty Frey,1,2
+7,Koner,1,3
+7,Laurence Spellman,1,2
+7,Lord Varys,1,36
+7,Lyanna Mormont,1,3
+7,Maester Sandhu,1,2
+7,Maester Wolkan,1,7
+7,Meera Reed,2,5
+7,Melisandre,1,3
+7,Missandei,1,44
+7,Ned Umber,1,2
+7,Nymeria Sand,1,4
+7,Obara Sand,1,3
+7,Olenna Tyrell,2,4
+7,Petyr Baelish,1,25
+7,Podrick Payne,2,13
+7,Qhono,1,33
+7,Qyburn,1,16
+7,Randyll Tarly,2,10
+7,Robett Glover,1,5
+7,Samwell Tarly,2,18
+7,Sandor Clegane,4,51
+7,Sansa Stark,1,40
+7,The Night King,2,18
+7,Theon Greyjoy,2,33
+7,Thoros of Myr,3,25
+7,Tormund Giantsbane,3,47
+7,Tycho Nestoris,1,2
+7,Tyene Sand,2,10
+7,Tyrion Lannister,2,71
+7,White Walker,2,19
+7,Yara Greyjoy,2,12
+7,Yohn Royce,1,8
+8,Alys Karstark,1,10
+8,Arya Stark,3,101
+8,Baby Sam,1,5
+8,Beric Dondarrion,1,24
+8,Bran Stark,2,60
+8,Brienne of Tarth,2,64
+8,Bronn,2,10
+8,Cersei Lannister,1,43
+8,Craya,1,2
+8,Daenerys Targaryen,2,187
+8,Davos Seaworth,2,83
+8,Dirah,1,2
+8,Dornish Lord,1,3
+8,Eddison Tollett,1,14
+8,Edmure Tully,1,3
+8,Eleanor,1,7
+8,Eleanor's Daughter,1,7
+8,Euron Greyjoy,1,29
+8,Fergus,1,3
+8,Gendry,2,38
+8,Gilly,1,16
+8,Gregor Clegane,1,34
+8,Grey Worm,2,94
+8,Harry Strickland,1,7
+8,Jaime Lannister,2,82
+8,Jon Snow,4,190
+8,Jorah Mormont,1,44
+8,Lannister Guard,1,1
+8,Lord #1,1,3
+8,Lord #2,1,3
+8,Lord #3,1,3
+8,Lord #4,1,3
+8,Lord Varys,2,65
+8,Lyanna Mormont,1,22
+8,Maester Wolkan,1,6
+8,Marei,1,2
+8,Martha,1,1
+8,Melisandre,1,22
+8,Missandei,2,37
+8,Ned Umber,1,5
+8,Northern Guard,1,1
+8,Podrick Payne,2,37
+8,Qhono,1,7
+8,Qyburn,1,25
+8,Robett Glover,1,3
+8,Robin Arryn,1,3
+8,Samwell Tarly,2,57
+8,Sandor Clegane,2,60
+8,Sansa Stark,2,68
+8,Teela,1,7
+8,The Night King,1,22
+8,Theon Greyjoy,3,19
+8,Tormund Giantsbane,3,54
+8,Tyrion Lannister,2,152
+8,Unsullied Soldier,1,1
+8,Village Woman,1,1
+8,White Walker,1,8
+8,Willa,1,1
+8,Winterfell Boy,1,4
+8,Wun Wun Wight,1,3
+8,Yara Greyjoy,2,7
+8,Yohn Royce,2,23

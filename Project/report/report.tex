@@ -13,6 +13,7 @@
 \usepackage{textcomp}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{array}
 \usepackage[font=small,skip=4pt]{caption}
 \usepackage[hidelinks]{hyperref}
 \graphicspath{{figures/}}
@@ -82,6 +83,7 @@ Then we built a bipartite network for each season, where the nodes are character
 Finally we projected it onto the characters. A \emph{node} is a character on screen, two characters have a \emph{tie} if they share at least one scene, and the \emph{weight} is the number of shared scenes.
 
 \subsection{The two together}
+\label{sec:together}
 
 We analyse 16 one-mode networks, eight per definition. All are undirected, because sharing a scene or a conversation is symmetric, and weighted. In both a higher weight means a stronger tie. Table~\ref{tab:size} shows the sizes.
 
@@ -94,14 +96,14 @@ We analyse 16 one-mode networks, eight per definition. All are undirected, becau
 
 To compare the two sources we matched the names, for example \texttt{LITTLEFINGER} with Petyr Baelish. We could match 314 of the 406 characters of the first dataset. Most of the others are only mentioned, like Joanna Lannister, or have very small roles.
 
-Gender comes from the second dataset. The house of a character is given for only 88 of 389 characters, so we assigned 182 characters to one of 14 political camps, such as Stark, Lannister, Targaryen or the Night's Watch. We used the side a character is on when they first matter in the story, and kept it fixed. Joffrey, for example, is counted with the Lannisters.
+Gender comes from the second dataset. The house of a character is given for only 88 of 389 characters, so 182 characters were assigned to one of 14 political camps, such as Stark, Lannister, Targaryen or the Night's Watch. The camp is the side a character is on when they first matter in the story, and it is kept fixed. Joffrey, for example, is counted with the Lannisters.
 
 We used Python with pandas for the data, NetworkX for the measures and Matplotlib for the figures.
 
 \section{Validity and Reliability}
 \label{validity-and-reliability-not-needed-for-the-project-proposal}
 
-The main validity problem is what a tie means. The interaction networks mix contact and reputation, because mentions count as ties. The scene networks measure only presence. Two characters in the same scene may never speak. Neither definition says if a relation is friendly. They measure different things, and we take a result as solid when both show it.
+The main validity problem is what a tie means. The interaction networks mix contact and reputation, because mentions count as ties. The scene networks measure only presence. Two characters in the same scene may never speak. They measure different things, and we take a result as solid when both show it.
 
 A second problem comes from the projection. A scene with $n$ characters creates $n(n-1)/2$ ties, so big scenes produce dense groups and raise the clustering.
 
@@ -109,7 +111,10 @@ A third problem is that a ``scene'' in the second dataset is closer to a camera 
 
 Neither dataset is official, and we did not check them against the video. Their agreement is some evidence of reliability, since one comes from transcripts and the other from the scenes on screen.
 
-The camps are our own coding. Another group could place some characters elsewhere, for example Theon.
+Two parts of the dataset were made with a generative AI tool, Claude: the table that matches the names of the two sources, and the political camp of 182 characters. The tool proposed the matches by comparing the names, and the camps from its knowledge of the series, with the rule of Section~\ref{sec:together}. No fixed text was used as a source for the camps, so they can contain errors. Another group could place some characters elsewhere, for example Theon.
+
+% TODO GROUP: do the check, write what you really did, then delete the bold text.
+\textbf{[To be written by the group: how we checked the matches and the camps, on how many characters, and how many we changed.]}
 
 For reproducibility, all the steps are in scripts that start from the original files, the manual decisions are in two tables, and the random parts use fixed seeds. The Louvain algorithm depends on the order of the nodes, so we ran it 50 times per network.
 
@@ -117,6 +122,34 @@ Finally, these networks are not a random sample. Our p-values come from permutat
 
 \section{Measures and Results}
 \label{measures}
+
+Table~\ref{tab:measures} lists what we study with each measure and how we read it for our networks.
+
+\begin{table}[ht]
+\centering\small
+\caption{What we study, with which measure, and how we read it.}
+\label{tab:measures}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.26\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}}
+\toprule
+What we study & Measure & What a high value means here \\
+\midrule
+Presence in the story & Degree, strength & Meets many characters, or is often in the action \\
+Belonging to the inner circle & Eigenvector & Deals with characters who are central themselves \\
+Reaching all the storylines & Closeness & Has short and strong paths to everybody \\
+Connecting storylines & Betweenness & Many shortest paths between others pass here \\
+Holding the network together & Compactness loss & The story falls apart without this character \\
+Gaps between groups & Local clustering & The contacts know each other. A low value shows a structural hole, with the character between groups \\
+Same position in the story & Structural equivalence & Two characters deal with the same people \\
+Unequal roles & Degree distribution, centralisation & Few characters have most of the contacts \\
+Split and reunion & Components, connectedness, compactness & Characters can reach each other, in few steps \\
+Separate storylines & Modularity & Ties stay inside closed groups \\
+Closed groups, short paths & $\sigma$, $\omega$ & $\sigma>1$ and $\omega$ near 0: a small world \\
+One centre or many & $k$-core, core fit & One dense centre with a loose periphery \\
+Loyalty & Assortativity & Ties stay inside the same camp \\
+Effect of the definition & QAP, Spearman & The two networks tell the same story \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \subsection{How the measures use the weights}
 
@@ -133,18 +166,19 @@ Use of $w$ & Measures \\
 Strength, $w$ & Strength, eigenvector, Louvain, modularity \\
 Distance, $1/w$ & Closeness, betweenness \\
 Logarithm, $\log(1+w)$ & QAP correlation \\
-Not used (binary) & Degree, compactness, clustering, $\sigma$, $\omega$, $k$-core, assortativity \\
+Not used (binary) & Degree, compactness, clustering, $\sigma$, $\omega$, $k$-core, assortativity, \\
+ & degree distribution, structural equivalence \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The measures in the last row ask if a contact exists and not how strong it is. We also computed closeness and betweenness on binary ties, to see what the weights change.
+We also computed closeness and betweenness on binary ties, to see what the weights change.
 
 \subsection{Who is central}
 
 We computed five centrality measures, each for a different idea of importance. The definitions follow Newman (2018) and Borgatti et al.\ (2018). \emph{Degree} is the number of different characters somebody is tied to, so it shows how wide their contacts are. \emph{Strength}, or weighted degree, is the sum of the weights and shows how much a character is involved in the action. \emph{Eigenvector} centrality (weighted) gives more value to ties with characters who are central themselves, so it finds the members of the most important circle. \emph{Closeness} is the inverse of the average distance from the others, corrected for networks with several components, and shows who is near to all the storylines through strong ties. \emph{Betweenness} is the share of shortest paths that pass through a character, and finds who connects the storylines.
 
-We added one measure for the question of who holds the network together. For each character we removed the node and measured how much the compactness of the network decreases. Compactness is the average of $1/d_{ij}$ over all pairs, where $d_{ij}$ is the number of steps and the value is 0 if there is no path. We call the character with the biggest loss the \emph{key player}. Table~\ref{tab:top} shows who is first on the main measures.
+We added one measure for the question of who holds the network together. For each character we removed the node and measured how much the compactness of the network decreases. Compactness is the average of $1/d_{ij}$ over all pairs, where $d_{ij}$ is the number of steps and the value is 0 if there is no path. We call the character with the biggest loss the \emph{key player}, after Borgatti (2006). Table~\ref{tab:top} shows who is first on the main measures.
 
 \begin{table}[ht]
 \centering\small
@@ -159,7 +193,7 @@ The storylines are so separate that one meeting is enough to connect them. When 
 
 The measures agree only partly. Degree and strength are almost the same ranking, with an average Spearman correlation of 0.92 in the interaction networks and 0.91 in the scene networks. The weakest pair is eigenvector and betweenness, with 0.48 and 0.36, and their top 10 lists share only about four names on average.
 
-The local clustering coefficient, the share of a character's contacts who are also tied to each other, supports this reading. A low value means that the character sits on a structural hole between groups. Among the characters with at least eight ties, Cersei has one of the lowest values in Season 5 (0.17 in the interaction network, 0.23 in the scene network). In Season 8 nobody in this group is below 0.41, so there are few holes left.
+The local clustering coefficient supports this reading. Among the characters with at least eight ties, Cersei has one of the lowest values in Season 5 (0.17 in the interaction network, 0.23 in the scene network). In Season 8 nobody in this group is below 0.41, so there are few holes left.
 
 \begin{figure}[ht]
 \centering
@@ -169,6 +203,24 @@ The local clustering coefficient, the share of a character's contacts who are al
 \end{figure}
 
 To get an answer for the whole series we counted how many times each character is in a top 10 (Figure~\ref{fig:top}). Tyrion is first, with 35 of the 40 possible places in the interaction networks and 28 in the scene networks. Sansa has 31 and 28, and Jon 27 and 26. Cersei has as many as Sansa in the interaction networks, but only 17 in the scene networks. Tyrion, Sansa and Jon are also the three names that Beveridge and Shan (2016) found in the third book. Daenerys is lower than we expected. Her strength is high in most of the seasons, but until Season 6 her storyline is far from the others.
+
+This count has a weak point: degree and strength are almost the same ranking, so they count twice. We repeated it without degree, and then with a top 5 instead of a top 10. The first three characters are always these three.
+
+What do they have in common? Our first idea was that they travel. To test it we counted in how many of the regions of the scene list each character appears in a season. Then we compared characters of the same season with a similar number of scenes, using a partial rank correlation and 5,000 permutations. Changing region goes together with a higher betweenness (0.19 with the weights and 0.27 on binary ties, both $p<0.001$), but not with strength ($-0.04$, $p=0.30$). So travelling makes a character a connector, but it does not make them more present. The effect is small. It is absent in Season 7 and goes the other way in Season 3. It also does not fully explain Tyrion, who stays in one region from Season 2 to Season 4 and is still near the top. Cersei is the opposite case. From Season 2 she never leaves the region of the capital, and she has far fewer top 10 places in the scene networks than in the interaction networks, where people in other places can talk about her.
+
+\subsection{Do the central characters have the same position}
+\label{sec:roles}
+
+Two characters can both be central and still have nothing to do with each other. To see this we used structural equivalence, measured with the cosine similarity: the contacts that two characters have in common, divided by the square root of the product of their degrees. It is 0 when they share nobody and 1 when they have the same contacts.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{roles}
+\caption{Scene networks. Left: share of characters with at least a given degree, on logarithmic axes. Right: contacts in common between the three most central characters.}
+\label{fig:roles}
+\end{figure}
+
+In the scene networks Tyrion and Jon do not have a single contact in common from Season 2 to Season 6 (Figure~\ref{fig:roles}, right). They are both central, but in two different stories, the court and the Wall. Sansa changes story: she is close to Tyrion in Seasons 3 and 4 (0.81 and 0.74), when they are both in King's Landing, and close to Jon in Season 6 (0.81), after she reaches him. In Season 8 all three pairs are above 0.7. So in the middle of the series ``central'' means central in one storyline, and only at the end it means central in the whole story.
 
 \subsection{How the network changes}
 
@@ -181,7 +233,7 @@ To get an answer for the whole series we counted how many times each character i
 
 Figure~\ref{fig:networks} shows the change. Season 1 is one connected network, with Daenerys hanging from a thread. In Season 3 the network has six components that never share a scene, and the largest has only 45\% of the characters. In Season 8 there is one dense group.
 
-To describe this we used two measures of cohesion. The share of the largest component shows if the characters can reach each other, and compactness also counts in how many steps. For the groups we used \emph{modularity}, which compares the ties inside communities with those expected by chance. We found the communities with the Louvain method (Blondel et al., 2008). Here a community is a storyline, a set of people who deal with each other in the same place.
+For the cohesion we used the share of the largest component and compactness. For the groups we used \emph{modularity}, which compares the ties inside communities with those expected by chance. We found the communities with the Louvain method (Blondel et al., 2008).
 
 \begin{figure}[ht]
 \centering
@@ -209,11 +261,22 @@ We also asked if the networks are \emph{small worlds}, with closed groups and st
 
 To see if there is a centre and a periphery we used the \emph{$k$-core}, a group where everybody is tied to at least $k$ others of the group. In the scene network of Season 4 the innermost core is the royal court, and in Season 8 it has 21 characters from almost all the camps that are still alive, together at Winterfell. But in Season 6 it is the audience and the actors of a theatre in Braavos, with Arya. They are 19 people in the same big scenes, so the $k$-core found a big scene and not a centre of power. The fit with an ideal core and periphery (Borgatti and Everett, 2000) is clearer: in the scene networks the correlation is 0.13 in Season 6 and 0.46 in Season 8. The middle seasons have many small centres, and the last one has a single centre.
 
+The degrees say how unequal the roles are. In every network the 10\% of characters with the highest degree have between 22\% and 35\% of all the contacts. We asked if the degrees follow a power law, as in a scale-free network with a few big hubs. We estimated the exponent $\alpha$ on the tail of each distribution (Table~\ref{tab:degree}). In scale-free networks it is usually between 2 and 3, but in 9 of our 16 networks it is above 3, and the curves bend instead of being straight lines (Figure~\ref{fig:roles}, left). The networks are small, so this is not a final answer, but we see important characters and not real hubs. A character needs screen time to meet people, and this puts a limit on the degree.
+
+\begin{table}[ht]
+\centering\small
+\caption{Density, connectedness (share of pairs that can reach each other), degree centralisation, and exponent $\alpha$ of the tail of the degree distribution.}
+\label{tab:degree}
+\input{tables/slide_measures}
+\end{table}
+
+Centralisation compares the network with a star, where one node has all the ties. It is high at the beginning and at the end, and low in the middle, but for different reasons. In the interaction network of Season 1 Ned is tied to 57 of the other 125 characters, while half of the characters have 6 ties or less. In the scene network of Season 8 Tyrion is tied to 43 of the other 61, but there half of the characters have 17 ties or more. The story starts around one man and ends with a crowd.
+
 \subsection{Do characters stay with their own side}
 
 We measured homophily with the assortativity coefficient for categories. It is 1 if all ties are inside the same category and around 0 if ties ignore it. For the test we shuffled the labels of the characters 5,000 times and kept the network fixed, because ties in a network are not independent and a standard test would not be valid.
 
-By camp the coefficient is between 0.31 and 0.48 in Seasons 1 to 6 in both networks (Table~\ref{tab:structure}), and always significant ($p<0.001$). Characters mostly deal with their own side. It falls to 0.17 and 0.10 in Season 7, and to 0.05 and 0.03 in Season 8. In Season 8 it is barely different from chance in the interaction network ($p=0.03$) and not different in the scene network ($p=0.42$). This supports H2. The old sides stop explaining who meets whom.
+By camp the coefficient is between 0.31 and 0.48 in Seasons 1 to 6 in both networks (Table~\ref{tab:structure}), and always significant ($p<0.001$). Characters mostly deal with their own side. It falls to 0.17 and 0.10 in Season 7, and to 0.05 and 0.03 in Season 8. In Season 8 it is barely different from chance in the interaction network ($p=0.03$) and not different in the scene network ($p=0.42$). This supports H2. The old sides stop explaining who meets whom. Structural equivalence shows the same thing. In the scene networks of Seasons 1 to 6, two characters of the same camp have a similarity between 0.31 and 0.55, and two of different camps between 0.09 and 0.20. In Season 8 the values are 0.63 and 0.59, so the camp hardly matters any more for who a character meets.
 
 This does not prove that the characters choose their own side. Members of a camp often live in the same castle.
 
@@ -233,7 +296,7 @@ For each season we took the characters who are in both networks and compared the
 
 Table~\ref{tab:definition} supports H3 in general. The QAP correlation is between 0.81 and 0.88 and always significant ($p<0.001$).
 
-There are two exceptions. The first is eigenvector centrality, which has a \emph{negative} correlation in Seasons 4 and 5. The reason is that the measure gathers almost all its value in one dense group. When there are several separate groups of similar size, a small difference in the weights decides which one wins. In Season 4 it chooses King's Landing in one network and the Wall in the other. In Season 5 it chooses Meereen in one and the Wall in the other. We would not trust a ranking of the middle seasons based only on it.
+There are two exceptions. The first is eigenvector centrality, which has a \emph{negative} correlation in Seasons 4 and 5. The reason is that the measure gathers almost all its value in one dense group. When there are several separate groups of similar size, a small difference in the weights decides which one wins. In Season 4 it chooses King's Landing in one network and the Wall in the other. We would not trust a ranking of the middle seasons based only on it.
 
 The second exception is who connects the storylines, and here the weights matter. With binary ties the two top 10 lists of betweenness share only 4.5 names on average, and only two in Season 4. The reason is the dead. After his execution, Ned Stark is still second in binary betweenness in Seasons 3 and 4 in the interaction networks. He has few interactions (rank 64 and 65 by strength), but they are with people in every storyline, since his children, his enemies and his old friends all talk about him. With the distance $1/w$ these weak ties become long, and Ned goes down to rank 20 in Season 3. The two lists then share 6.2 names on average. But he does not disappear: he is seventh in Season 2 and fourth in Season 4.
 
@@ -252,20 +315,34 @@ We repeated the main steps with other weights for the scene networks: seconds of
 \section{Conclusion}
 \label{conclusion}
 
-There is no single central character in \emph{Game of Thrones}, but there is a small group. Tyrion is the most regular one. He is near the top in almost every season and measure, and with both definitions of a tie. Sansa and Jon follow. What they have in common is that they change place and company often: Tyrion goes from King's Landing to the Wall, then to Meereen and Winterfell, and Sansa passes through almost every court of Westeros. In this story being central comes from moving between groups more than from power. Kings and queens with a fixed place, like Daenerys in Essos, are very strong inside their own storyline and marginal in the whole network.
+There is no single central character in \emph{Game of Thrones}, but there is a small group: Tyrion, Sansa and Jon. Tyrion is the most regular one, near the top in almost every season and measure and with both definitions of a tie. But they are not central together. From Season 2 to Season 6 Tyrion and Jon are central in separate storylines, and Sansa passes from one to the other. The three become the centre of the same network only at the end. Moving between regions helps a character to connect the storylines, but it does not make them more present, and a queen like Cersei can be very important without moving at all.
 
-The structure follows three phases. In Season 1 the characters start together. From Season 2 to Season 6 they live in separate storylines, which are closed, organised by political side, and connected by very few people. In Seasons 7 and 8 the storylines join, the camps mix, and nobody is necessary for the connection any more. The change is sudden: the step between Seasons 6 and 7 is the biggest of the series.
+The structure follows three phases. In Season 1 the characters start together. From Season 2 to Season 6 they live in separate storylines, which are closed, organised by political side, and connected by very few people. In Seasons 7 and 8 the storylines join, the camps mix, and nobody is necessary for the connection any more. The change is sudden: the step between Seasons 6 and 7 is the biggest of the series, both in compactness and in modularity. For a viewer it means that the last seasons are a different kind of story, with one group and one plot.
 
 The definition of a tie does not change the general picture, but it changes some of the names. With mentions the dead stay in the network, and Ned Stark is still a bridge after his execution. With shared scenes only the living count. The use of the weights changes the names too: without them the bridges are the messengers, and with them they are the main characters.
+
+Of our four hypotheses, H1 and H2 are supported, with the limit that H1 rests on eight seasons. H3 is supported for the networks as a whole, but not for eigenvector centrality and only partly for betweenness. H4 is not supported: the difference goes in the expected direction, but it could be chance.
 
 \section{Critique}
 \label{critique}
 
 We think the project answers the second and third questions well, because the results are strong and appear in both networks. The answer to the first question is partial, because the names at the top depend on the measure and on how a weight becomes a distance. We chose $1/w$, which is common, but the story does not tell us how much closer two characters are after 40 scenes than after 20.
 
-Some limits come from the data. The networks have no direction and no sign, so an execution and a wedding count in the same way. Checking a random sample of scenes against the video would give an estimate of the errors. The camps are fixed and were coded once.
+Some limits come from the data. The networks have no direction and no sign, so an execution and a wedding count in the same way. Checking a random sample of scenes against the video would give an estimate of the errors. The camps are fixed and were coded once, with an AI tool.
+
+Some of our choices could be different. A top 10 is an arbitrary limit, and our regions are large, so a journey inside the North does not count. Regions and storylines are also almost the same thing in this series, so a character who changes region is a connector nearly by definition. Our random networks keep the degree of each character but not the scenes. Every scene closes a group by itself, so a random model that shuffles characters between scenes would be a fairer comparison for modularity and clustering in the scene networks.
 
 Other limits come from our model. One network per season hides the order of the events. In our Season 1 network Daenerys is connected to the Starks through Illyrio, but in the order of the scenes that path works only from her to them, not back. A network per episode, or a temporal network where paths must follow time, would be more correct for betweenness. Finally, H1 and H4 are tested on few cases, and data on other series would be needed.
+
+% The course page requires this statement. It does not count towards the 5,000 words.
+% TODO GROUP: it describes the project as it is on 29 December 2026. Keep the teacher's email about the use of AI.
+% The course page says that the research problem,
+% the choice of the measures, the interpretation and the critique must be the work of the group.
+% After you have done those parts yourselves, change the statement so that it says what really happened.
+\section*{Use of generative AI}
+
+We used Claude (Anthropic, model Opus 5.6, in Claude Code) from 25 to 29 December 2026, for all the sections of this report. It wrote the code, made the figures and tables, and prepared the name matching and the camps described in Section~\ref{validity-and-reliability-not-needed-for-the-project-proposal}. It suggested hypothesis H4 and part of the measures, and it drafted the text, including the reasons for the measures, the interpretation of the results, the conclusion and the critique.
+\textbf{[To be completed by the group: what we chose, rewrote and checked ourselves, and any other tool we used.]}
 
 \makeatletter\renewcommand\@biblabel[1]{}\makeatother
 \begin{thebibliography}{}
@@ -275,6 +352,7 @@ Other limits come from our model. One network per season hides the order of the 
 \bibitem{bev18} Beveridge, A., and Chemers, M. (2018). The Game of ``The Game of Thrones'': Networked Concordances and Fractal Dramaturgy. In \emph{Reading Contemporary Serial Television Universes}. Routledge.
 \bibitem{blo08} Blondel, V. D., et al. (2008). Fast unfolding of communities in large networks. \emph{Journal of Statistical Mechanics}, P10008.
 \bibitem{bor00} Borgatti, S. P., and Everett, M. G. (2000). Models of core/periphery structures. \emph{Social Networks}, 21(4), 375--395.
+\bibitem{bor06} Borgatti, S. P. (2006). Identifying sets of key players in a social network. \emph{Computational and Mathematical Organization Theory}, 12(1), 21--34.
 \bibitem{bor18} Borgatti, S. P., Everett, M. G., and Johnson, J. C. (2018). \emph{Analyzing Social Networks}. Sage.
 \bibitem{ges20} Gessey-Jones, T., et al. (2020). Narrative structure of \emph{A Song of Ice and Fire} creates a fictional world with realistic measures of social complexity. \emph{PNAS}, 117(46), 28582--28588.
 \bibitem{lab19} Labatut, V., and Bost, X. (2019). Extraction and analysis of fictional character networks: A survey. \emph{ACM Computing Surveys}, 52(5), 89.

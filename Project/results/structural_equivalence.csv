@@ -1,0 +1,321 @@
+kind,season,a,b,common_neighbours,cosine,jaccard,tied
+interaction,1,Grenn,Maester Aemon,7,0.825,0.7,False
+interaction,1,Alliser Thorne,Dareon,7,0.7826,0.6364,False
+interaction,1,Baelor,Meryn Trant,7,0.7778,0.6364,False
+interaction,1,Cersei Lannister,Joffrey Baratheon,21,0.7505,0.6,True
+interaction,1,Doreah,Rakharo,6,0.75,0.6,False
+interaction,1,Cersei Lannister,Robert Baratheon,24,0.7428,0.5854,True
+interaction,1,Khal Drogo,Viserys Targaryen,8,0.7396,0.5714,True
+interaction,1,Baelor,Ilyn Payne,7,0.7379,0.5833,True
+interaction,1,Daenerys Targaryen,Jorah Mormont,12,0.7303,0.5714,True
+interaction,1,Daenerys Targaryen,Khal Drogo,11,0.7191,0.55,True
+interaction,1,Alliser Thorne,Samwell Tarly,7,0.7144,0.5385,True
+interaction,1,Dareon,Pypar,9,0.7115,0.5294,True
+interaction,1,Bran Stark,Robb Stark,17,0.694,0.5152,True
+interaction,1,Sandor Clegane,Sansa Stark,15,0.6934,0.5172,True
+interaction,1,Arya Stark,Joffrey Baratheon,19,0.691,0.5278,True
+interaction,1,Cersei Lannister,Eddard Stark,28,0.6887,0.4828,True
+interaction,1,Jeor Mormont,Pypar,11,0.6875,0.5238,True
+interaction,1,Grand Maester Pycelle,Petyr Baelish,14,0.6864,0.5,True
+interaction,1,Jeor Mormont,Jon Snow,14,0.6864,0.5,True
+interaction,1,Eddard Stark,Robert Baratheon,31,0.6843,0.5,True
+interaction,2,Jorah Mormont,Xaro Xhoan Daxos,8,0.8889,0.8,True
+interaction,2,Osha,Rodrik Cassel,7,0.875,0.7778,False
+interaction,2,Jorah Mormont,Kovarro,7,0.825,0.7,True
+interaction,2,Kovarro,Xaro Xhoan Daxos,7,0.825,0.7,True
+interaction,2,Lancel Lannister,Meryn Trant,7,0.7826,0.6364,False
+interaction,2,Cersei Lannister,Joffrey Baratheon,26,0.7783,0.6341,True
+interaction,2,Cersei Lannister,Tyrion Lannister,24,0.7504,0.6,True
+interaction,2,Daenerys Targaryen,Jorah Mormont,8,0.7396,0.5714,True
+interaction,2,Daenerys Targaryen,Xaro Xhoan Daxos,8,0.7396,0.5714,True
+interaction,2,Lancel Lannister,Shae,8,0.7303,0.5714,True
+interaction,2,Meryn Trant,Shae,7,0.7144,0.5385,False
+interaction,2,Bran Stark,Rickon Stark,8,0.7016,0.5333,True
+interaction,2,Bronn,Podrick Payne,9,0.7006,0.5294,True
+interaction,2,Dagmer Cleftjaw,Maester Luwin,7,0.7,0.5385,True
+interaction,2,Dagmer Cleftjaw,Rickon Stark,7,0.7,0.5385,True
+interaction,2,Joffrey Baratheon,Tyrion Lannister,24,0.6963,0.5333,True
+interaction,2,Brienne of Tarth,Catelyn Stark,12,0.694,0.5,True
+interaction,2,Loras Tyrell,Renly Baratheon,10,0.6934,0.5263,True
+interaction,2,Brienne of Tarth,Renly Baratheon,9,0.6923,0.5294,True
+interaction,2,Daenerys Targaryen,Kovarro,7,0.6864,0.5,True
+interaction,3,Hodor,Meera Reed,11,0.9167,0.8462,True
+interaction,3,Farmer,Osha,9,0.9,0.8182,True
+interaction,3,Tormund Giantsbane,Ygritte,11,0.8807,0.7857,True
+interaction,3,Orell,Tormund Giantsbane,10,0.8704,0.7692,True
+interaction,3,Farmer,Orell,9,0.8581,0.75,True
+interaction,3,Orell,Osha,9,0.8581,0.75,True
+interaction,3,Hodor,Jojen Reed,11,0.8487,0.7333,True
+interaction,3,Jojen Reed,Meera Reed,11,0.8487,0.7333,True
+interaction,3,Orell,Ygritte,10,0.8362,0.7143,True
+interaction,3,Daenerys Targaryen,Jorah Mormont,9,0.8216,0.6923,True
+interaction,3,Daenerys Targaryen,Missandei,9,0.8216,0.6923,True
+interaction,3,Farmer,Hodor,9,0.8216,0.6923,True
+interaction,3,Farmer,Meera Reed,9,0.8216,0.6923,True
+interaction,3,Farmer,Tormund Giantsbane,9,0.8216,0.6923,True
+interaction,3,High Septon,Margaery Tyrell,9,0.8216,0.6923,True
+interaction,3,Hodor,Osha,9,0.8216,0.6923,True
+interaction,3,Meera Reed,Osha,9,0.8216,0.6923,True
+interaction,3,Osha,Tormund Giantsbane,9,0.8216,0.6923,True
+interaction,3,Loras Tyrell,Margaery Tyrell,11,0.8199,0.6875,True
+interaction,3,Margaery Tyrell,Olenna Tyrell,11,0.8199,0.6875,True
+interaction,4,Melisandre,Selyse Baratheon,9,0.9,0.8182,True
+interaction,4,Hodor,Meera Reed,9,0.8581,0.75,True
+interaction,4,Eddison Tollett,Grenn,16,0.8468,0.7273,True
+interaction,4,Melisandre,Shireen Baratheon,8,0.8433,0.7273,True
+interaction,4,Selyse Baratheon,Shireen Baratheon,8,0.8433,0.7273,True
+interaction,4,King Joffrey Baratheon Dwarf,King Robb Stark Dwarf,7,0.825,0.7,True
+interaction,4,Jojen Reed,Meera Reed,9,0.8182,0.6923,True
+interaction,4,Ellaria Sand,Shae,12,0.8165,0.6667,False
+interaction,4,Eddison Tollett,Maester Aemon,12,0.8072,0.6667,True
+interaction,4,Styr,Ygritte,8,0.804,0.6667,True
+interaction,4,Ellaria Sand,Oberyn Martell,17,0.8014,0.6538,True
+interaction,4,Davos Seaworth,Melisandre,9,0.7894,0.6429,True
+interaction,4,Davos Seaworth,Selyse Baratheon,9,0.7894,0.6429,True
+interaction,4,Janos Slynt,Pypar,9,0.7833,0.6429,True
+interaction,4,Bran Stark,Jojen Reed,10,0.7785,0.625,True
+interaction,4,Bran Stark,Meera Reed,10,0.7785,0.625,True
+interaction,4,Hodor,Jojen Reed,8,0.7628,0.6154,True
+interaction,4,Craster,Locke,12,0.75,0.6,True
+interaction,4,Jojen Reed,Rast,7,0.7462,0.5833,True
+interaction,4,Meera Reed,Rast,7,0.7462,0.5833,True
+interaction,5,Bronn,Ellaria Sand,9,0.8216,0.6923,False
+interaction,5,Daario Naharis,Hizdahr zo Loraq,8,0.8,0.6667,True
+interaction,5,Areo Hotah,Obara Sand,7,0.7778,0.6364,True
+interaction,5,Loras Tyrell,Olyvar,7,0.7778,0.6364,True
+interaction,5,Davos Seaworth,Gilly,8,0.7698,0.6154,False
+interaction,5,Eddison Tollett,Olly,8,0.7628,0.6154,True
+interaction,5,Daario Naharis,Daenerys Targaryen,9,0.7606,0.6,True
+interaction,5,Daenerys Targaryen,Hizdahr zo Loraq,9,0.7606,0.6,True
+interaction,5,Areo Hotah,Doran Martell,7,0.7379,0.5833,True
+interaction,5,Areo Hotah,Ellaria Sand,7,0.7379,0.5833,True
+interaction,5,Doran Martell,Obara Sand,7,0.7379,0.5833,True
+interaction,5,Ellaria Sand,Obara Sand,7,0.7379,0.5833,True
+interaction,5,Gilly,Samwell Tarly,11,0.71,0.5238,True
+interaction,5,Areo Hotah,Myrcella Baratheon,6,0.7071,0.5455,True
+interaction,5,Bronn,Jaime Lannister,10,0.7001,0.5263,True
+interaction,5,Doran Martell,Ellaria Sand,7,0.7,0.5385,True
+interaction,5,Petyr Baelish,Sansa Stark,16,0.6983,0.5333,True
+interaction,5,Jorah Mormont,Tyrion Lannister,10,0.6917,0.5,True
+interaction,5,Areo Hotah,Bronn,7,0.6736,0.5,True
+interaction,5,Doran Martell,Myrcella Baratheon,6,0.6708,0.5,True
+interaction,6,Bianca,Bobono,11,0.8807,0.7857,True
+interaction,6,Bowen Marsh,Olly,7,0.875,0.7778,True
+interaction,6,Bowen Marsh,Othell Yarwyck,7,0.875,0.7778,True
+interaction,6,Olly,Othell Yarwyck,7,0.875,0.7778,True
+interaction,6,Clarenzo,Lady Crane,11,0.8487,0.7333,True
+interaction,6,Bobono,Izembaro,11,0.8462,0.7333,True
+interaction,6,Camello,Joffrey Baratheon,8,0.8433,0.7273,False
+interaction,6,Grey Worm,Missandei,8,0.8433,0.7273,True
+interaction,6,High Sparrow,Loras Tyrell,8,0.8433,0.7273,True
+interaction,6,Mace Tyrell,Tommen Baratheon,8,0.8433,0.7273,False
+interaction,6,Bianca,Clarenzo,10,0.8333,0.7143,True
+interaction,6,Alliser Thorne,Bowen Marsh,7,0.825,0.7,True
+interaction,6,Alliser Thorne,Olly,7,0.825,0.7,True
+interaction,6,Alliser Thorne,Othell Yarwyck,7,0.825,0.7,True
+interaction,6,Bianca,Joffrey Baratheon,9,0.8216,0.6923,True
+interaction,6,Clarenzo,Joffrey Baratheon,9,0.8216,0.6923,True
+interaction,6,Davos Seaworth,Tormund Giantsbane,18,0.819,0.6923,True
+interaction,6,Bobono,Lady Crane,11,0.8154,0.6875,True
+interaction,6,Izembaro,Lady Crane,11,0.8154,0.6875,True
+interaction,6,Hodor,Three-Eyed Raven,8,0.804,0.6667,True
+interaction,7,Lyanna Mormont,Robett Glover,9,0.9,0.8182,True
+interaction,7,Gregor Clegane,Qyburn,13,0.8391,0.7222,True
+interaction,7,Lyanna Mormont,Yohn Royce,9,0.8216,0.6923,True
+interaction,7,Robett Glover,Yohn Royce,9,0.8216,0.6923,True
+interaction,7,Brienne of Tarth,Podrick Payne,17,0.8179,0.68,True
+interaction,7,Grey Worm,Missandei,11,0.8154,0.6875,True
+interaction,7,Ellaria Sand,Yara Greyjoy,12,0.7778,0.6316,True
+interaction,7,Euron Greyjoy,Qyburn,12,0.7746,0.6316,True
+interaction,7,Petyr Baelish,Yohn Royce,11,0.7702,0.6111,True
+interaction,7,Euron Greyjoy,Theon Greyjoy,15,0.7655,0.6,True
+interaction,7,Daenerys Targaryen,Tyrion Lannister,26,0.7647,0.619,True
+interaction,7,Lord Varys,Missandei,12,0.7635,0.6,True
+interaction,7,Gendry,The Night King,8,0.7628,0.6154,False
+interaction,7,Davos Seaworth,Sandor Clegane,19,0.7624,0.6129,True
+interaction,7,Euron Greyjoy,Gregor Clegane,12,0.75,0.6,True
+interaction,7,Brienne of Tarth,Davos Seaworth,19,0.7464,0.5938,True
+interaction,7,Ellaria Sand,Theon Greyjoy,15,0.7426,0.5769,True
+interaction,7,Grey Worm,Lord Varys,12,0.7358,0.5714,True
+interaction,7,Davos Seaworth,Jon Snow,25,0.7337,0.5556,True
+interaction,7,Arya Stark,Sansa Stark,15,0.7217,0.5556,True
+interaction,8,Dornish Prince,Edmure Tully,16,0.9412,0.8889,True
+interaction,8,Dornish Prince,Ironborn Lord,16,0.9412,0.8889,True
+interaction,8,Dornish Prince,Riverlands Lord,16,0.9412,0.8889,True
+interaction,8,Dornish Prince,Robin Arryn,16,0.9412,0.8889,True
+interaction,8,Dornish Prince,Vale Lord,16,0.9412,0.8889,True
+interaction,8,Edmure Tully,Ironborn Lord,16,0.9412,0.8889,True
+interaction,8,Edmure Tully,Riverlands Lord,16,0.9412,0.8889,True
+interaction,8,Edmure Tully,Robin Arryn,16,0.9412,0.8889,True
+interaction,8,Edmure Tully,Vale Lord,16,0.9412,0.8889,True
+interaction,8,Ironborn Lord,Riverlands Lord,16,0.9412,0.8889,True
+interaction,8,Ironborn Lord,Robin Arryn,16,0.9412,0.8889,True
+interaction,8,Ironborn Lord,Vale Lord,16,0.9412,0.8889,True
+interaction,8,Riverlands Lord,Robin Arryn,16,0.9412,0.8889,True
+interaction,8,Riverlands Lord,Vale Lord,16,0.9412,0.8889,True
+interaction,8,Robin Arryn,Vale Lord,16,0.9412,0.8889,True
+interaction,8,Alys Karstark,Qhono,21,0.9336,0.875,True
+interaction,8,Bran Stark,Yohn Royce,28,0.9191,0.8485,True
+interaction,8,Beric Dondarrion,Tormund Giantsbane,26,0.9124,0.8387,True
+interaction,8,Bran Stark,Brienne of Tarth,30,0.9095,0.8333,True
+interaction,8,Alys Karstark,Lyanna Mormont,20,0.9091,0.8333,True
+scene,1,Joffrey Baratheon,Sandor Clegane,36,0.973,0.9474,True
+scene,1,Myrcella Baratheon,Tommen Baratheon,26,0.963,0.9286,True
+scene,1,Joffrey Baratheon,Sansa Stark,35,0.9459,0.8974,True
+scene,1,Sandor Clegane,Sansa Stark,35,0.9459,0.8974,True
+scene,1,Daenerys Targaryen,Khal Drogo,13,0.9286,0.8667,True
+scene,1,Doreah,Irri,12,0.9231,0.8571,True
+scene,1,Cersei Lannister,Joffrey Baratheon,34,0.9189,0.85,True
+scene,1,Cersei Lannister,Sandor Clegane,34,0.9189,0.85,True
+scene,1,Hodor,Maester Luwin,21,0.913,0.84,True
+scene,1,Catelyn Stark,Rodrik Cassel,35,0.911,0.8333,True
+scene,1,Othell Yarwyck,Samwell Tarly,10,0.9091,0.8333,True
+scene,1,Robb Stark,Theon Greyjoy,29,0.9067,0.8286,True
+scene,1,Alliser Thorne,Grenn,9,0.9,0.8182,True
+scene,1,Alliser Thorne,Maester Aemon,9,0.9,0.8182,True
+scene,1,Alliser Thorne,Pypar,9,0.9,0.8182,True
+scene,1,Grenn,Maester Aemon,9,0.9,0.8182,True
+scene,1,Grenn,Pypar,9,0.9,0.8182,True
+scene,1,Maester Aemon,Pypar,9,0.9,0.8182,True
+scene,1,Daenerys Targaryen,Jorah Mormont,13,0.8971,0.8125,True
+scene,1,Jorah Mormont,Khal Drogo,13,0.8971,0.8125,True
+scene,2,Dontos Hollard,High Septon,8,0.9428,0.8889,False
+scene,2,Bran Stark,Maester Luwin,11,0.9167,0.8462,True
+scene,2,Hodor,Rickon Stark,9,0.9,0.8182,True
+scene,2,Melisandre,Stannis Baratheon,8,0.8889,0.8,True
+scene,2,Brienne of Tarth,Catelyn Stark,15,0.8839,0.7895,True
+scene,2,Daenerys Targaryen,Jorah Mormont,10,0.8704,0.7692,True
+scene,2,Dagmer Cleftjaw,Hodor,9,0.8581,0.75,True
+scene,2,Dagmer Cleftjaw,Rickon Stark,9,0.8581,0.75,True
+scene,2,Jorah Mormont,Kovarro,9,0.8581,0.75,True
+scene,2,Meryn Trant,Myrcella Baratheon,9,0.8581,0.75,True
+scene,2,Davos Seaworth,Melisandre,8,0.8433,0.7273,True
+scene,2,Davos Seaworth,Stannis Baratheon,8,0.8433,0.7273,True
+scene,2,Dontos Hollard,Myrcella Baratheon,8,0.8433,0.7273,True
+scene,2,Arya Stark,Gendry,15,0.8385,0.7143,True
+scene,2,Gendry,Hot Pie,12,0.8321,0.7059,True
+scene,2,Joffrey Baratheon,Tyrion Lannister,21,0.8237,0.7,True
+scene,2,Bran Stark,Hodor,9,0.8216,0.6923,True
+scene,2,Bran Stark,Rickon Stark,9,0.8216,0.6923,True
+scene,2,Daenerys Targaryen,Kovarro,9,0.8216,0.6923,True
+scene,2,Hodor,Maester Luwin,9,0.8216,0.6923,True
+scene,3,Catelyn Stark,Robb Stark,16,0.9412,0.8889,True
+scene,3,Brynden Tully,Edmure Tully,15,0.9375,0.8824,True
+scene,3,Daenerys Targaryen,Jorah Mormont,12,0.9231,0.8571,True
+scene,3,Black Walder Rivers,Joyeuse Erenford,11,0.9167,0.8462,True
+scene,3,Black Walder Rivers,Lothar Frey,11,0.9167,0.8462,True
+scene,3,Grand Maester Pycelle,Tywin Lannister,11,0.9167,0.8462,True
+scene,3,Joyeuse Erenford,Lothar Frey,11,0.9167,0.8462,True
+scene,3,Roslin Frey,Wendel Manderly,11,0.9167,0.8462,True
+scene,3,Brynden Tully,Catelyn Stark,15,0.9095,0.8333,True
+scene,3,Brynden Tully,Robb Stark,15,0.9095,0.8333,True
+scene,3,Catelyn Stark,Edmure Tully,15,0.9095,0.8333,True
+scene,3,Edmure Tully,Robb Stark,15,0.9095,0.8333,True
+scene,3,Catelyn Stark,Talisa Maegyr,16,0.8903,0.8,True
+scene,3,Robb Stark,Talisa Maegyr,16,0.8903,0.8,True
+scene,3,Baby Sam,Gilly,8,0.8889,0.8,True
+scene,3,Barristan Selmy,Daenerys Targaryen,11,0.8807,0.7857,True
+scene,3,Barristan Selmy,Jorah Mormont,11,0.8807,0.7857,True
+scene,3,Black Walder Rivers,Walder Frey,11,0.8807,0.7857,True
+scene,3,Joyeuse Erenford,Walder Frey,11,0.8807,0.7857,True
+scene,3,Lothar Frey,Walder Frey,11,0.8807,0.7857,True
+scene,4,Joffrey Baratheon,Margaery Tyrell,27,0.9643,0.931,True
+scene,4,King Balon Greyjoy Dwarf,King Joffrey Baratheon Dwarf,17,0.9444,0.8947,True
+scene,4,King Balon Greyjoy Dwarf,King Renly Baratheon Dwarf,17,0.9444,0.8947,True
+scene,4,King Balon Greyjoy Dwarf,King Robb Stark Dwarf,17,0.9444,0.8947,True
+scene,4,King Balon Greyjoy Dwarf,King Stannis Baratheon Dwarf,17,0.9444,0.8947,True
+scene,4,King Joffrey Baratheon Dwarf,King Renly Baratheon Dwarf,17,0.9444,0.8947,True
+scene,4,King Joffrey Baratheon Dwarf,King Robb Stark Dwarf,17,0.9444,0.8947,True
+scene,4,King Joffrey Baratheon Dwarf,King Stannis Baratheon Dwarf,17,0.9444,0.8947,True
+scene,4,King Renly Baratheon Dwarf,King Robb Stark Dwarf,17,0.9444,0.8947,True
+scene,4,King Renly Baratheon Dwarf,King Stannis Baratheon Dwarf,17,0.9444,0.8947,True
+scene,4,King Robb Stark Dwarf,King Stannis Baratheon Dwarf,17,0.9444,0.8947,True
+scene,4,Lord Varys,Mace Tyrell,23,0.939,0.8846,True
+scene,4,Olenna Tyrell,Tommen Baratheon,23,0.939,0.8846,True
+scene,4,Grand Maester Pycelle,Mace Tyrell,23,0.92,0.8519,True
+scene,4,Mace Tyrell,Tommen Baratheon,23,0.92,0.8519,True
+scene,4,Lord Varys,Olenna Tyrell,22,0.9167,0.8462,True
+scene,4,Melisandre,Selyse Baratheon,10,0.9091,0.8333,True
+scene,4,Cersei Lannister,Grand Maester Pycelle,24,0.9071,0.8276,True
+scene,4,Cersei Lannister,Mace Tyrell,24,0.9071,0.8276,True
+scene,4,Cersei Lannister,Tommen Baratheon,24,0.9071,0.8276,True
+scene,5,Eddison Tollett,Jon Snow,28,0.9655,0.9333,True
+scene,5,Alliser Thorne,Janos Slynt,16,0.9412,0.8889,True
+scene,5,Daenerys Targaryen,Hizdahr zo Loraq,16,0.9412,0.8889,True
+scene,5,Olly,Samwell Tarly,19,0.9058,0.8261,True
+scene,5,Ellaria Sand,Nymeria Sand,9,0.9,0.8182,True
+scene,5,Ellaria Sand,Obara Sand,9,0.9,0.8182,True
+scene,5,Ellaria Sand,Tyene Sand,9,0.9,0.8182,True
+scene,5,Nymeria Sand,Obara Sand,9,0.9,0.8182,True
+scene,5,Nymeria Sand,Tyene Sand,9,0.9,0.8182,True
+scene,5,Obara Sand,Tyene Sand,9,0.9,0.8182,True
+scene,5,Eddison Tollett,Tormund Giantsbane,24,0.8913,0.8,True
+scene,5,Jon Snow,Tormund Giantsbane,24,0.8913,0.8,True
+scene,5,Areo Hotah,Doran Martell,8,0.8889,0.8,True
+scene,5,Areo Hotah,Myrcella Baratheon,8,0.8889,0.8,True
+scene,5,Areo Hotah,Trystane Martell,8,0.8889,0.8,True
+scene,5,Brothel Customer,Faith Militant #2,8,0.8889,0.8,True
+scene,5,Denys Mallister,Mallister Supporter,8,0.8889,0.8,True
+scene,5,Doran Martell,Myrcella Baratheon,8,0.8889,0.8,True
+scene,5,Doran Martell,Trystane Martell,8,0.8889,0.8,True
+scene,5,Great Master #1,Great Master #2,8,0.8889,0.8,True
+scene,6,Bobono,Camello,18,0.9474,0.9,True
+scene,6,Bobono,Clarenzo,18,0.9474,0.9,True
+scene,6,Bobono,Izembaro,18,0.9474,0.9,True
+scene,6,Bobono,Mummer #2,18,0.9474,0.9,True
+scene,6,Bobono,Mummer #3,18,0.9474,0.9,True
+scene,6,Bobono,Mummer #4,18,0.9474,0.9,True
+scene,6,Bobono,Musician #1,18,0.9474,0.9,True
+scene,6,Bobono,Musician #2,18,0.9474,0.9,True
+scene,6,Bobono,Musician #3,18,0.9474,0.9,True
+scene,6,Bobono,Musician #4,18,0.9474,0.9,True
+scene,6,Bobono,Musician #5,18,0.9474,0.9,True
+scene,6,Camello,Clarenzo,18,0.9474,0.9,True
+scene,6,Camello,Izembaro,18,0.9474,0.9,True
+scene,6,Camello,Mummer #2,18,0.9474,0.9,True
+scene,6,Camello,Mummer #3,18,0.9474,0.9,True
+scene,6,Camello,Mummer #4,18,0.9474,0.9,True
+scene,6,Camello,Musician #1,18,0.9474,0.9,True
+scene,6,Camello,Musician #2,18,0.9474,0.9,True
+scene,6,Camello,Musician #3,18,0.9474,0.9,True
+scene,6,Camello,Musician #4,18,0.9474,0.9,True
+scene,7,Gregor Clegane,Qyburn,19,0.95,0.9048,True
+scene,7,Lord Varys,Missandei,21,0.9336,0.875,True
+scene,7,Ellaria Sand,Yara Greyjoy,13,0.9286,0.8667,True
+scene,7,Missandei,Theon Greyjoy,21,0.913,0.84,True
+scene,7,Alys Karstark,Lyanna Mormont,10,0.9091,0.8333,True
+scene,7,Alys Karstark,Ned Umber,10,0.9091,0.8333,True
+scene,7,Lyanna Mormont,Ned Umber,10,0.9091,0.8333,True
+scene,7,Cersei Lannister,Gregor Clegane,19,0.9058,0.8261,True
+scene,7,Cersei Lannister,Qyburn,19,0.9058,0.8261,True
+scene,7,Cersei Lannister,Jaime Lannister,20,0.8891,0.8,True
+scene,7,Lord Varys,Theon Greyjoy,20,0.8891,0.8,True
+scene,7,Dickon Tarly,Randyll Tarly,8,0.8889,0.8,True
+scene,7,Gregor Clegane,Jaime Lannister,19,0.8859,0.7917,True
+scene,7,Jaime Lannister,Qyburn,19,0.8859,0.7917,True
+scene,7,Davos Seaworth,Jon Snow,29,0.8792,0.7838,True
+scene,7,Alys Karstark,Robett Glover,10,0.8704,0.7692,True
+scene,7,Lyanna Mormont,Robett Glover,10,0.8704,0.7692,True
+scene,7,Ned Umber,Robett Glover,10,0.8704,0.7692,True
+scene,7,Petyr Baelish,Yohn Royce,13,0.8686,0.7647,True
+scene,7,Jorah Mormont,Sandor Clegane,22,0.8629,0.7586,True
+scene,8,Alys Karstark,Qhono,19,0.95,0.9048,True
+scene,8,Bran Stark,Brienne of Tarth,35,0.9463,0.8974,True
+scene,8,Dornish Lord,Edmure Tully,16,0.9412,0.8889,True
+scene,8,Dornish Lord,Lord #1,16,0.9412,0.8889,True
+scene,8,Dornish Lord,Lord #2,16,0.9412,0.8889,True
+scene,8,Dornish Lord,Lord #3,16,0.9412,0.8889,True
+scene,8,Dornish Lord,Lord #4,16,0.9412,0.8889,True
+scene,8,Dornish Lord,Robin Arryn,16,0.9412,0.8889,True
+scene,8,Edmure Tully,Lord #1,16,0.9412,0.8889,True
+scene,8,Edmure Tully,Lord #2,16,0.9412,0.8889,True
+scene,8,Edmure Tully,Lord #3,16,0.9412,0.8889,True
+scene,8,Edmure Tully,Lord #4,16,0.9412,0.8889,True
+scene,8,Edmure Tully,Robin Arryn,16,0.9412,0.8889,True
+scene,8,Lord #1,Lord #2,16,0.9412,0.8889,True
+scene,8,Lord #1,Lord #3,16,0.9412,0.8889,True
+scene,8,Lord #1,Lord #4,16,0.9412,0.8889,True
+scene,8,Lord #1,Robin Arryn,16,0.9412,0.8889,True
+scene,8,Lord #2,Lord #3,16,0.9412,0.8889,True
+scene,8,Lord #2,Lord #4,16,0.9412,0.8889,True
+scene,8,Lord #2,Robin Arryn,16,0.9412,0.8889,True
